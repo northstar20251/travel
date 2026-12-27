@@ -11,7 +11,7 @@ Standalone static website for **North Star Travel** — Malaysia holiday package
 
 - `index.html` – language chooser / landing
 - `en/`, `ar/`, `ms/` – localized static pages
-- `assets/` – styles, fonts, logo and images
-- `src/dictionaries/` – source strings for the static pages
+- `assets/` – compiled Tailwind CSS, fonts, logo, switcher script and images
+- `src/` – source styles, generators and dictionaries for the static pages
 
 This repository is independent of Alyafie Group and hosted separately from the Alyafie website repository.
