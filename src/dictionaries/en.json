@@ -13,6 +13,17 @@
     "contact": "Contact",
     "whatsapp": "WhatsApp us"
   },
+  "heroTabs": {
+    "label": "Page sections",
+    "overview": "Overview",
+    "gallery": "Gallery",
+    "packages": "Packages",
+    "shortTrips": "Quick escapes",
+    "destinations": "Destinations",
+    "booking": "How to book",
+    "contact": "Contact",
+    "jump": "Jump to full section ↓"
+  },
   "hero": {
     "eyebrow": "Malaysia holiday packages",
     "title": "Your path, our guide",

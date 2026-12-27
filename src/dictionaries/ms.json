@@ -13,6 +13,17 @@
     "contact": "Hubungi",
     "whatsapp": "WhatsApp kami"
   },
+  "heroTabs": {
+    "label": "Bahagian halaman",
+    "overview": "Gambaran",
+    "gallery": "Galeri",
+    "packages": "Pakej",
+    "shortTrips": "Pelarian pantas",
+    "destinations": "Destinasi",
+    "booking": "Cara tempah",
+    "contact": "Hubungi",
+    "jump": "Pergi ke bahagian penuh ↓"
+  },
   "hero": {
     "eyebrow": "Pakej percutian Malaysia",
     "title": "Laluan anda, panduan kami",

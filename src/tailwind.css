@@ -4,6 +4,7 @@
 @source '../ar/index.html';
 @source '../ms/index.html';
 @source '../index.html';
+@source '../assets/app.js';
 @source './build.mjs';
 
 @font-face {
