@@ -1,0 +1,84 @@
+{
+  "meta": {
+    "title": "North Star Travel, Malaysia holiday packages",
+    "description": "Holidays across Malaysia with domestic flights, hotels, private drivers and tours. Compare packages and book through WhatsApp with North Star Travel."
+  },
+  "language": {
+    "label": "Language"
+  },
+  "nav": {
+    "brand": "North Star",
+    "packages": "Packages",
+    "howToBook": "How to book",
+    "contact": "Contact",
+    "whatsapp": "WhatsApp us"
+  },
+  "hero": {
+    "eyebrow": "Malaysia holiday packages",
+    "title": "Your path, our guide",
+    "lead": "Holidays across Malaysia with hotels, private drivers and tours arranged for you. Tell us your dates on WhatsApp and we take it from there.",
+    "cta": "See packages and prices",
+    "logoAlt": "North Star logo: palm tree, aeroplane and sea",
+    "highlights": ["Domestic flights", "Hotels", "Private driver & tours", "Airport meet & greet"]
+  },
+  "showcase": {
+    "eyebrow": "Postcards from Malaysia",
+    "title": "The beauty of Malaysia",
+    "lead": "From the Petronas Towers to Langkawi's Sky Bridge and the Genting Highlands cable car — a glimpse of what awaits you.",
+    "alt": "A four-photo collage of Malaysian landmarks: Petronas Towers at sunset, Langkawi Sky Bridge, the Langkawi eagle statue and the Genting Highlands cable car."
+  },
+  "packages": {
+    "eyebrow": "Curated holidays",
+    "title": "All-inclusive Malaysia packages",
+    "lead": "Domestic flights, stays, transfers and tours. Arrive and enjoy."
+  },
+  "shortTrips": {
+    "eyebrow": "Quick escapes",
+    "title": "Short trips and transfers"
+  },
+  "destinations": {
+    "eyebrow": "More destinations",
+    "title": "Going somewhere else?",
+    "lead": "Choose a destination to ask us about it.",
+    "message": "Hello North Star, I would like a trip to {destination}."
+  },
+  "booking": {
+    "eyebrow": "Simple steps",
+    "title": "How to book",
+    "steps": [
+      {
+        "title": "Message us",
+        "body": "Send your package, dates and number of travellers on WhatsApp."
+      },
+      {
+        "title": "Confirm the details",
+        "body": "We agree the itinerary and final price with you."
+      },
+      {
+        "title": "Pay by bank transfer",
+        "body": "We send our Maybank account details in your WhatsApp chat."
+      }
+    ],
+    "warning": "Only pay to account details received from {phone}. Check the account name with us before you transfer."
+  },
+  "footer": {
+    "brand": "North Star",
+    "tagline": "Travel packages from Malaysia",
+    "ceoName": "Yusof Nasir Al-Gharamah",
+    "ceoRole": "CEO",
+    "name": "Abdulrahman Alothrubi",
+    "role": "Customer Support Executive",
+    "contact": "Contact",
+    "phone": "Phone",
+    "whatsapp": "WhatsApp"
+  },
+  "float": {
+    "cta": "Chat on WhatsApp"
+  },
+  "common": {
+    "from": "From",
+    "ask": "Ask about this package",
+    "packageMessage": "Hello North Star, I am interested in: {name} ({route}), from RM {price}. My travel dates are: ",
+    "tripPlanningMessage": "Hello North Star, I would like help planning a trip."
+  }
+}

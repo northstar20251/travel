@@ -1,0 +1,89 @@
+{
+  "meta": {
+    "title": "North Star Travel, pakej percutian Malaysia",
+    "description": "Percutian di seluruh Malaysia dengan penerbangan domestik, hotel, pemandu peribadi dan lawatan. Bandingkan pakej dan tempah melalui WhatsApp dengan North Star Travel."
+  },
+  "language": {
+    "label": "Bahasa"
+  },
+  "nav": {
+    "brand": "North Star",
+    "packages": "Pakej",
+    "howToBook": "Cara tempah",
+    "contact": "Hubungi",
+    "whatsapp": "WhatsApp kami"
+  },
+  "hero": {
+    "eyebrow": "Pakej percutian Malaysia",
+    "title": "Laluan anda, panduan kami",
+    "lead": "Percutian di seluruh Malaysia dengan hotel, pemandu peribadi dan lawatan yang diuruskan untuk anda. Beritahu kami tarikh anda di WhatsApp dan kami uruskan selebihnya.",
+    "cta": "Lihat pakej dan harga",
+    "logoAlt": "Logo North Star: pokok palma, kapal terbang dan laut",
+    "highlights": [
+      "Penerbangan domestik",
+      "Hotel",
+      "Pemandu & lawatan peribadi",
+      "Sambutan di lapangan terbang"
+    ]
+  },
+  "showcase": {
+    "eyebrow": "Poskad dari Malaysia",
+    "title": "Keindahan Malaysia",
+    "lead": "Dari Menara Petronas ke Jambatan Langit Langkawi dan kereta kabel Genting Highlands — sekilas tentang apa yang menanti anda.",
+    "alt": "Kolaj empat foto mercu tanda Malaysia: Menara Petronas ketika matahari terbenam, Jambatan Langit Langkawi, patung helang Langkawi dan kereta kabel Genting Highlands."
+  },
+  "packages": {
+    "eyebrow": "Percutian terpilih",
+    "title": "Pakej Malaysia serba lengkap",
+    "lead": "Penerbangan domestik, penginapan, pemindahan dan lawatan. Sampai dan nikmati."
+  },
+  "shortTrips": {
+    "eyebrow": "Pelarian singkat",
+    "title": "Perjalanan singkat dan pemindahan"
+  },
+  "destinations": {
+    "eyebrow": "Destinasi lain",
+    "title": "Nak ke tempat lain?",
+    "lead": "Pilih destinasi untuk bertanya kepada kami.",
+    "message": "Helo North Star, saya ingin melancong ke {destination}."
+  },
+  "booking": {
+    "eyebrow": "Langkah mudah",
+    "title": "Cara tempah",
+    "steps": [
+      {
+        "title": "Mesej kami",
+        "body": "Hantar pakej, tarikh dan bilangan pengembara anda di WhatsApp."
+      },
+      {
+        "title": "Sahkan butiran",
+        "body": "Kami akan bersetuju tentang itinerari dan harga akhir dengan anda."
+      },
+      {
+        "title": "Bayar melalui pindahan bank",
+        "body": "Kami hantar butiran akaun Maybank kami dalam sembang WhatsApp anda."
+      }
+    ],
+    "warning": "Bayar hanya ke butiran akaun yang diterima daripada {phone}. Sahkan nama akaun dengan kami sebelum membuat pindahan."
+  },
+  "footer": {
+    "brand": "North Star",
+    "tagline": "Pakej pelancongan dari Malaysia",
+    "ceoName": "Yusof Nasir Al-Gharamah",
+    "ceoRole": "CEO",
+    "name": "Abdulrahman Alothrubi",
+    "role": "Eksekutif Sokongan Pelanggan",
+    "contact": "Hubungi",
+    "phone": "Telefon",
+    "whatsapp": "WhatsApp"
+  },
+  "float": {
+    "cta": "Sembang di WhatsApp"
+  },
+  "common": {
+    "from": "Dari",
+    "ask": "Tanya tentang pakej ini",
+    "packageMessage": "Helo North Star, saya berminat dengan: {name} ({route}), dari RM {price}. Tarikh perjalanan saya ialah: ",
+    "tripPlanningMessage": "Helo North Star, saya perlukan bantuan merancang perjalanan."
+  }
+}
