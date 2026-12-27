@@ -376,6 +376,10 @@ function renderPage(locale) {
     <meta property="og:description" content="${esc(meta.description)}" />
     <meta property="og:url" content="${SITE_ORIGIN}/${locale}/" />
     <meta property="og:locale" content="${OG_LOCALES[locale]}" />
+    <link rel="icon" href="/favicon.ico?v=${VERSION_TOKEN}" sizes="any" />
+    <link rel="icon" type="image/png" sizes="32x32" href="${asset('favicon-32.png')}" />
+    <link rel="icon" type="image/png" sizes="192x192" href="${asset('favicon-192.png')}" />
+    <link rel="apple-touch-icon" sizes="180x180" href="${asset('apple-touch-icon.png')}" />
     <link rel="stylesheet" href="${asset('site.css')}" />
     <script defer src="${asset('app.js')}"></script>
   </head>
@@ -515,6 +519,10 @@ function renderRootPage() {
     <link rel="alternate" hreflang="ar" href="${SITE_ORIGIN}/ar/" />
     <link rel="alternate" hreflang="ms" href="${SITE_ORIGIN}/ms/" />
     <link rel="alternate" hreflang="x-default" href="${SITE_ORIGIN}/en/" />
+    <link rel="icon" href="/favicon.ico?v=${VERSION_TOKEN}" sizes="any" />
+    <link rel="icon" type="image/png" sizes="32x32" href="${asset('favicon-32.png')}" />
+    <link rel="icon" type="image/png" sizes="192x192" href="${asset('favicon-192.png')}" />
+    <link rel="apple-touch-icon" sizes="180x180" href="${asset('apple-touch-icon.png')}" />
     <link rel="stylesheet" href="${asset('site.css')}" />
     <script>
       (function () {
