@@ -14,4 +14,4 @@ Standalone static website for **North Star Travel** — Malaysia holiday package
 - `assets/` – compiled Tailwind CSS, fonts, logo, switcher script and images
 - `src/` – source styles, generators and dictionaries for the static pages
 
-This repository is independent of Alyafie Group and hosted separately from the Alyafie website repository.
+This repository is independent of Alyafie Group and hosted separately from the Alyafie website repository. Local maintenance folder: `C:\Users\fucha\Desktop\Maryam\NorthStars_Website` (GitHub Pages + Namecheap DNS; not managed through Cloudflare).
