@@ -1,9 +1,10 @@
 @import 'tailwindcss';
 
-@source '../en/index.html';
-@source '../ar/index.html';
-@source '../ms/index.html';
+@source '../en';
+@source '../ar';
+@source '../ms';
 @source '../index.html';
+@source '../404.html';
 @source '../assets/app.js';
 @source './build.mjs';
 

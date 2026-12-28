@@ -1,0 +1,801 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://northstars.my/en/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://northstars.my/en/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://northstars.my/ar/" />
+    <xhtml:link rel="alternate" hreflang="ms" href="https://northstars.my/ms/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://northstars.my/en/" />
+  </url>
+  <url>
+    <loc>https://northstars.my/en/about/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://northstars.my/en/about/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://northstars.my/ar/about/" />
+    <xhtml:link rel="alternate" hreflang="ms" href="https://northstars.my/ms/about/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://northstars.my/en/about/" />
+  </url>
+  <url>
+    <loc>https://northstars.my/en/booking/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://northstars.my/en/booking/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://northstars.my/ar/booking/" />
+    <xhtml:link rel="alternate" hreflang="ms" href="https://northstars.my/ms/booking/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://northstars.my/en/booking/" />
+  </url>
+  <url>
+    <loc>https://northstars.my/en/consultation/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://northstars.my/en/consultation/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://northstars.my/ar/consultation/" />
+    <xhtml:link rel="alternate" hreflang="ms" href="https://northstars.my/ms/consultation/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://northstars.my/en/consultation/" />
+  </url>
+  <url>
+    <loc>https://northstars.my/en/contact/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://northstars.my/en/contact/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://northstars.my/ar/contact/" />
+    <xhtml:link rel="alternate" hreflang="ms" href="https://northstars.my/ms/contact/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://northstars.my/en/contact/" />
+  </url>
+  <url>
+    <loc>https://northstars.my/en/destinations/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://northstars.my/en/destinations/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://northstars.my/ar/destinations/" />
+    <xhtml:link rel="alternate" hreflang="ms" href="https://northstars.my/ms/destinations/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://northstars.my/en/destinations/" />
+  </url>
+  <url>
+    <loc>https://northstars.my/en/destinations/china/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://northstars.my/en/destinations/china/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://northstars.my/ar/destinations/china/" />
+    <xhtml:link rel="alternate" hreflang="ms" href="https://northstars.my/ms/destinations/china/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://northstars.my/en/destinations/china/" />
+  </url>
+  <url>
+    <loc>https://northstars.my/en/destinations/china/attractions/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://northstars.my/en/destinations/china/attractions/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://northstars.my/ar/destinations/china/attractions/" />
+    <xhtml:link rel="alternate" hreflang="ms" href="https://northstars.my/ms/destinations/china/attractions/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://northstars.my/en/destinations/china/attractions/" />
+  </url>
+  <url>
+    <loc>https://northstars.my/en/destinations/china/cities/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://northstars.my/en/destinations/china/cities/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://northstars.my/ar/destinations/china/cities/" />
+    <xhtml:link rel="alternate" hreflang="ms" href="https://northstars.my/ms/destinations/china/cities/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://northstars.my/en/destinations/china/cities/" />
+  </url>
+  <url>
+    <loc>https://northstars.my/en/destinations/china/hotels/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://northstars.my/en/destinations/china/hotels/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://northstars.my/ar/destinations/china/hotels/" />
+    <xhtml:link rel="alternate" hreflang="ms" href="https://northstars.my/ms/destinations/china/hotels/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://northstars.my/en/destinations/china/hotels/" />
+  </url>
+  <url>
+    <loc>https://northstars.my/en/destinations/china/malls/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://northstars.my/en/destinations/china/malls/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://northstars.my/ar/destinations/china/malls/" />
+    <xhtml:link rel="alternate" hreflang="ms" href="https://northstars.my/ms/destinations/china/malls/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://northstars.my/en/destinations/china/malls/" />
+  </url>
+  <url>
+    <loc>https://northstars.my/en/destinations/china/offers/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://northstars.my/en/destinations/china/offers/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://northstars.my/ar/destinations/china/offers/" />
+    <xhtml:link rel="alternate" hreflang="ms" href="https://northstars.my/ms/destinations/china/offers/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://northstars.my/en/destinations/china/offers/" />
+  </url>
+  <url>
+    <loc>https://northstars.my/en/destinations/china/restaurants/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://northstars.my/en/destinations/china/restaurants/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://northstars.my/ar/destinations/china/restaurants/" />
+    <xhtml:link rel="alternate" hreflang="ms" href="https://northstars.my/ms/destinations/china/restaurants/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://northstars.my/en/destinations/china/restaurants/" />
+  </url>
+  <url>
+    <loc>https://northstars.my/en/destinations/china/weather/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://northstars.my/en/destinations/china/weather/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://northstars.my/ar/destinations/china/weather/" />
+    <xhtml:link rel="alternate" hreflang="ms" href="https://northstars.my/ms/destinations/china/weather/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://northstars.my/en/destinations/china/weather/" />
+  </url>
+  <url>
+    <loc>https://northstars.my/en/destinations/egypt/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://northstars.my/en/destinations/egypt/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://northstars.my/ar/destinations/egypt/" />
+    <xhtml:link rel="alternate" hreflang="ms" href="https://northstars.my/ms/destinations/egypt/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://northstars.my/en/destinations/egypt/" />
+  </url>
+  <url>
+    <loc>https://northstars.my/en/destinations/egypt/attractions/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://northstars.my/en/destinations/egypt/attractions/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://northstars.my/ar/destinations/egypt/attractions/" />
+    <xhtml:link rel="alternate" hreflang="ms" href="https://northstars.my/ms/destinations/egypt/attractions/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://northstars.my/en/destinations/egypt/attractions/" />
+  </url>
+  <url>
+    <loc>https://northstars.my/en/destinations/egypt/cities/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://northstars.my/en/destinations/egypt/cities/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://northstars.my/ar/destinations/egypt/cities/" />
+    <xhtml:link rel="alternate" hreflang="ms" href="https://northstars.my/ms/destinations/egypt/cities/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://northstars.my/en/destinations/egypt/cities/" />
+  </url>
+  <url>
+    <loc>https://northstars.my/en/destinations/egypt/hotels/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://northstars.my/en/destinations/egypt/hotels/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://northstars.my/ar/destinations/egypt/hotels/" />
+    <xhtml:link rel="alternate" hreflang="ms" href="https://northstars.my/ms/destinations/egypt/hotels/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://northstars.my/en/destinations/egypt/hotels/" />
+  </url>
+  <url>
+    <loc>https://northstars.my/en/destinations/egypt/malls/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://northstars.my/en/destinations/egypt/malls/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://northstars.my/ar/destinations/egypt/malls/" />
+    <xhtml:link rel="alternate" hreflang="ms" href="https://northstars.my/ms/destinations/egypt/malls/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://northstars.my/en/destinations/egypt/malls/" />
+  </url>
+  <url>
+    <loc>https://northstars.my/en/destinations/egypt/offers/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://northstars.my/en/destinations/egypt/offers/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://northstars.my/ar/destinations/egypt/offers/" />
+    <xhtml:link rel="alternate" hreflang="ms" href="https://northstars.my/ms/destinations/egypt/offers/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://northstars.my/en/destinations/egypt/offers/" />
+  </url>
+  <url>
+    <loc>https://northstars.my/en/destinations/egypt/restaurants/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://northstars.my/en/destinations/egypt/restaurants/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://northstars.my/ar/destinations/egypt/restaurants/" />
+    <xhtml:link rel="alternate" hreflang="ms" href="https://northstars.my/ms/destinations/egypt/restaurants/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://northstars.my/en/destinations/egypt/restaurants/" />
+  </url>
+  <url>
+    <loc>https://northstars.my/en/destinations/egypt/weather/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://northstars.my/en/destinations/egypt/weather/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://northstars.my/ar/destinations/egypt/weather/" />
+    <xhtml:link rel="alternate" hreflang="ms" href="https://northstars.my/ms/destinations/egypt/weather/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://northstars.my/en/destinations/egypt/weather/" />
+  </url>
+  <url>
+    <loc>https://northstars.my/en/destinations/indonesia/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://northstars.my/en/destinations/indonesia/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://northstars.my/ar/destinations/indonesia/" />
+    <xhtml:link rel="alternate" hreflang="ms" href="https://northstars.my/ms/destinations/indonesia/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://northstars.my/en/destinations/indonesia/" />
+  </url>
+  <url>
+    <loc>https://northstars.my/en/destinations/indonesia/attractions/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://northstars.my/en/destinations/indonesia/attractions/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://northstars.my/ar/destinations/indonesia/attractions/" />
+    <xhtml:link rel="alternate" hreflang="ms" href="https://northstars.my/ms/destinations/indonesia/attractions/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://northstars.my/en/destinations/indonesia/attractions/" />
+  </url>
+  <url>
+    <loc>https://northstars.my/en/destinations/indonesia/cities/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://northstars.my/en/destinations/indonesia/cities/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://northstars.my/ar/destinations/indonesia/cities/" />
+    <xhtml:link rel="alternate" hreflang="ms" href="https://northstars.my/ms/destinations/indonesia/cities/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://northstars.my/en/destinations/indonesia/cities/" />
+  </url>
+  <url>
+    <loc>https://northstars.my/en/destinations/indonesia/hotels/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://northstars.my/en/destinations/indonesia/hotels/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://northstars.my/ar/destinations/indonesia/hotels/" />
+    <xhtml:link rel="alternate" hreflang="ms" href="https://northstars.my/ms/destinations/indonesia/hotels/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://northstars.my/en/destinations/indonesia/hotels/" />
+  </url>
+  <url>
+    <loc>https://northstars.my/en/destinations/indonesia/malls/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://northstars.my/en/destinations/indonesia/malls/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://northstars.my/ar/destinations/indonesia/malls/" />
+    <xhtml:link rel="alternate" hreflang="ms" href="https://northstars.my/ms/destinations/indonesia/malls/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://northstars.my/en/destinations/indonesia/malls/" />
+  </url>
+  <url>
+    <loc>https://northstars.my/en/destinations/indonesia/offers/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://northstars.my/en/destinations/indonesia/offers/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://northstars.my/ar/destinations/indonesia/offers/" />
+    <xhtml:link rel="alternate" hreflang="ms" href="https://northstars.my/ms/destinations/indonesia/offers/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://northstars.my/en/destinations/indonesia/offers/" />
+  </url>
+  <url>
+    <loc>https://northstars.my/en/destinations/indonesia/restaurants/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://northstars.my/en/destinations/indonesia/restaurants/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://northstars.my/ar/destinations/indonesia/restaurants/" />
+    <xhtml:link rel="alternate" hreflang="ms" href="https://northstars.my/ms/destinations/indonesia/restaurants/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://northstars.my/en/destinations/indonesia/restaurants/" />
+  </url>
+  <url>
+    <loc>https://northstars.my/en/destinations/indonesia/weather/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://northstars.my/en/destinations/indonesia/weather/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://northstars.my/ar/destinations/indonesia/weather/" />
+    <xhtml:link rel="alternate" hreflang="ms" href="https://northstars.my/ms/destinations/indonesia/weather/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://northstars.my/en/destinations/indonesia/weather/" />
+  </url>
+  <url>
+    <loc>https://northstars.my/en/destinations/malaysia/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://northstars.my/en/destinations/malaysia/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://northstars.my/ar/destinations/malaysia/" />
+    <xhtml:link rel="alternate" hreflang="ms" href="https://northstars.my/ms/destinations/malaysia/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://northstars.my/en/destinations/malaysia/" />
+  </url>
+  <url>
+    <loc>https://northstars.my/en/destinations/malaysia/attractions/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://northstars.my/en/destinations/malaysia/attractions/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://northstars.my/ar/destinations/malaysia/attractions/" />
+    <xhtml:link rel="alternate" hreflang="ms" href="https://northstars.my/ms/destinations/malaysia/attractions/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://northstars.my/en/destinations/malaysia/attractions/" />
+  </url>
+  <url>
+    <loc>https://northstars.my/en/destinations/malaysia/cities/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://northstars.my/en/destinations/malaysia/cities/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://northstars.my/ar/destinations/malaysia/cities/" />
+    <xhtml:link rel="alternate" hreflang="ms" href="https://northstars.my/ms/destinations/malaysia/cities/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://northstars.my/en/destinations/malaysia/cities/" />
+  </url>
+  <url>
+    <loc>https://northstars.my/en/destinations/malaysia/hotels/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://northstars.my/en/destinations/malaysia/hotels/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://northstars.my/ar/destinations/malaysia/hotels/" />
+    <xhtml:link rel="alternate" hreflang="ms" href="https://northstars.my/ms/destinations/malaysia/hotels/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://northstars.my/en/destinations/malaysia/hotels/" />
+  </url>
+  <url>
+    <loc>https://northstars.my/en/destinations/malaysia/malls/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://northstars.my/en/destinations/malaysia/malls/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://northstars.my/ar/destinations/malaysia/malls/" />
+    <xhtml:link rel="alternate" hreflang="ms" href="https://northstars.my/ms/destinations/malaysia/malls/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://northstars.my/en/destinations/malaysia/malls/" />
+  </url>
+  <url>
+    <loc>https://northstars.my/en/destinations/malaysia/offers/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://northstars.my/en/destinations/malaysia/offers/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://northstars.my/ar/destinations/malaysia/offers/" />
+    <xhtml:link rel="alternate" hreflang="ms" href="https://northstars.my/ms/destinations/malaysia/offers/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://northstars.my/en/destinations/malaysia/offers/" />
+  </url>
+  <url>
+    <loc>https://northstars.my/en/destinations/malaysia/restaurants/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://northstars.my/en/destinations/malaysia/restaurants/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://northstars.my/ar/destinations/malaysia/restaurants/" />
+    <xhtml:link rel="alternate" hreflang="ms" href="https://northstars.my/ms/destinations/malaysia/restaurants/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://northstars.my/en/destinations/malaysia/restaurants/" />
+  </url>
+  <url>
+    <loc>https://northstars.my/en/destinations/malaysia/weather/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://northstars.my/en/destinations/malaysia/weather/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://northstars.my/ar/destinations/malaysia/weather/" />
+    <xhtml:link rel="alternate" hreflang="ms" href="https://northstars.my/ms/destinations/malaysia/weather/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://northstars.my/en/destinations/malaysia/weather/" />
+  </url>
+  <url>
+    <loc>https://northstars.my/en/destinations/maldives/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://northstars.my/en/destinations/maldives/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://northstars.my/ar/destinations/maldives/" />
+    <xhtml:link rel="alternate" hreflang="ms" href="https://northstars.my/ms/destinations/maldives/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://northstars.my/en/destinations/maldives/" />
+  </url>
+  <url>
+    <loc>https://northstars.my/en/destinations/maldives/attractions/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://northstars.my/en/destinations/maldives/attractions/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://northstars.my/ar/destinations/maldives/attractions/" />
+    <xhtml:link rel="alternate" hreflang="ms" href="https://northstars.my/ms/destinations/maldives/attractions/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://northstars.my/en/destinations/maldives/attractions/" />
+  </url>
+  <url>
+    <loc>https://northstars.my/en/destinations/maldives/cities/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://northstars.my/en/destinations/maldives/cities/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://northstars.my/ar/destinations/maldives/cities/" />
+    <xhtml:link rel="alternate" hreflang="ms" href="https://northstars.my/ms/destinations/maldives/cities/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://northstars.my/en/destinations/maldives/cities/" />
+  </url>
+  <url>
+    <loc>https://northstars.my/en/destinations/maldives/hotels/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://northstars.my/en/destinations/maldives/hotels/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://northstars.my/ar/destinations/maldives/hotels/" />
+    <xhtml:link rel="alternate" hreflang="ms" href="https://northstars.my/ms/destinations/maldives/hotels/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://northstars.my/en/destinations/maldives/hotels/" />
+  </url>
+  <url>
+    <loc>https://northstars.my/en/destinations/maldives/malls/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://northstars.my/en/destinations/maldives/malls/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://northstars.my/ar/destinations/maldives/malls/" />
+    <xhtml:link rel="alternate" hreflang="ms" href="https://northstars.my/ms/destinations/maldives/malls/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://northstars.my/en/destinations/maldives/malls/" />
+  </url>
+  <url>
+    <loc>https://northstars.my/en/destinations/maldives/offers/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://northstars.my/en/destinations/maldives/offers/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://northstars.my/ar/destinations/maldives/offers/" />
+    <xhtml:link rel="alternate" hreflang="ms" href="https://northstars.my/ms/destinations/maldives/offers/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://northstars.my/en/destinations/maldives/offers/" />
+  </url>
+  <url>
+    <loc>https://northstars.my/en/destinations/maldives/restaurants/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://northstars.my/en/destinations/maldives/restaurants/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://northstars.my/ar/destinations/maldives/restaurants/" />
+    <xhtml:link rel="alternate" hreflang="ms" href="https://northstars.my/ms/destinations/maldives/restaurants/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://northstars.my/en/destinations/maldives/restaurants/" />
+  </url>
+  <url>
+    <loc>https://northstars.my/en/destinations/maldives/weather/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://northstars.my/en/destinations/maldives/weather/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://northstars.my/ar/destinations/maldives/weather/" />
+    <xhtml:link rel="alternate" hreflang="ms" href="https://northstars.my/ms/destinations/maldives/weather/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://northstars.my/en/destinations/maldives/weather/" />
+  </url>
+  <url>
+    <loc>https://northstars.my/en/destinations/russia/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://northstars.my/en/destinations/russia/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://northstars.my/ar/destinations/russia/" />
+    <xhtml:link rel="alternate" hreflang="ms" href="https://northstars.my/ms/destinations/russia/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://northstars.my/en/destinations/russia/" />
+  </url>
+  <url>
+    <loc>https://northstars.my/en/destinations/russia/attractions/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://northstars.my/en/destinations/russia/attractions/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://northstars.my/ar/destinations/russia/attractions/" />
+    <xhtml:link rel="alternate" hreflang="ms" href="https://northstars.my/ms/destinations/russia/attractions/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://northstars.my/en/destinations/russia/attractions/" />
+  </url>
+  <url>
+    <loc>https://northstars.my/en/destinations/russia/cities/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://northstars.my/en/destinations/russia/cities/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://northstars.my/ar/destinations/russia/cities/" />
+    <xhtml:link rel="alternate" hreflang="ms" href="https://northstars.my/ms/destinations/russia/cities/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://northstars.my/en/destinations/russia/cities/" />
+  </url>
+  <url>
+    <loc>https://northstars.my/en/destinations/russia/hotels/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://northstars.my/en/destinations/russia/hotels/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://northstars.my/ar/destinations/russia/hotels/" />
+    <xhtml:link rel="alternate" hreflang="ms" href="https://northstars.my/ms/destinations/russia/hotels/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://northstars.my/en/destinations/russia/hotels/" />
+  </url>
+  <url>
+    <loc>https://northstars.my/en/destinations/russia/malls/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://northstars.my/en/destinations/russia/malls/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://northstars.my/ar/destinations/russia/malls/" />
+    <xhtml:link rel="alternate" hreflang="ms" href="https://northstars.my/ms/destinations/russia/malls/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://northstars.my/en/destinations/russia/malls/" />
+  </url>
+  <url>
+    <loc>https://northstars.my/en/destinations/russia/offers/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://northstars.my/en/destinations/russia/offers/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://northstars.my/ar/destinations/russia/offers/" />
+    <xhtml:link rel="alternate" hreflang="ms" href="https://northstars.my/ms/destinations/russia/offers/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://northstars.my/en/destinations/russia/offers/" />
+  </url>
+  <url>
+    <loc>https://northstars.my/en/destinations/russia/restaurants/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://northstars.my/en/destinations/russia/restaurants/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://northstars.my/ar/destinations/russia/restaurants/" />
+    <xhtml:link rel="alternate" hreflang="ms" href="https://northstars.my/ms/destinations/russia/restaurants/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://northstars.my/en/destinations/russia/restaurants/" />
+  </url>
+  <url>
+    <loc>https://northstars.my/en/destinations/russia/weather/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://northstars.my/en/destinations/russia/weather/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://northstars.my/ar/destinations/russia/weather/" />
+    <xhtml:link rel="alternate" hreflang="ms" href="https://northstars.my/ms/destinations/russia/weather/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://northstars.my/en/destinations/russia/weather/" />
+  </url>
+  <url>
+    <loc>https://northstars.my/en/destinations/singapore/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://northstars.my/en/destinations/singapore/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://northstars.my/ar/destinations/singapore/" />
+    <xhtml:link rel="alternate" hreflang="ms" href="https://northstars.my/ms/destinations/singapore/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://northstars.my/en/destinations/singapore/" />
+  </url>
+  <url>
+    <loc>https://northstars.my/en/destinations/singapore/attractions/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://northstars.my/en/destinations/singapore/attractions/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://northstars.my/ar/destinations/singapore/attractions/" />
+    <xhtml:link rel="alternate" hreflang="ms" href="https://northstars.my/ms/destinations/singapore/attractions/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://northstars.my/en/destinations/singapore/attractions/" />
+  </url>
+  <url>
+    <loc>https://northstars.my/en/destinations/singapore/cities/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://northstars.my/en/destinations/singapore/cities/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://northstars.my/ar/destinations/singapore/cities/" />
+    <xhtml:link rel="alternate" hreflang="ms" href="https://northstars.my/ms/destinations/singapore/cities/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://northstars.my/en/destinations/singapore/cities/" />
+  </url>
+  <url>
+    <loc>https://northstars.my/en/destinations/singapore/hotels/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://northstars.my/en/destinations/singapore/hotels/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://northstars.my/ar/destinations/singapore/hotels/" />
+    <xhtml:link rel="alternate" hreflang="ms" href="https://northstars.my/ms/destinations/singapore/hotels/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://northstars.my/en/destinations/singapore/hotels/" />
+  </url>
+  <url>
+    <loc>https://northstars.my/en/destinations/singapore/malls/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://northstars.my/en/destinations/singapore/malls/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://northstars.my/ar/destinations/singapore/malls/" />
+    <xhtml:link rel="alternate" hreflang="ms" href="https://northstars.my/ms/destinations/singapore/malls/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://northstars.my/en/destinations/singapore/malls/" />
+  </url>
+  <url>
+    <loc>https://northstars.my/en/destinations/singapore/offers/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://northstars.my/en/destinations/singapore/offers/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://northstars.my/ar/destinations/singapore/offers/" />
+    <xhtml:link rel="alternate" hreflang="ms" href="https://northstars.my/ms/destinations/singapore/offers/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://northstars.my/en/destinations/singapore/offers/" />
+  </url>
+  <url>
+    <loc>https://northstars.my/en/destinations/singapore/restaurants/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://northstars.my/en/destinations/singapore/restaurants/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://northstars.my/ar/destinations/singapore/restaurants/" />
+    <xhtml:link rel="alternate" hreflang="ms" href="https://northstars.my/ms/destinations/singapore/restaurants/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://northstars.my/en/destinations/singapore/restaurants/" />
+  </url>
+  <url>
+    <loc>https://northstars.my/en/destinations/singapore/weather/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://northstars.my/en/destinations/singapore/weather/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://northstars.my/ar/destinations/singapore/weather/" />
+    <xhtml:link rel="alternate" hreflang="ms" href="https://northstars.my/ms/destinations/singapore/weather/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://northstars.my/en/destinations/singapore/weather/" />
+  </url>
+  <url>
+    <loc>https://northstars.my/en/destinations/sri-lanka/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://northstars.my/en/destinations/sri-lanka/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://northstars.my/ar/destinations/sri-lanka/" />
+    <xhtml:link rel="alternate" hreflang="ms" href="https://northstars.my/ms/destinations/sri-lanka/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://northstars.my/en/destinations/sri-lanka/" />
+  </url>
+  <url>
+    <loc>https://northstars.my/en/destinations/sri-lanka/attractions/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://northstars.my/en/destinations/sri-lanka/attractions/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://northstars.my/ar/destinations/sri-lanka/attractions/" />
+    <xhtml:link rel="alternate" hreflang="ms" href="https://northstars.my/ms/destinations/sri-lanka/attractions/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://northstars.my/en/destinations/sri-lanka/attractions/" />
+  </url>
+  <url>
+    <loc>https://northstars.my/en/destinations/sri-lanka/cities/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://northstars.my/en/destinations/sri-lanka/cities/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://northstars.my/ar/destinations/sri-lanka/cities/" />
+    <xhtml:link rel="alternate" hreflang="ms" href="https://northstars.my/ms/destinations/sri-lanka/cities/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://northstars.my/en/destinations/sri-lanka/cities/" />
+  </url>
+  <url>
+    <loc>https://northstars.my/en/destinations/sri-lanka/hotels/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://northstars.my/en/destinations/sri-lanka/hotels/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://northstars.my/ar/destinations/sri-lanka/hotels/" />
+    <xhtml:link rel="alternate" hreflang="ms" href="https://northstars.my/ms/destinations/sri-lanka/hotels/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://northstars.my/en/destinations/sri-lanka/hotels/" />
+  </url>
+  <url>
+    <loc>https://northstars.my/en/destinations/sri-lanka/malls/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://northstars.my/en/destinations/sri-lanka/malls/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://northstars.my/ar/destinations/sri-lanka/malls/" />
+    <xhtml:link rel="alternate" hreflang="ms" href="https://northstars.my/ms/destinations/sri-lanka/malls/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://northstars.my/en/destinations/sri-lanka/malls/" />
+  </url>
+  <url>
+    <loc>https://northstars.my/en/destinations/sri-lanka/offers/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://northstars.my/en/destinations/sri-lanka/offers/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://northstars.my/ar/destinations/sri-lanka/offers/" />
+    <xhtml:link rel="alternate" hreflang="ms" href="https://northstars.my/ms/destinations/sri-lanka/offers/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://northstars.my/en/destinations/sri-lanka/offers/" />
+  </url>
+  <url>
+    <loc>https://northstars.my/en/destinations/sri-lanka/restaurants/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://northstars.my/en/destinations/sri-lanka/restaurants/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://northstars.my/ar/destinations/sri-lanka/restaurants/" />
+    <xhtml:link rel="alternate" hreflang="ms" href="https://northstars.my/ms/destinations/sri-lanka/restaurants/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://northstars.my/en/destinations/sri-lanka/restaurants/" />
+  </url>
+  <url>
+    <loc>https://northstars.my/en/destinations/sri-lanka/weather/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://northstars.my/en/destinations/sri-lanka/weather/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://northstars.my/ar/destinations/sri-lanka/weather/" />
+    <xhtml:link rel="alternate" hreflang="ms" href="https://northstars.my/ms/destinations/sri-lanka/weather/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://northstars.my/en/destinations/sri-lanka/weather/" />
+  </url>
+  <url>
+    <loc>https://northstars.my/en/destinations/thailand/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://northstars.my/en/destinations/thailand/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://northstars.my/ar/destinations/thailand/" />
+    <xhtml:link rel="alternate" hreflang="ms" href="https://northstars.my/ms/destinations/thailand/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://northstars.my/en/destinations/thailand/" />
+  </url>
+  <url>
+    <loc>https://northstars.my/en/destinations/thailand/attractions/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://northstars.my/en/destinations/thailand/attractions/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://northstars.my/ar/destinations/thailand/attractions/" />
+    <xhtml:link rel="alternate" hreflang="ms" href="https://northstars.my/ms/destinations/thailand/attractions/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://northstars.my/en/destinations/thailand/attractions/" />
+  </url>
+  <url>
+    <loc>https://northstars.my/en/destinations/thailand/cities/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://northstars.my/en/destinations/thailand/cities/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://northstars.my/ar/destinations/thailand/cities/" />
+    <xhtml:link rel="alternate" hreflang="ms" href="https://northstars.my/ms/destinations/thailand/cities/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://northstars.my/en/destinations/thailand/cities/" />
+  </url>
+  <url>
+    <loc>https://northstars.my/en/destinations/thailand/hotels/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://northstars.my/en/destinations/thailand/hotels/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://northstars.my/ar/destinations/thailand/hotels/" />
+    <xhtml:link rel="alternate" hreflang="ms" href="https://northstars.my/ms/destinations/thailand/hotels/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://northstars.my/en/destinations/thailand/hotels/" />
+  </url>
+  <url>
+    <loc>https://northstars.my/en/destinations/thailand/malls/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://northstars.my/en/destinations/thailand/malls/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://northstars.my/ar/destinations/thailand/malls/" />
+    <xhtml:link rel="alternate" hreflang="ms" href="https://northstars.my/ms/destinations/thailand/malls/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://northstars.my/en/destinations/thailand/malls/" />
+  </url>
+  <url>
+    <loc>https://northstars.my/en/destinations/thailand/offers/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://northstars.my/en/destinations/thailand/offers/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://northstars.my/ar/destinations/thailand/offers/" />
+    <xhtml:link rel="alternate" hreflang="ms" href="https://northstars.my/ms/destinations/thailand/offers/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://northstars.my/en/destinations/thailand/offers/" />
+  </url>
+  <url>
+    <loc>https://northstars.my/en/destinations/thailand/restaurants/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://northstars.my/en/destinations/thailand/restaurants/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://northstars.my/ar/destinations/thailand/restaurants/" />
+    <xhtml:link rel="alternate" hreflang="ms" href="https://northstars.my/ms/destinations/thailand/restaurants/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://northstars.my/en/destinations/thailand/restaurants/" />
+  </url>
+  <url>
+    <loc>https://northstars.my/en/destinations/thailand/weather/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://northstars.my/en/destinations/thailand/weather/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://northstars.my/ar/destinations/thailand/weather/" />
+    <xhtml:link rel="alternate" hreflang="ms" href="https://northstars.my/ms/destinations/thailand/weather/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://northstars.my/en/destinations/thailand/weather/" />
+  </url>
+  <url>
+    <loc>https://northstars.my/en/destinations/turkey/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://northstars.my/en/destinations/turkey/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://northstars.my/ar/destinations/turkey/" />
+    <xhtml:link rel="alternate" hreflang="ms" href="https://northstars.my/ms/destinations/turkey/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://northstars.my/en/destinations/turkey/" />
+  </url>
+  <url>
+    <loc>https://northstars.my/en/destinations/turkey/attractions/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://northstars.my/en/destinations/turkey/attractions/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://northstars.my/ar/destinations/turkey/attractions/" />
+    <xhtml:link rel="alternate" hreflang="ms" href="https://northstars.my/ms/destinations/turkey/attractions/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://northstars.my/en/destinations/turkey/attractions/" />
+  </url>
+  <url>
+    <loc>https://northstars.my/en/destinations/turkey/cities/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://northstars.my/en/destinations/turkey/cities/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://northstars.my/ar/destinations/turkey/cities/" />
+    <xhtml:link rel="alternate" hreflang="ms" href="https://northstars.my/ms/destinations/turkey/cities/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://northstars.my/en/destinations/turkey/cities/" />
+  </url>
+  <url>
+    <loc>https://northstars.my/en/destinations/turkey/hotels/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://northstars.my/en/destinations/turkey/hotels/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://northstars.my/ar/destinations/turkey/hotels/" />
+    <xhtml:link rel="alternate" hreflang="ms" href="https://northstars.my/ms/destinations/turkey/hotels/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://northstars.my/en/destinations/turkey/hotels/" />
+  </url>
+  <url>
+    <loc>https://northstars.my/en/destinations/turkey/malls/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://northstars.my/en/destinations/turkey/malls/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://northstars.my/ar/destinations/turkey/malls/" />
+    <xhtml:link rel="alternate" hreflang="ms" href="https://northstars.my/ms/destinations/turkey/malls/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://northstars.my/en/destinations/turkey/malls/" />
+  </url>
+  <url>
+    <loc>https://northstars.my/en/destinations/turkey/offers/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://northstars.my/en/destinations/turkey/offers/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://northstars.my/ar/destinations/turkey/offers/" />
+    <xhtml:link rel="alternate" hreflang="ms" href="https://northstars.my/ms/destinations/turkey/offers/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://northstars.my/en/destinations/turkey/offers/" />
+  </url>
+  <url>
+    <loc>https://northstars.my/en/destinations/turkey/restaurants/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://northstars.my/en/destinations/turkey/restaurants/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://northstars.my/ar/destinations/turkey/restaurants/" />
+    <xhtml:link rel="alternate" hreflang="ms" href="https://northstars.my/ms/destinations/turkey/restaurants/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://northstars.my/en/destinations/turkey/restaurants/" />
+  </url>
+  <url>
+    <loc>https://northstars.my/en/destinations/turkey/weather/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://northstars.my/en/destinations/turkey/weather/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://northstars.my/ar/destinations/turkey/weather/" />
+    <xhtml:link rel="alternate" hreflang="ms" href="https://northstars.my/ms/destinations/turkey/weather/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://northstars.my/en/destinations/turkey/weather/" />
+  </url>
+  <url>
+    <loc>https://northstars.my/en/destinations/united-kingdom/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://northstars.my/en/destinations/united-kingdom/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://northstars.my/ar/destinations/united-kingdom/" />
+    <xhtml:link rel="alternate" hreflang="ms" href="https://northstars.my/ms/destinations/united-kingdom/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://northstars.my/en/destinations/united-kingdom/" />
+  </url>
+  <url>
+    <loc>https://northstars.my/en/destinations/united-kingdom/attractions/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://northstars.my/en/destinations/united-kingdom/attractions/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://northstars.my/ar/destinations/united-kingdom/attractions/" />
+    <xhtml:link rel="alternate" hreflang="ms" href="https://northstars.my/ms/destinations/united-kingdom/attractions/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://northstars.my/en/destinations/united-kingdom/attractions/" />
+  </url>
+  <url>
+    <loc>https://northstars.my/en/destinations/united-kingdom/cities/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://northstars.my/en/destinations/united-kingdom/cities/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://northstars.my/ar/destinations/united-kingdom/cities/" />
+    <xhtml:link rel="alternate" hreflang="ms" href="https://northstars.my/ms/destinations/united-kingdom/cities/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://northstars.my/en/destinations/united-kingdom/cities/" />
+  </url>
+  <url>
+    <loc>https://northstars.my/en/destinations/united-kingdom/hotels/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://northstars.my/en/destinations/united-kingdom/hotels/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://northstars.my/ar/destinations/united-kingdom/hotels/" />
+    <xhtml:link rel="alternate" hreflang="ms" href="https://northstars.my/ms/destinations/united-kingdom/hotels/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://northstars.my/en/destinations/united-kingdom/hotels/" />
+  </url>
+  <url>
+    <loc>https://northstars.my/en/destinations/united-kingdom/malls/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://northstars.my/en/destinations/united-kingdom/malls/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://northstars.my/ar/destinations/united-kingdom/malls/" />
+    <xhtml:link rel="alternate" hreflang="ms" href="https://northstars.my/ms/destinations/united-kingdom/malls/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://northstars.my/en/destinations/united-kingdom/malls/" />
+  </url>
+  <url>
+    <loc>https://northstars.my/en/destinations/united-kingdom/offers/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://northstars.my/en/destinations/united-kingdom/offers/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://northstars.my/ar/destinations/united-kingdom/offers/" />
+    <xhtml:link rel="alternate" hreflang="ms" href="https://northstars.my/ms/destinations/united-kingdom/offers/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://northstars.my/en/destinations/united-kingdom/offers/" />
+  </url>
+  <url>
+    <loc>https://northstars.my/en/destinations/united-kingdom/restaurants/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://northstars.my/en/destinations/united-kingdom/restaurants/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://northstars.my/ar/destinations/united-kingdom/restaurants/" />
+    <xhtml:link rel="alternate" hreflang="ms" href="https://northstars.my/ms/destinations/united-kingdom/restaurants/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://northstars.my/en/destinations/united-kingdom/restaurants/" />
+  </url>
+  <url>
+    <loc>https://northstars.my/en/destinations/united-kingdom/weather/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://northstars.my/en/destinations/united-kingdom/weather/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://northstars.my/ar/destinations/united-kingdom/weather/" />
+    <xhtml:link rel="alternate" hreflang="ms" href="https://northstars.my/ms/destinations/united-kingdom/weather/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://northstars.my/en/destinations/united-kingdom/weather/" />
+  </url>
+  <url>
+    <loc>https://northstars.my/en/destinations/vietnam/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://northstars.my/en/destinations/vietnam/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://northstars.my/ar/destinations/vietnam/" />
+    <xhtml:link rel="alternate" hreflang="ms" href="https://northstars.my/ms/destinations/vietnam/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://northstars.my/en/destinations/vietnam/" />
+  </url>
+  <url>
+    <loc>https://northstars.my/en/destinations/vietnam/attractions/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://northstars.my/en/destinations/vietnam/attractions/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://northstars.my/ar/destinations/vietnam/attractions/" />
+    <xhtml:link rel="alternate" hreflang="ms" href="https://northstars.my/ms/destinations/vietnam/attractions/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://northstars.my/en/destinations/vietnam/attractions/" />
+  </url>
+  <url>
+    <loc>https://northstars.my/en/destinations/vietnam/cities/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://northstars.my/en/destinations/vietnam/cities/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://northstars.my/ar/destinations/vietnam/cities/" />
+    <xhtml:link rel="alternate" hreflang="ms" href="https://northstars.my/ms/destinations/vietnam/cities/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://northstars.my/en/destinations/vietnam/cities/" />
+  </url>
+  <url>
+    <loc>https://northstars.my/en/destinations/vietnam/hotels/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://northstars.my/en/destinations/vietnam/hotels/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://northstars.my/ar/destinations/vietnam/hotels/" />
+    <xhtml:link rel="alternate" hreflang="ms" href="https://northstars.my/ms/destinations/vietnam/hotels/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://northstars.my/en/destinations/vietnam/hotels/" />
+  </url>
+  <url>
+    <loc>https://northstars.my/en/destinations/vietnam/malls/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://northstars.my/en/destinations/vietnam/malls/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://northstars.my/ar/destinations/vietnam/malls/" />
+    <xhtml:link rel="alternate" hreflang="ms" href="https://northstars.my/ms/destinations/vietnam/malls/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://northstars.my/en/destinations/vietnam/malls/" />
+  </url>
+  <url>
+    <loc>https://northstars.my/en/destinations/vietnam/offers/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://northstars.my/en/destinations/vietnam/offers/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://northstars.my/ar/destinations/vietnam/offers/" />
+    <xhtml:link rel="alternate" hreflang="ms" href="https://northstars.my/ms/destinations/vietnam/offers/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://northstars.my/en/destinations/vietnam/offers/" />
+  </url>
+  <url>
+    <loc>https://northstars.my/en/destinations/vietnam/restaurants/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://northstars.my/en/destinations/vietnam/restaurants/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://northstars.my/ar/destinations/vietnam/restaurants/" />
+    <xhtml:link rel="alternate" hreflang="ms" href="https://northstars.my/ms/destinations/vietnam/restaurants/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://northstars.my/en/destinations/vietnam/restaurants/" />
+  </url>
+  <url>
+    <loc>https://northstars.my/en/destinations/vietnam/weather/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://northstars.my/en/destinations/vietnam/weather/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://northstars.my/ar/destinations/vietnam/weather/" />
+    <xhtml:link rel="alternate" hreflang="ms" href="https://northstars.my/ms/destinations/vietnam/weather/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://northstars.my/en/destinations/vietnam/weather/" />
+  </url>
+  <url>
+    <loc>https://northstars.my/en/packages/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://northstars.my/en/packages/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://northstars.my/ar/packages/" />
+    <xhtml:link rel="alternate" hreflang="ms" href="https://northstars.my/ms/packages/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://northstars.my/en/packages/" />
+  </url>
+  <url>
+    <loc>https://northstars.my/en/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://northstars.my/en/privacy/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://northstars.my/ar/privacy/" />
+    <xhtml:link rel="alternate" hreflang="ms" href="https://northstars.my/ms/privacy/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://northstars.my/en/privacy/" />
+  </url>
+  <url>
+    <loc>https://northstars.my/en/search/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://northstars.my/en/search/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://northstars.my/ar/search/" />
+    <xhtml:link rel="alternate" hreflang="ms" href="https://northstars.my/ms/search/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://northstars.my/en/search/" />
+  </url>
+  <url>
+    <loc>https://northstars.my/en/services/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://northstars.my/en/services/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://northstars.my/ar/services/" />
+    <xhtml:link rel="alternate" hreflang="ms" href="https://northstars.my/ms/services/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://northstars.my/en/services/" />
+  </url>
+  <url>
+    <loc>https://northstars.my/en/terms/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://northstars.my/en/terms/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://northstars.my/ar/terms/" />
+    <xhtml:link rel="alternate" hreflang="ms" href="https://northstars.my/ms/terms/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://northstars.my/en/terms/" />
+  </url>
+  <url>
+    <loc>https://northstars.my/en/testimonials/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://northstars.my/en/testimonials/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://northstars.my/ar/testimonials/" />
+    <xhtml:link rel="alternate" hreflang="ms" href="https://northstars.my/ms/testimonials/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://northstars.my/en/testimonials/" />
+  </url>
+  <url>
+    <loc>https://northstars.my/en/tips/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://northstars.my/en/tips/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://northstars.my/ar/tips/" />
+    <xhtml:link rel="alternate" hreflang="ms" href="https://northstars.my/ms/tips/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://northstars.my/en/tips/" />
+  </url>
+  <url>
+    <loc>https://northstars.my/en/tips/best-time-to-visit-malaysia/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://northstars.my/en/tips/best-time-to-visit-malaysia/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://northstars.my/ar/tips/best-time-to-visit-malaysia/" />
+    <xhtml:link rel="alternate" hreflang="ms" href="https://northstars.my/ms/tips/best-time-to-visit-malaysia/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://northstars.my/en/tips/best-time-to-visit-malaysia/" />
+  </url>
+  <url>
+    <loc>https://northstars.my/en/tips/family-travel-tips/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://northstars.my/en/tips/family-travel-tips/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://northstars.my/ar/tips/family-travel-tips/" />
+    <xhtml:link rel="alternate" hreflang="ms" href="https://northstars.my/ms/tips/family-travel-tips/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://northstars.my/en/tips/family-travel-tips/" />
+  </url>
+  <url>
+    <loc>https://northstars.my/en/tips/halal-food-guide-malaysia/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://northstars.my/en/tips/halal-food-guide-malaysia/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://northstars.my/ar/tips/halal-food-guide-malaysia/" />
+    <xhtml:link rel="alternate" hreflang="ms" href="https://northstars.my/ms/tips/halal-food-guide-malaysia/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://northstars.my/en/tips/halal-food-guide-malaysia/" />
+  </url>
+  <url>
+    <loc>https://northstars.my/en/tips/money-and-payments-malaysia/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://northstars.my/en/tips/money-and-payments-malaysia/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://northstars.my/ar/tips/money-and-payments-malaysia/" />
+    <xhtml:link rel="alternate" hreflang="ms" href="https://northstars.my/ms/tips/money-and-payments-malaysia/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://northstars.my/en/tips/money-and-payments-malaysia/" />
+  </url>
+  <url>
+    <loc>https://northstars.my/en/tips/what-to-pack-tropical-holiday/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://northstars.my/en/tips/what-to-pack-tropical-holiday/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://northstars.my/ar/tips/what-to-pack-tropical-holiday/" />
+    <xhtml:link rel="alternate" hreflang="ms" href="https://northstars.my/ms/tips/what-to-pack-tropical-holiday/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://northstars.my/en/tips/what-to-pack-tropical-holiday/" />
+  </url>
+</urlset>

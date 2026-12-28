@@ -6,12 +6,26 @@
   "language": {
     "label": "Bahasa"
   },
+  "currency": {
+    "label": "Mata wang",
+    "note": "Harga lalai dalam SAR dengan RM dalam kurungan · 1 RM = 0.85 SAR · pembayaran dicaj dalam MYR."
+  },
   "nav": {
     "brand": "North Star",
+    "home": "Utama",
+    "destinations": "Destinasi",
     "packages": "Pakej",
-    "howToBook": "Cara tempah",
+    "services": "Perkhidmatan",
+    "tips": "Tip perjalanan",
+    "about": "Tentang kami",
+    "booking": "Tempah sekarang",
     "contact": "Hubungi",
-    "whatsapp": "WhatsApp kami"
+    "howToBook": "Cara tempah",
+    "whatsapp": "WhatsApp kami",
+    "menu": "Menu",
+    "allDestinations": "Semua destinasi",
+    "search": "Cari",
+    "close": "Tutup"
   },
   "heroTabs": {
     "label": "Bahagian halaman",
@@ -55,7 +69,7 @@
   "destinations": {
     "eyebrow": "Destinasi lain",
     "title": "Nak ke tempat lain?",
-    "lead": "Pilih destinasi untuk bertanya kepada kami.",
+    "lead": "Pilih destinasi untuk meneroka panduan, hotel, makanan dan tawaran kami.",
     "message": "Helo North Star, saya ingin melancong ke {destination}."
   },
   "booking": {
@@ -86,7 +100,12 @@
     "role": "Eksekutif Sokongan Pelanggan",
     "contact": "Hubungi",
     "phone": "Telefon",
-    "whatsapp": "WhatsApp"
+    "whatsapp": "WhatsApp",
+    "explore": "Jelajah",
+    "legal": "Maklumat",
+    "privacy": "Dasar privasi",
+    "terms": "Terma perkhidmatan",
+    "rights": "Hak cipta terpelihara."
   },
   "float": {
     "cta": "Sembang di WhatsApp"
@@ -95,6 +114,224 @@
     "from": "Dari",
     "ask": "Tanya tentang pakej ini",
     "packageMessage": "Helo North Star, saya berminat dengan: {name} ({route}), dari RM {price}. Tarikh perjalanan saya ialah: ",
-    "tripPlanningMessage": "Helo North Star, saya perlukan bantuan merancang perjalanan."
+    "tripPlanningMessage": "Helo North Star, saya perlukan bantuan merancang perjalanan.",
+    "viewDetails": "Lihat butiran",
+    "explore": "Terokai",
+    "readMore": "Baca lagi",
+    "bookNow": "Tempah sekarang",
+    "askOnWhatsApp": "Tanya di WhatsApp",
+    "forTwo": "untuk dua pengembara",
+    "perPerson": "seorang",
+    "perCar": "setiap kereta",
+    "backToTop": "Kembali ke atas",
+    "home": "Utama",
+    "search": "Cari",
+    "noResults": "Tiada hasil untuk carian anda.",
+    "night": "malam",
+    "day": "hari",
+    "minRead": "min bacaan",
+    "stars": "bintang"
+  },
+  "pages": {
+    "destinations": {
+      "eyebrow": "Ke mana seterusnya?",
+      "title": "Destinasi",
+      "lead": "Pilih negara untuk menyemak bandar, tarikan, hotel, restoran, cuaca dan tawaran percutian."
+    },
+    "country": {
+      "eyebrow": "Panduan destinasi",
+      "overview": "Gambaran",
+      "cities": "Bandar",
+      "attractions": "Tarikan",
+      "hotels": "Hotel",
+      "restaurants": "Restoran",
+      "malls": "Pusat beli-belah",
+      "weather": "Cuaca",
+      "offers": "Tawaran",
+      "quickFacts": "Fakta ringkas",
+      "bestTime": "Masa terbaik",
+      "currency": "Mata wang",
+      "language": "Bahasa",
+      "visa": "Visa",
+      "citiesLead": "Tempat tinggal dan perkara untuk dilihat di setiap bandar.",
+      "attractionsLead": "Mercu tanda dan pengalaman yang wajar dirancang dalam perjalanan anda.",
+      "hotelsLead": "Penginapan pilihan untuk setiap bajet — tanya kami kadar semasa.",
+      "restaurantsLead": "Tempat mesra halal yang digemari pengembara kami.",
+      "mallsLead": "Pusat membeli-belah yang wajar singgah antara lawatan.",
+      "weatherLead": "Suhu biasa dan bulan terbaik untuk melancong.",
+      "offersLead": "Percutian siap sedia di destinasi ini — semua harga adalah contoh dan disahkan atas permintaan.",
+      "city": "Bandar",
+      "cuisine": "Masakan",
+      "askHotel": "Tanya tentang hotel ini",
+      "askAttraction": "Tambah ke perjalanan saya",
+      "askRestaurant": "Tanya tentang tempat ini",
+      "askOffer": "Tanya tentang tawaran ini",
+      "viewAllOffers": "Lihat semua tawaran",
+      "otherDestinations": "Terokai destinasi lain"
+    },
+    "packages": {
+      "eyebrow": "Idea percutian",
+      "title": "Pakej & tawaran",
+      "lead": "Percutian Malaysia serba lengkap serta tawaran untuk destinasi lain. Setiap harga disahkan untuk tarikh anda di WhatsApp."
+    },
+    "services": {
+      "eyebrow": "Apa yang kami uruskan",
+      "title": "Perkhidmatan pelancongan kami",
+      "lead": "Dari penerbangan dan hotel ke pemandu peribadi, lawatan dan visa — semua yang anda perlukan untuk perjalanan lancar."
+    },
+    "about": {
+      "eyebrow": "Tentang kami",
+      "title": "Melancong bersama North Star",
+      "lead": "Pasukan pelancongan berpangkalan di Malaysia yang membina percutian mudah dan teratur untuk pengembara Teluk dan Asia.",
+      "storyTitle": "Siapa kami",
+      "story": [
+        "North Star Travel merancang percutian di seluruh Malaysia dan Asia. Kami menggabungkan pengetahuan tempatan di Kuala Lumpur, Pulau Pinang, Langkawi dan tempat lain dengan sokongan berbahasa Arab.",
+        "Percutian kami dibina untuk setiap keluarga: penerbangan domestik, hotel, pemandu peribadi, makanan halal dan lawatan disusun mengikut tarikh dan bajet anda.",
+        "Sama ada perjalanan pertama atau kesepuluh ke Malaysia, kami membalas dengan pantas di WhatsApp dan kekal bersama anda dari ketibaan hingga keberangkatan."
+      ],
+      "valuesTitle": "Mengapa pengembara memilih kami",
+      "values": [
+        { "title": "Kehadiran tempatan", "body": "Pasukan di Malaysia, bukan enjin tempahan tanpa muka." },
+        { "title": "Harga jelas", "body": "Satu harga jumlah dengan penyenaraian inklusi sebelum anda membayar." },
+        { "title": "Mesra Muslim", "body": "Makanan halal, perhentian solat dan hotel sopan sebagai standard." },
+        { "title": "Balasan pantas", "body": "Sokongan WhatsApp sebelum, semasa dan selepas perjalanan." }
+      ],
+      "teamTitle": "Kenali pasukan kami",
+      "faqTitle": "Soalan lazim"
+    },
+    "tips": {
+      "eyebrow": "Jurnal perjalanan",
+      "title": "Tip & panduan perjalanan",
+      "lead": "Nasihat praktikal daripada pasukan kami untuk merancang percutian Malaysia dan Asia anda.",
+      "backToList": "Semua tip perjalanan",
+      "writtenBy": "Oleh pasukan North Star"
+    },
+    "testimonials": {
+      "eyebrow": "Kisah pengembara",
+      "title": "Apa kata pengembara kami",
+      "lead": "Maklum balas sebenar daripada keluarga dan pasangan yang melancong bersama North Star."
+    },
+    "consultation": {
+      "eyebrow": "Konsultasi perjalanan",
+      "title": "Rancang perjalanan anda bersama pakar pelancongan",
+      "lead": "Panggilan video langsung secara persendirian di Google Meet bersama pasukan kami. Bayar {price} untuk menempah sesi anda dan kami akan menghubungi anda untuk menetapkan masa.",
+      "badge": "30 minit · Google Meet",
+      "price": "10",
+      "duration": "30 minit",
+      "platform": "Google Meet",
+      "includedTitle": "Apa yang anda dapat",
+      "included": [
+        "Konsultasi video langsung satu-satu di Google Meet (30 minit)",
+        "Nasihat tentang destinasi, hotel, pengangkutan dan makanan halal",
+        "Rangka itinerari tersuai dan bajet realistik untuk perjalanan anda",
+        "Kami boleh memanjangkan panggilan jika lebih masa diperlukan"
+      ],
+      "stepsTitle": "Cara ia berfungsi",
+      "steps": [
+        { "title": "Isi butiran anda", "body": "Beritahu nama, saiz kumpulan, tarikh anggaran dan bajet anda." },
+        { "title": "Bayar {price} dengan Stripe", "body": "Pembayaran kad yang selamat di Stripe. Konsultasi anda ditempah." },
+        { "title": "Kami hubungi anda", "body": "Pasukan kami menghubungi anda untuk menetapkan masa yang sesuai." },
+        { "title": "Panggilan Google Meet", "body": "Panggilan video langsung 30 minit; kami boleh memanjangkannya jika perlu." }
+      ],
+      "formTitle": "Tempah konsultasi anda",
+      "formLead": "Isi maklumat asas ini, kemudian teruskan ke pembayaran selamat.",
+      "name": "Nama penuh",
+      "people": "Jumlah keseluruhan pengembara",
+      "date": "Tarikh perjalanan anggaran (jika ada)",
+      "datePlaceholder": "cth. Disember 2026 — atau belum pasti",
+      "budget": "Bajet anggaran (RM)",
+      "budgetPlaceholder": "cth. 4,000 – 6,000",
+      "submit": "Teruskan ke pembayaran selamat",
+      "secureNote": "Anda akan dialihkan ke pembayaran selamat Stripe. Butiran kad diurus oleh Stripe, bukan oleh kami.",
+      "invalid": "Sila masukkan nama dan jumlah keseluruhan pengembara.",
+      "afterNote": "Selepas pembayaran kami akan menghubungi anda di WhatsApp atau e-mel untuk mengatur panggilan Google Meet. Konsultasi adalah 30 minit; kami boleh memanjangkan masa jika perlu."
+    },
+    "consultationSuccess": {
+      "eyebrow": "Pembayaran diterima",
+      "title": "Konsultasi anda telah ditempah",
+      "lead": "Terima kasih atas pembayaran anda. Pasukan kami akan menghubungi anda dalam masa 24 jam untuk mengatur konsultasi video langsung 30 minit di Google Meet. Kami boleh memanjangkan masa jika perlu.",
+      "detailsTitle": "Butiran anda",
+      "people": "Pengembara",
+      "date": "Tarikh anggaran",
+      "budget": "Bajet anggaran",
+      "whatsapp": "Hantar butiran anda di WhatsApp",
+      "whatsappMessage": "Helo North Star, saya telah membayar konsultasi perjalanan RM 10. Butiran saya:",
+      "notPaid": "Sampai ke halaman ini tanpa membayar? Hubungi kami di WhatsApp dan kami akan membantu.",
+      "back": "Kembali ke utama"
+    },
+    "pay": {
+      "eyebrow": "Sebut harga khas",
+      "title": "Lihat dan bayar sebut harga anda",
+      "lead": "Masukkan alamat e-mel dan kod tempahan daripada mesej sebut harga anda untuk melihat harga peribadi dan membayar dengan selamat.",
+      "email": "Alamat e-mel",
+      "emailPlaceholder": "anda@contoh.com",
+      "code": "Kod tempahan",
+      "codePlaceholder": "NS-XXXXXX",
+      "submit": "Lihat sebut harga saya",
+      "loading": "Menyemak sebut harga anda…",
+      "invalid": "Sila masukkan alamat e-mel dan kod tempahan anda.",
+      "noMatch": "Kami tidak menemui sebut harga aktif untuk butiran tersebut. Sila semak e-mel dan kod tempahan, atau hubungi kami di WhatsApp.",
+      "errorGeneric": "Ralat berlaku semasa menyemak sebut harga anda. Sila cuba lagi.",
+      "resultEyebrow": "Sebut harga peribadi anda",
+      "amount": "Jumlah",
+      "notes": "Nota",
+      "expires": "Sah sehingga",
+      "payNow": "Bayar sekarang",
+      "secureNote": "Pembayaran kad selamat melalui Stripe. Anda akan dialihkan ke pembayaran Stripe.",
+      "help": "Perlukan bantuan? Hubungi kami di WhatsApp."
+    },
+    "booking": {
+      "eyebrow": "Rancang percutian anda",
+      "title": "Permintaan tempahan",
+      "lead": "Isi borang dan kami akan hantar butiran di WhatsApp bersama ketersediaan dan harga akhir. Tiada pembayaran dibuat dalam talian.",
+      "name": "Nama penuh",
+      "email": "E-mel",
+      "phone": "WhatsApp / telefon",
+      "country": "Negara kediaman",
+      "destination": "Destinasi",
+      "package": "Pakej",
+      "date": "Tarikh perjalanan pilihan",
+      "adults": "Dewasa",
+      "children": "Kanak-kanak",
+      "nights": "Malam",
+      "notes": "Nota atau permintaan khas",
+      "notesPlaceholder": "Lapangan terbang ketibaan, makanan halal, kerusi kanak-kanak, apa-apa lagi…",
+      "submit": "Hantar permintaan di WhatsApp",
+      "emailFallback": "Atau e-mel kami",
+      "choose": "Pilih…",
+      "notSure": "Belum pasti",
+      "required": "Diperlukan",
+      "privacy": "Kami hanya menggunakan butiran anda untuk menjawab pertanyaan ini."
+    },
+    "contact": {
+      "eyebrow": "Hubungi kami",
+      "title": "Hubungi kami",
+      "lead": "WhatsApp ialah cara terpantas untuk menghubungi kami. Anda juga boleh menelefon, e-mel atau menggunakan borang.",
+      "formTitle": "Hantar mesej",
+      "name": "Nama",
+      "email": "E-mel",
+      "phone": "Telefon / WhatsApp",
+      "message": "Mesej",
+      "messagePlaceholder": "Bagaimana kami boleh membantu?",
+      "submit": "Hantar di WhatsApp",
+      "branchesTitle": "Meja kami di Malaysia",
+      "hoursTitle": "Waktu operasi",
+      "hours": "Harian 9:00 – 21:00 (waktu Malaysia)",
+      "faqTitle": "Jawapan pantas"
+    },
+    "search": {
+      "eyebrow": "Carian laman",
+      "title": "Cari northstars.my",
+      "placeholder": "Cari destinasi, hotel, tip…",
+      "results": "hasil",
+      "noResults": "Tiada hasil. Cuba nama bandar, negara atau pakej.",
+      "tryAlso": "Cuba:",
+      "suggestions": ["Malaysia", "Langkawi", "Makanan halal", "Tempahan", "Gua Batu"]
+    },
+    "notFound": {
+      "title": "Halaman tidak dijumpai",
+      "lead": "Halaman yang anda cari mungkin telah dipindahkan atau tidak lagi wujud.",
+      "cta": "Kembali ke utama"
+    }
   }
 }

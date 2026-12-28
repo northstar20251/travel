@@ -10,6 +10,15 @@ export const CONTACT = {
   email: 'northstar20251@gmail.com'
 };
 
+// Travel consultation (RM 10) — live Stripe Payment Link in the NORTH STAR SERVICES account
+// (the same Stripe account used by alyafie.my). Product: "Travel Consultation (30 min)".
+export const CONSULTATION = {
+  stripeLink: 'https://buy.stripe.com/28EaEZ66Jas5ekwfmMcjS0N',
+  productId: 'prod_VtIkbDZeklh0fv',
+  priceId: 'price_1UrW9ORGnsR6KcrLGwq2aNer',
+  price: '10'
+};
+
 const PACKAGE_FEATURES = {
   features: [
     'Domestic flights',

@@ -22,6 +22,19 @@ export function isLocale(value) {
  * to the base English field (`record[field]` or `${field}_en`) whenever a
  * translation is missing or empty.
  */
+/**
+ * loc(value, locale)
+ * Reads a { en, ar, ms } triplet (used by travel-data.mjs) and falls back to English.
+ */
+export function loc(value, locale = DEFAULT_LOCALE) {
+  if (value && typeof value === 'object' && !Array.isArray(value)) {
+    const picked = value[locale];
+    if (typeof picked === 'string' && picked.trim() !== '') return picked;
+    return value[DEFAULT_LOCALE] || value.en || '';
+  }
+  return value === undefined || value === null ? '' : String(value);
+}
+
 export function pickLocalized(record, field, locale = DEFAULT_LOCALE) {
   if (!record || !field) return '';
   const candidates = [`${field}_${locale}`, field, `${field}_${DEFAULT_LOCALE}`];

@@ -16,7 +16,40 @@ Standalone static website for **North Star Travel** — Malaysia holiday package
 
 - `index.html` – language chooser / landing
 - `en/`, `ar/`, `ms/` – localized static pages
-- `assets/` – compiled Tailwind CSS, fonts, logo, switcher script and images
+- `assets/` – compiled Tailwind CSS, fonts, logo, switcher script and images (`search-*.json` indexes)
 - `src/` – source styles, generators and dictionaries for the static pages
+  - `src/content.mjs` – packages, short trips, contact details, consultation Stripe link
+  - `src/currency.mjs` – fixed exchange rates (1 MYR = 0.85 SAR); SAR is the default display, RM shown in brackets; the visitor can switch currency (SAR, AED, KWD, QAR, BHD, OMR, JOD, EGP, USD, EUR, GBP, RM) from the header — rates are written to `assets/currency.js` at build time
+  - `src/travel-data.mjs` – destinations, cities, attractions, hotels, restaurants, malls, weather, offers, services, tips, reviews, FAQ
+  - `src/build.mjs` – builds every page into `en/`, `ar/`, `ms/`, plus `sitemap.xml`, `robots.txt` and the search indexes
+- `404.html` – not-found page (GitHub Pages)
+
+## Pages (per locale)
+
+- `/{locale}/` – home (hero tabs, packages, destinations, services, tips, reviews, how to book)
+- `/{locale}/destinations/` – all destinations
+- `/{locale}/destinations/{country}/` – overview, plus `cities/`, `attractions/`, `hotels/`, `restaurants/`, `malls/`, `weather/`, `offers/`
+- `/{locale}/packages/`, `services/`, `about/`
+- `/{locale}/tips/` and `/{locale}/tips/{slug}/`
+- `/{locale}/testimonials/`, `booking/`, `contact/`, `search/`, `privacy/`, `terms/`
+- `/{locale}/consultation/` – Travel Consultation (RM 10) form → Stripe Payment Link (`buy.stripe.com/28EaEZ66Jas5ekwfmMcjS0N`, NORTH STAR SERVICES account) → `/{locale}/consultation/success/`
+  - Stripe product: `prod_VtIkbDZeklh0fv` · price: `price_1UrW9ORGnsR6KcrLGwq2aNer` (MYR 10, one-time)
+  - Stripe collects "Total people", "Tentative travel date", "Tentative budget" as custom fields; after payment the success page offers a WhatsApp follow-up with the saved form details.
+- `/{locale}/pay/` – custom-quote lookup: visitor enters email + booking code; the browser hashes them (SHA-256) and matches against `data/quotes.json`, then shows the quote and a **Pay now** link to the quote's Stripe Payment Link (`?prefilled_email=`).
+
+## Custom quotes
+
+1. Create a Stripe Payment Link for the quoted amount in the Stripe dashboard (NORTH STAR SERVICES account).
+2. Add the quote to `data/quotes.json` (only a hash is stored — raw emails/codes never enter the repo):
+
+   ```powershell
+   node scripts/add-quote.mjs --email customer@example.com --title "Malaysia 7 days — private tour" --amount "RM 7,900.00" --url "https://buy.stripe.com/..." --notes "Includes hotels, driver" --expires 2027-01-31T23:59:59Z
+   ```
+
+   `--code` is optional (auto-generates `NS-` + 6 characters). The script prints the ready-to-send Brevo email subject/body.
+   Add `--send` to email it through Brevo (requires `BREVO_API_KEY` env var or a git-ignored `brevo.key` file — never commit the key).
+3. Brevo copies (BCC) go to: `northstar20251@gmail.com`, `yusof@northstars.my`, `maryam@northstars.my`, `travel@northstars.my` (see `scripts/brevo.mjs`).
+
+Build: `npm install` then `npm run build`.
 
 This repository is independent of Alyafie Group and hosted separately from the Alyafie website repository. Local maintenance folder: `C:\Users\fucha\Desktop\Maryam\NorthStars_Website` (GitHub Pages + Namecheap DNS; not managed through Cloudflare).

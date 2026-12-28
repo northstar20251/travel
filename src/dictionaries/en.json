@@ -6,12 +6,26 @@
   "language": {
     "label": "Language"
   },
+  "currency": {
+    "label": "Currency",
+    "note": "Prices default to SAR with RM in brackets · 1 RM = 0.85 SAR · payments are charged in MYR."
+  },
   "nav": {
     "brand": "North Star",
+    "home": "Home",
+    "destinations": "Destinations",
     "packages": "Packages",
-    "howToBook": "How to book",
+    "services": "Services",
+    "tips": "Travel tips",
+    "about": "About",
+    "booking": "Book now",
     "contact": "Contact",
-    "whatsapp": "WhatsApp us"
+    "howToBook": "How to book",
+    "whatsapp": "WhatsApp us",
+    "menu": "Menu",
+    "allDestinations": "All destinations",
+    "search": "Search",
+    "close": "Close"
   },
   "heroTabs": {
     "label": "Page sections",
@@ -50,7 +64,7 @@
   "destinations": {
     "eyebrow": "More destinations",
     "title": "Going somewhere else?",
-    "lead": "Choose a destination to ask us about it.",
+    "lead": "Choose a destination to explore our guides, hotels, food and offers.",
     "message": "Hello North Star, I would like a trip to {destination}."
   },
   "booking": {
@@ -81,7 +95,12 @@
     "role": "Customer Support Executive",
     "contact": "Contact",
     "phone": "Phone",
-    "whatsapp": "WhatsApp"
+    "whatsapp": "WhatsApp",
+    "explore": "Explore",
+    "legal": "Information",
+    "privacy": "Privacy policy",
+    "terms": "Terms of service",
+    "rights": "All rights reserved."
   },
   "float": {
     "cta": "Chat on WhatsApp"
@@ -90,6 +109,224 @@
     "from": "From",
     "ask": "Ask about this package",
     "packageMessage": "Hello North Star, I am interested in: {name} ({route}), from RM {price}. My travel dates are: ",
-    "tripPlanningMessage": "Hello North Star, I would like help planning a trip."
+    "tripPlanningMessage": "Hello North Star, I would like help planning a trip.",
+    "viewDetails": "View details",
+    "explore": "Explore",
+    "readMore": "Read more",
+    "bookNow": "Book now",
+    "askOnWhatsApp": "Ask on WhatsApp",
+    "forTwo": "for two travellers",
+    "perPerson": "per person",
+    "perCar": "per car",
+    "backToTop": "Back to top",
+    "home": "Home",
+    "search": "Search",
+    "noResults": "No results match your search.",
+    "night": "nights",
+    "day": "days",
+    "minRead": "min read",
+    "stars": "stars"
+  },
+  "pages": {
+    "destinations": {
+      "eyebrow": "Where to next?",
+      "title": "Destinations",
+      "lead": "Pick a country to browse its cities, attractions, hotels, restaurants, weather and holiday offers."
+    },
+    "country": {
+      "eyebrow": "Destination guide",
+      "overview": "Overview",
+      "cities": "Cities",
+      "attractions": "Attractions",
+      "hotels": "Hotels",
+      "restaurants": "Restaurants",
+      "malls": "Malls",
+      "weather": "Weather",
+      "offers": "Offers",
+      "quickFacts": "Quick facts",
+      "bestTime": "Best time",
+      "currency": "Currency",
+      "language": "Language",
+      "visa": "Visa",
+      "citiesLead": "Where to stay and what to see in each city.",
+      "attractionsLead": "The landmarks and experiences worth planning your trip around.",
+      "hotelsLead": "Hand-picked stays for every budget — ask us for current rates.",
+      "restaurantsLead": "Halal-friendly places our travellers love.",
+      "mallsLead": "Shopping centres worth a stop between tours.",
+      "weatherLead": "Typical temperatures and the best months to travel.",
+      "offersLead": "Ready-made holidays in this destination — all prices are examples and confirmed on request.",
+      "city": "City",
+      "cuisine": "Cuisine",
+      "askHotel": "Ask about this hotel",
+      "askAttraction": "Add to my trip",
+      "askRestaurant": "Ask about this place",
+      "askOffer": "Ask about this offer",
+      "viewAllOffers": "See all offers",
+      "otherDestinations": "Explore other destinations"
+    },
+    "packages": {
+      "eyebrow": "Holiday ideas",
+      "title": "Packages & offers",
+      "lead": "All-inclusive Malaysia holidays plus offers for our other destinations. Every price is confirmed for your dates on WhatsApp."
+    },
+    "services": {
+      "eyebrow": "What we arrange",
+      "title": "Our travel services",
+      "lead": "From flights and hotels to private drivers, tours and visas — everything you need for a smooth trip."
+    },
+    "about": {
+      "eyebrow": "About us",
+      "title": "Travel with North Star",
+      "lead": "A Malaysia-based travel team building easy, well-organised holidays for Gulf and Asian travellers.",
+      "storyTitle": "Who we are",
+      "story": [
+        "North Star Travel plans holidays across Malaysia and Asia. We combine local knowledge in Kuala Lumpur, Penang, Langkawi and beyond with Arabic-speaking support, so you can travel with confidence.",
+        "Our holidays are built from the ground up for every family: domestic flights, hotels, private drivers, halal food and tours are arranged around your dates and budget.",
+        "Whether it is your first trip to Malaysia or your tenth, we answer quickly on WhatsApp and stay reachable from arrival to departure."
+      ],
+      "valuesTitle": "Why travellers choose us",
+      "values": [
+        { "title": "Local presence", "body": "A team on the ground in Malaysia, not a faceless booking engine." },
+        { "title": "Clear pricing", "body": "One total price with the inclusions listed before you pay." },
+        { "title": "Muslim-friendly", "body": "Halal dining, prayer stops and modest-friendly hotels come as standard." },
+        { "title": "Fast replies", "body": "WhatsApp support before, during and after your trip." }
+      ],
+      "teamTitle": "Meet the team",
+      "faqTitle": "Frequently asked questions"
+    },
+    "tips": {
+      "eyebrow": "Travel journal",
+      "title": "Travel tips & guides",
+      "lead": "Practical advice from our team for planning your Malaysia and Asia holidays.",
+      "backToList": "All travel tips",
+      "writtenBy": "By the North Star team"
+    },
+    "testimonials": {
+      "eyebrow": "Traveller stories",
+      "title": "What our travellers say",
+      "lead": "Real feedback from families and couples who have travelled with North Star."
+    },
+    "consultation": {
+      "eyebrow": "Travel consultation",
+      "title": "Plan your trip with a travel expert",
+      "lead": "A private live video call on Google Meet with our travel team. Pay {price} to reserve your session and we will contact you to agree a time.",
+      "badge": "30 minutes · Google Meet",
+      "price": "10",
+      "duration": "30 minutes",
+      "platform": "Google Meet",
+      "includedTitle": "What you get",
+      "included": [
+        "A one-to-one live video consultation on Google Meet (30 minutes)",
+        "Advice on destinations, hotels, transport and halal food",
+        "A tailored itinerary outline and a realistic budget for your trip",
+        "We can extend the call if more time is needed"
+      ],
+      "stepsTitle": "How it works",
+      "steps": [
+        { "title": "Fill in your details", "body": "Tell us your name, group size, tentative dates and budget." },
+        { "title": "Pay {price} with Stripe", "body": "Secure card payment on Stripe. Your consultation is reserved." },
+        { "title": "We contact you", "body": "Our team messages you to agree a convenient time." },
+        { "title": "Google Meet call", "body": "A 30-minute live video call; we may extend it if necessary." }
+      ],
+      "formTitle": "Reserve your consultation",
+      "formLead": "Fill in these basics, then continue to secure payment.",
+      "name": "Full name",
+      "people": "Total people travelling",
+      "date": "Tentative travel date (if known)",
+      "datePlaceholder": "e.g. December 2026 — or not sure yet",
+      "budget": "Tentative budget (RM)",
+      "budgetPlaceholder": "e.g. 4,000 – 6,000",
+      "submit": "Continue to secure payment",
+      "secureNote": "You will be redirected to Stripe's secure checkout. Card details are handled by Stripe, never by us.",
+      "invalid": "Please add your name and the total number of people travelling.",
+      "afterNote": "After payment we will contact you on WhatsApp or email to arrange the Google Meet call. The consultation is 30 minutes; we may extend the time if necessary."
+    },
+    "consultationSuccess": {
+      "eyebrow": "Payment received",
+      "title": "Your consultation is booked",
+      "lead": "Thank you for your payment. Our team will contact you within 24 hours to arrange your 30-minute live video consultation on Google Meet. We may extend the time if necessary.",
+      "detailsTitle": "Your details",
+      "people": "Travellers",
+      "date": "Tentative date",
+      "budget": "Tentative budget",
+      "whatsapp": "Send your details on WhatsApp",
+      "whatsappMessage": "Hello North Star, I have paid the RM 10 travel consultation. My details:",
+      "notPaid": "Reached this page without paying? Contact us on WhatsApp and we will help.",
+      "back": "Back to home"
+    },
+    "pay": {
+      "eyebrow": "Custom quote",
+      "title": "View and pay your quote",
+      "lead": "Enter the email address and booking code from your quote message to see your personalised price and pay securely.",
+      "email": "Email address",
+      "emailPlaceholder": "you@example.com",
+      "code": "Booking code",
+      "codePlaceholder": "NS-XXXXXX",
+      "submit": "View my quote",
+      "loading": "Checking your quote…",
+      "invalid": "Please enter your email address and booking code.",
+      "noMatch": "We couldn't find an active quote for those details. Please check the email and booking code, or contact us on WhatsApp.",
+      "errorGeneric": "Something went wrong while checking your quote. Please try again.",
+      "resultEyebrow": "Your personalised quote",
+      "amount": "Amount",
+      "notes": "Notes",
+      "expires": "Valid until",
+      "payNow": "Pay now",
+      "secureNote": "Secure card payment via Stripe. You will be redirected to Stripe's checkout.",
+      "help": "Need help? Message us on WhatsApp."
+    },
+    "booking": {
+      "eyebrow": "Plan your holiday",
+      "title": "Booking request",
+      "lead": "Fill in the form and we will send the details on WhatsApp along with our availability and final price. No payment is taken online.",
+      "name": "Full name",
+      "email": "Email",
+      "phone": "WhatsApp / phone",
+      "country": "Country of residence",
+      "destination": "Destination",
+      "package": "Package",
+      "date": "Preferred travel date",
+      "adults": "Adults",
+      "children": "Children",
+      "nights": "Nights",
+      "notes": "Notes or special requests",
+      "notesPlaceholder": "Arrival airport, halal food, child seats, anything else…",
+      "submit": "Send request on WhatsApp",
+      "emailFallback": "Or email us",
+      "choose": "Choose…",
+      "notSure": "Not sure yet",
+      "required": "Required",
+      "privacy": "We only use your details to answer this enquiry."
+    },
+    "contact": {
+      "eyebrow": "Get in touch",
+      "title": "Contact us",
+      "lead": "WhatsApp is the fastest way to reach us. You can also call, email or use the contact form.",
+      "formTitle": "Send a message",
+      "name": "Name",
+      "email": "Email",
+      "phone": "Phone / WhatsApp",
+      "message": "Message",
+      "messagePlaceholder": "How can we help?",
+      "submit": "Send on WhatsApp",
+      "branchesTitle": "Our desks in Malaysia",
+      "hoursTitle": "Working hours",
+      "hours": "Daily 9:00 – 21:00 (Malaysia time)",
+      "faqTitle": "Quick answers"
+    },
+    "search": {
+      "eyebrow": "Site search",
+      "title": "Search northstars.my",
+      "placeholder": "Search destinations, hotels, tips…",
+      "results": "results",
+      "noResults": "No results. Try a city, country or package name.",
+      "tryAlso": "Try:",
+      "suggestions": ["Malaysia", "Langkawi", "Halal food", "Booking", "Batu Caves"]
+    },
+    "notFound": {
+      "title": "Page not found",
+      "lead": "The page you are looking for may have moved or no longer exists.",
+      "cta": "Back to home"
+    }
   }
 }
