@@ -1,4 +1,4 @@
-// Localized content for the tour.northstars.my static pages.
+// Localized content for the northstars.my static pages.
 // Base fields are English; `_ar` / `_ms` fields hold Arabic and Malay.
 // Read through pickLocalized() so any missing translation falls back to English.
 

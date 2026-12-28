@@ -5,7 +5,7 @@ Standalone static website for **North Star Travel** — Malaysia holiday package
 ## Live site
 
 - Canonical domain: https://northstars.my
-- Alias: https://tour.northstars.my (redirects to `northstars.my`)
+- Alias: https://tour.northstars.my (same site)
 
 ## Structure
 

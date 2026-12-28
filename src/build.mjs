@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Static build for tour.northstars.my.
+// Static build for northstars.my.
 // Generates the root language gate plus /en/, /ar/ and /ms/ pages into apps/tour
 // and compiles the Tailwind CSS stylesheet into assets/site.css.
 // Usage: node apps/tour/src/build.mjs

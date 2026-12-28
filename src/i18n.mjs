@@ -1,4 +1,4 @@
-// Central locale configuration for tour.northstars.my (plain static build).
+// Central locale configuration for northstars.my (plain static build).
 // Used by src/build.mjs at build time; no runtime API is involved.
 
 export const DEFAULT_LOCALE = 'en';
