@@ -280,6 +280,7 @@
       "eyebrow": "Plan your holiday",
       "title": "Booking request",
       "lead": "Fill in the form and we will send the details on WhatsApp along with our availability and final price. No payment is taken online.",
+      "prefillNotice": "Selected package: {package}. Add your details and send everything to our team on WhatsApp.",
       "name": "Full name",
       "email": "Email",
       "phone": "WhatsApp / phone",

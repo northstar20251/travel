@@ -285,6 +285,7 @@
       "eyebrow": "Rancang percutian anda",
       "title": "Permintaan tempahan",
       "lead": "Isi borang dan kami akan hantar butiran di WhatsApp bersama ketersediaan dan harga akhir. Tiada pembayaran dibuat dalam talian.",
+      "prefillNotice": "Pakej dipilih: {package}. Tambah butiran anda dan hantar semuanya kepada pasukan kami di WhatsApp.",
       "name": "Nama penuh",
       "email": "E-mel",
       "phone": "WhatsApp / telefon",

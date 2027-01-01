@@ -34,6 +34,12 @@ Standalone static website for **North Star Travel** — Malaysia holiday package
 - The floating WhatsApp button collapses to an icon-only button on phones and expands to a labelled pill from 640 px.
 - Inputs are localised and validated before opening WhatsApp, consultation checkout or the quote lookup.
 
+## Package enquiry flow
+
+- "Ask about this package" and "Ask about this offer" buttons open the localized booking form with the chosen package and destination pre-selected (`/booking/?package=…&destination=…#booking-form`).
+- The booking form confirms the selected package at the top of the form, then builds one WhatsApp message containing the package plus name, phone, email, country, travel date, traveller counts, nights and notes.
+- Staff therefore receive the basic enquiry details together with the package name in the first WhatsApp message.
+
 ## Pages (per locale)
 
 - `/{locale}/` – home (hero tabs, packages, destinations, services, tips, reviews, how to book)

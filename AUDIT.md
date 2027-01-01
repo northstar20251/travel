@@ -31,6 +31,7 @@
 - Consultation and custom-quote forms use `novalidate` so localised inline error messages are shown instead of browser-language bubbles.
 - Currency changes now sync both the desktop and mobile selectors.
 - Floating WhatsApp button has an explicit accessible name when its text is hidden on mobile.
+- "Ask about this package" buttons now open the booking form with the package and destination pre-selected instead of jumping straight to an empty WhatsApp chat. The submitted form sends the package and all basic enquiry details together in one WhatsApp message.
 
 ### Accessibility
 

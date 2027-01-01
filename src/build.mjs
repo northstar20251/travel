@@ -85,6 +85,15 @@ function waLink(message) {
   return `https://wa.me/${CONTACT.whatsapp}?text=${encodeURIComponent(message)}`;
 }
 
+/** Package CTAs go to the booking form first, with the chosen package pre-selected. */
+function bookingHref(locale, packageName = '', destination = '') {
+  const params = new URLSearchParams();
+  if (packageName) params.set('package', packageName);
+  if (destination) params.set('destination', destination);
+  const query = params.toString();
+  return `${pageUrl(locale, 'booking')}${query ? `?${query}` : ''}#booking-form`;
+}
+
 function pageUrl(locale, ...segments) {
   const rest = segments.filter(Boolean);
   return `/${locale}/${rest.length ? `${rest.join('/')}/` : ''}`;
@@ -474,10 +483,8 @@ function renderPackageCard(item, locale, dict) {
   const unit = pickLocalized(item, 'unit', locale);
   const tag = pickLocalized(item, 'tag', locale);
   const features = pickLocalized(item, 'features', locale);
-  const message = common.packageMessage
-    .replaceAll('{name}', name)
-    .replaceAll('{route}', route)
-    .replaceAll('{price}', item.price);
+  const malaysia = COUNTRIES.find((country) => country.slug === 'malaysia');
+  const bookingUrl = bookingHref(locale, name, malaysia ? loc(malaysia.name, locale) : '');
 
   const ribbon = tag
     ? `<div class="absolute inset-x-0 -top-6 flex items-start"><b class="ms-6 rounded-t-xl bg-orange-500 px-3.5 py-1 text-xs font-semibold leading-4 text-indigo-950">${esc(tag)}</b></div><span class="absolute inset-x-0 top-0 h-1.5 w-full rounded-t-2xl bg-orange-500" aria-hidden="true"></span>`
@@ -500,7 +507,7 @@ function renderPackageCard(item, locale, dict) {
                   )
                   .join('\n                ')}
               </ul>
-              <a class="${BTN_CARD}" href="${waLink(message)}" target="_blank" rel="noopener">${esc(common.ask)}</a>
+              <a class="${BTN_CARD}" href="${esc(bookingUrl)}">${esc(common.ask)}</a>
             </article>`;
 }
 
@@ -508,7 +515,7 @@ function renderOfferCard(country, offer, locale, dict) {
   const c = dict.pages.country;
   const title = loc(offer.title, locale);
   const includes = loc(offer.includes, locale);
-  const message = `${dict.common.tripPlanningMessage}\n${title} (${offer.days} ${dict.common.day} / ${offer.nights} ${dict.common.night})`;
+  const bookingUrl = bookingHref(locale, title, loc(country.name, locale));
   const top = `<span class="absolute inset-x-0 top-0 h-1.5 w-full rounded-t-2xl bg-orange-500" aria-hidden="true"></span>`;
   return `<article class="relative flex h-full flex-col rounded-2xl border border-slate-200/80 bg-white px-6 pb-6 pt-8 shadow-sm transition duration-200 hover:-translate-y-0.5 hover:border-orange-400 hover:shadow-md">
               ${top}
@@ -520,7 +527,7 @@ function renderOfferCard(country, offer, locale, dict) {
                 <small class="text-xs font-semibold text-slate-500">${esc(dict.common.forTwo)}</small>
               </p>
               <p class="mt-3 flex-1 text-sm leading-relaxed text-slate-600">${esc(includes)}</p>
-              <a class="${BTN_CARD}" href="${waLink(message)}" target="_blank" rel="noopener">${esc(c.askOffer)}</a>
+              <a class="${BTN_CARD}" href="${esc(bookingUrl)}">${esc(c.askOffer)}</a>
             </article>`;
 }
 
@@ -1742,7 +1749,7 @@ function renderBookingPage(locale) {
     .join('');
   const field = (label, input) => `<label class="block text-sm font-bold text-ink">${esc(label)}${input}</label>`;
 
-  const form = `<form class="grid gap-4 sm:grid-cols-2" data-wa-form data-form-kind="booking">
+  const form = `<form id="booking-form" class="grid scroll-mt-24 gap-4 sm:grid-cols-2" data-wa-form data-form-kind="booking">
             ${field(p.name, `<input class="${TXT_INPUT}" type="text" name="name" required autocomplete="name" placeholder="${esc(p.name)}" />`)}
             ${field(p.phone, `<input class="${TXT_INPUT}" type="tel" name="phone" required autocomplete="tel" dir="ltr" placeholder="+966…" />`)}
             ${field(p.email, `<input class="${TXT_INPUT}" type="email" name="email" autocomplete="email" dir="ltr" placeholder="name@example.com" />`)}
@@ -1789,6 +1796,7 @@ function renderBookingPage(locale) {
       <section>
         <div class="mx-auto grid max-w-6xl gap-8 px-4 py-12 sm:px-6 lg:grid-cols-[1.35fr_0.65fr] lg:px-8">
           <div class="rounded-3xl border border-slate-200/80 bg-white p-6 shadow-sm sm:p-8">
+            <p class="mb-5 hidden rounded-2xl border border-sky-200 bg-sky-50 px-4 py-3 text-sm font-semibold leading-relaxed text-indigo-900" data-booking-prefill data-template="${esc(p.prefillNotice)}" role="status"></p>
             ${form}
           </div>
           <aside class="grid content-start gap-5">

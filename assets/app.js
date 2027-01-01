@@ -252,6 +252,40 @@
     });
   }
 
+  /* ---------- Pre-select the package a visitor came from ---------- */
+  function setupBookingPrefill() {
+    var form = document.querySelector('form[data-wa-form][data-form-kind="booking"]');
+    if (!form) return;
+    var params = new URLSearchParams(window.location.search);
+    var wantedPackage = params.get('package');
+    var wantedDestination = params.get('destination');
+
+    function selectByText(fieldName, wanted) {
+      if (!wanted) return false;
+      var select = form.querySelector('[name="' + fieldName + '"]');
+      if (!select) return false;
+      for (var i = 0; i < select.options.length; i++) {
+        if (select.options[i].value === wanted || select.options[i].text === wanted) {
+          select.selectedIndex = i;
+          return true;
+        }
+      }
+      return false;
+    }
+
+    var matchedPackage = selectByText('package', wantedPackage);
+    var matchedDestination = selectByText('destination', wantedDestination);
+    var notice = document.querySelector('[data-booking-prefill]');
+    if (!notice || (!matchedPackage && !matchedDestination)) return;
+    var packageSelect = form.querySelector('[name="package"]');
+    var destinationSelect = form.querySelector('[name="destination"]');
+    var selectedText = matchedPackage
+      ? packageSelect.options[packageSelect.selectedIndex].text
+      : destinationSelect.options[destinationSelect.selectedIndex].text;
+    notice.textContent = (notice.getAttribute('data-template') || '').replace('{package}', selectedText);
+    notice.classList.remove('hidden');
+  }
+
   /* ---------- WhatsApp forms (booking + contact) ---------- */
   function setupWaForms() {
     var forms = Array.prototype.slice.call(document.querySelectorAll('form[data-wa-form]'));
@@ -636,6 +670,7 @@
     setupCurrency();
     setupHeroTabs();
     setupDropdowns();
+    setupBookingPrefill();
     setupWaForms();
     setupConsultForm();
     setupConsultSuccess();

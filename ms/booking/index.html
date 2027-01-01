@@ -24,13 +24,13 @@
     <meta name="twitter:title" content="Permintaan tempahan · North Star Travel" />
     <meta name="twitter:description" content="Isi borang dan kami akan hantar butiran di WhatsApp bersama ketersediaan dan harga akhir. Tiada pembayaran dibuat dalam talian." />
     <meta name="twitter:image" content="https://northstars.my/assets/og-image.jpg" />
-    <link rel="icon" href="/favicon.ico?v=e4e97ebe65" sizes="any" />
-    <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png?v=e4e97ebe65" />
-    <link rel="icon" type="image/png" sizes="192x192" href="/assets/favicon-192.png?v=e4e97ebe65" />
-    <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png?v=e4e97ebe65" />
-    <link rel="stylesheet" href="/assets/site.css?v=e4e97ebe65" />
-    <script defer src="/assets/currency.js?v=e4e97ebe65"></script>
-    <script defer src="/assets/app.js?v=e4e97ebe65"></script>
+    <link rel="icon" href="/favicon.ico?v=e6bb5676ba" sizes="any" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png?v=e6bb5676ba" />
+    <link rel="icon" type="image/png" sizes="192x192" href="/assets/favicon-192.png?v=e6bb5676ba" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png?v=e6bb5676ba" />
+    <link rel="stylesheet" href="/assets/site.css?v=e6bb5676ba" />
+    <script defer src="/assets/currency.js?v=e6bb5676ba"></script>
+    <script defer src="/assets/app.js?v=e6bb5676ba"></script>
     
   </head>
   <body class="bg-paper font-sans text-slate-600 antialiased">
@@ -40,7 +40,7 @@
       <nav class="mx-auto flex h-16 max-w-7xl items-center gap-2 px-4 sm:gap-3 sm:px-6 lg:px-8" aria-label="Main">
         <a class="inline-flex shrink-0 items-center gap-2.5 rounded-full font-display text-base font-extrabold tracking-tight text-ink min-[400px]:text-lg rounded-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500 focus-visible:ring-offset-2" href="/ms/" aria-label="North Star Travel">
           <span class="grid h-10 w-10 shrink-0 place-items-center overflow-hidden rounded-full border border-slate-200/80 bg-white shadow-sm" aria-hidden="true">
-            <img class="h-full w-full object-contain p-1" src="/assets/logo.png?v=e4e97ebe65" width="40" height="36" alt="" />
+            <img class="h-full w-full object-contain p-1" src="/assets/logo.png?v=e6bb5676ba" width="40" height="36" alt="" />
           </span>
           <span class="hidden min-[320px]:inline">North Star Travel</span>
         </a>
@@ -136,7 +136,8 @@
       <section>
         <div class="mx-auto grid max-w-6xl gap-8 px-4 py-12 sm:px-6 lg:grid-cols-[1.35fr_0.65fr] lg:px-8">
           <div class="rounded-3xl border border-slate-200/80 bg-white p-6 shadow-sm sm:p-8">
-            <form class="grid gap-4 sm:grid-cols-2" data-wa-form data-form-kind="booking">
+            <p class="mb-5 hidden rounded-2xl border border-sky-200 bg-sky-50 px-4 py-3 text-sm font-semibold leading-relaxed text-indigo-900" data-booking-prefill data-template="Pakej dipilih: {package}. Tambah butiran anda dan hantar semuanya kepada pasukan kami di WhatsApp." role="status"></p>
+            <form id="booking-form" class="grid scroll-mt-24 gap-4 sm:grid-cols-2" data-wa-form data-form-kind="booking">
             <label class="block text-sm font-bold text-ink">Nama penuh<input class="mt-1.5 w-full rounded-xl border border-slate-200 bg-white px-3.5 py-2.5 text-base text-ink shadow-sm outline-none transition placeholder:text-slate-400 focus:border-orange-500 focus:ring-2 focus:ring-orange-500/30 sm:text-sm" type="text" name="name" required autocomplete="name" placeholder="Nama penuh" /></label>
             <label class="block text-sm font-bold text-ink">WhatsApp / telefon<input class="mt-1.5 w-full rounded-xl border border-slate-200 bg-white px-3.5 py-2.5 text-base text-ink shadow-sm outline-none transition placeholder:text-slate-400 focus:border-orange-500 focus:ring-2 focus:ring-orange-500/30 sm:text-sm" type="tel" name="phone" required autocomplete="tel" dir="ltr" placeholder="+966…" /></label>
             <label class="block text-sm font-bold text-ink">E-mel<input class="mt-1.5 w-full rounded-xl border border-slate-200 bg-white px-3.5 py-2.5 text-base text-ink shadow-sm outline-none transition placeholder:text-slate-400 focus:border-orange-500 focus:ring-2 focus:ring-orange-500/30 sm:text-sm" type="email" name="email" autocomplete="email" dir="ltr" placeholder="name@example.com" /></label>
