@@ -41,7 +41,7 @@ const CARD =
 const EYEBROW_CLASS =
   'mb-3 inline-flex items-center gap-2.5 text-xs font-extrabold uppercase tracking-[0.16em] text-indigo-900 rtl:normal-case rtl:tracking-normal';
 const TXT_INPUT =
-  'mt-1.5 w-full rounded-xl border border-slate-200 bg-white px-3.5 py-2.5 text-base text-ink shadow-sm outline-none transition placeholder:text-slate-400 focus:border-orange-500 focus:ring-2 focus:ring-orange-500/30 sm:text-sm';
+  'mt-1.5 w-full rounded-xl border border-slate-400 bg-white px-3.5 py-2.5 text-base text-ink shadow-sm outline-none transition placeholder:text-slate-500 hover:border-slate-500 focus:border-orange-500 focus:ring-2 focus:ring-orange-500/30 sm:text-sm';
 
 function readJson(file) {
   return JSON.parse(readFileSync(file, 'utf8'));
@@ -1748,7 +1748,7 @@ function renderBookingPage(locale) {
     .map((name) => `<option value="${esc(name)}">${esc(name)}</option>`)
     .join('');
   const field = (label, input, badge = '') => `<label class="block text-sm font-bold text-ink">${esc(label)}${badge ? ` ${badge}` : ''}${input}</label>`;
-  const requiredBadge = `<span class="ms-1 rounded-full bg-orange-100 px-2 py-0.5 align-middle text-[0.65rem] font-extrabold uppercase tracking-wide text-orange-700">${esc(p.required)}</span>`;
+  const requiredBadge = `<span class="ms-1 rounded-full bg-orange-100 px-2 py-0.5 align-middle text-[0.65rem] font-extrabold uppercase tracking-wide text-orange-800">${esc(p.required)}</span>`;
 
   const form = `<form id="booking-form" class="grid scroll-mt-24 gap-4 sm:grid-cols-2" data-wa-form data-form-kind="booking">
             <p class="rounded-xl border border-orange-200 bg-orange-50 px-4 py-3 text-sm leading-relaxed text-slate-700 sm:col-span-2">${esc(p.optionalHint)}</p>
@@ -1763,7 +1763,7 @@ function renderBookingPage(locale) {
                 <option value="${esc(p.airfareArranged)}">${esc(p.airfareArranged)}</option>
                 <option value="${esc(p.airfareArrange)}">${esc(p.airfareArrange)}</option>
               </select>
-              <span class="mt-1.5 block text-xs font-medium leading-relaxed text-slate-500">${esc(p.airfareNote)}</span>
+              <span class="mt-1.5 block text-xs font-medium leading-relaxed text-slate-600">${esc(p.airfareNote)}</span>
             </label>
             ${field(p.phone, `<input class="${TXT_INPUT}" type="tel" name="phone" autocomplete="tel" dir="ltr" placeholder="+966…" />`)}
             ${field(p.country, `<input class="${TXT_INPUT}" type="text" name="country" autocomplete="country-name" placeholder="${esc(p.country)}" />`)}
