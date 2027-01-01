@@ -286,44 +286,122 @@
     notice.classList.remove('hidden');
   }
 
-  /* ---------- WhatsApp forms (booking + contact) ---------- */
+  /* ---------- WhatsApp forms + manual copy (booking + contact) ---------- */
+  function buildFormMessage(form) {
+    var kind = form.getAttribute('data-form-kind') || 'booking';
+    var lang = document.documentElement.getAttribute('lang') || 'en';
+    var headings = {
+      booking: {
+        en: 'New booking request — northstars.my',
+        ar: 'طلب حجز جديد — northstars.my',
+        ms: 'Permintaan tempahan baharu — northstars.my'
+      },
+      contact: {
+        en: 'New message — northstars.my',
+        ar: 'رسالة جديدة — northstars.my',
+        ms: 'Mesej baharu — northstars.my'
+      }
+    };
+    var labels = {};
+    Array.prototype.forEach.call(form.querySelectorAll('input, select, textarea'), function (field) {
+      if (!field.name || field.name === 'q') return;
+      var wrapper = field.closest('label');
+      if (wrapper && wrapper.firstChild && wrapper.firstChild.nodeType === 3) {
+        labels[field.name] = wrapper.firstChild.textContent.trim();
+      }
+    });
+    var lines = [(headings[kind] && (headings[kind][lang] || headings[kind].en)) || headings[kind].en];
+    Array.prototype.forEach.call(form.elements, function (field) {
+      if (!field.name || field.type === 'submit' || field.type === 'button') return;
+      var value = (field.value || '').trim();
+      if (!value) return;
+      if (field.type === 'checkbox' && !field.checked) return;
+      var label = labels[field.name] || field.name;
+      lines.push(label + ': ' + value);
+    });
+    return lines.join('\n');
+  }
+
+  function copyText(text) {
+    function fallback() {
+      return new Promise(function (resolve, reject) {
+        var area = document.createElement('textarea');
+        area.value = text;
+        area.setAttribute('readonly', '');
+        area.style.position = 'fixed';
+        area.style.top = '-1000px';
+        area.style.opacity = '0';
+        document.body.appendChild(area);
+        area.select();
+        try {
+          var ok = document.execCommand('copy');
+          document.body.removeChild(area);
+          if (ok) resolve();
+          else reject(new Error('copy failed'));
+        } catch (error) {
+          document.body.removeChild(area);
+          reject(error);
+        }
+      });
+    }
+    if (navigator.clipboard && window.isSecureContext) {
+      return navigator.clipboard.writeText(text).catch(fallback);
+    }
+    return fallback();
+  }
+
+  function announceCopy(button, ok) {
+    if (!ok) return;
+    var form = button.closest('form');
+    var status = form ? form.querySelector('[data-copy-status]') : null;
+    var label = button.querySelector('[data-copy-label]');
+    var copiedLabel = button.getAttribute('data-copied-label') || 'Copied!';
+    if (label) {
+      if (!button.getAttribute('data-original-label')) {
+        button.setAttribute('data-original-label', label.textContent);
+      }
+      label.textContent = copiedLabel;
+    }
+    if (status) status.textContent = copiedLabel;
+    window.setTimeout(function () {
+      if (label) label.textContent = button.getAttribute('data-original-label') || label.textContent;
+      if (status) status.textContent = '';
+    }, 2200);
+  }
+
   function setupWaForms() {
     var forms = Array.prototype.slice.call(document.querySelectorAll('form[data-wa-form]'));
     forms.forEach(function (form) {
       form.addEventListener('submit', function (event) {
         event.preventDefault();
-        var kind = form.getAttribute('data-form-kind') || 'booking';
-        var lang = document.documentElement.getAttribute('lang') || 'en';
-        var headings = {
-          booking: {
-            en: 'New booking request — northstars.my',
-            ar: 'طلب حجز جديد — northstars.my',
-            ms: 'Permintaan tempahan baharu — northstars.my'
+        openWaMessage(buildFormMessage(form));
+      });
+
+      Array.prototype.forEach.call(form.querySelectorAll('[data-copy-form]'), function (button) {
+        button.addEventListener('click', function () {
+          copyText(buildFormMessage(form)).then(
+            function () {
+              announceCopy(button, true);
+            },
+            function () {
+              announceCopy(button, false);
+            }
+          );
+        });
+      });
+    });
+
+    Array.prototype.forEach.call(document.querySelectorAll('[data-copy-email]'), function (button) {
+      button.addEventListener('click', function () {
+        var email = button.getAttribute('data-copy-email') || '';
+        copyText(email).then(
+          function () {
+            announceCopy(button, true);
           },
-          contact: {
-            en: 'New message — northstars.my',
-            ar: 'رسالة جديدة — northstars.my',
-            ms: 'Mesej baharu — northstars.my'
+          function () {
+            announceCopy(button, false);
           }
-        };
-        var labels = {};
-        Array.prototype.forEach.call(form.querySelectorAll('input, select, textarea'), function (field) {
-          if (!field.name || field.name === 'q') return;
-          var wrapper = field.closest('label');
-          if (wrapper && wrapper.firstChild && wrapper.firstChild.nodeType === 3) {
-            labels[field.name] = wrapper.firstChild.textContent.trim();
-          }
-        });
-        var lines = [(headings[kind] && (headings[kind][lang] || headings[kind].en)) || headings[kind].en];
-        Array.prototype.forEach.call(form.elements, function (field) {
-          if (!field.name || field.type === 'submit' || field.type === 'button') return;
-          var value = (field.value || '').trim();
-          if (!value) return;
-          if (field.type === 'checkbox' && !field.checked) return;
-          var label = labels[field.name] || field.name;
-          lines.push(label + ': ' + value);
-        });
-        openWaMessage(lines.join('\n'));
+        );
       });
     });
   }

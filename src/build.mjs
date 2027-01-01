@@ -31,6 +31,7 @@ const LINK_FOCUS = `rounded-sm ${RING}`;
 const BTN_BASE =
   'inline-flex items-center justify-center gap-2 rounded-full bg-orange-500 font-extrabold text-indigo-950 transition duration-200 hover:-translate-y-0.5 hover:bg-orange-400';
 const BTN_HERO = `${BTN_BASE} px-6 py-3.5 text-sm shadow-md shadow-orange-500/30 hover:shadow-lg ${RING}`;
+const BTN_SECONDARY = `inline-flex items-center justify-center gap-2 rounded-full border border-slate-400 bg-white px-5 py-3.5 text-sm font-extrabold text-indigo-900 shadow-sm transition duration-200 hover:-translate-y-0.5 hover:border-orange-500 hover:shadow-md ${RING}`;
 const BTN_CARD = `${BTN_BASE} mt-auto w-full px-5 py-3 text-sm shadow-sm hover:shadow-md ${RING}`;
 const BTN_HEADER = `${BTN_BASE} px-4 py-2 text-[0.8125rem] shadow-sm hover:shadow-md ${RING}`;
 const BTN_FLOAT = `${BTN_BASE} text-sm shadow-md shadow-orange-500/30 hover:shadow-lg ${RING}`;
@@ -158,6 +159,7 @@ const ICONS = {
   arrow: '<path d="M5 12h14M13 6l6 6-6 6"/>',
   phone: '<path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>',
   mail: '<rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>',
+  copy: '<rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/>',
   chat: '<path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/>',
   check: '<path d="M20 6 9 17l-5-5"/>',
   star: '<polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>',
@@ -1772,11 +1774,19 @@ function renderBookingPage(locale) {
             <label class="block text-sm font-bold text-ink sm:col-span-2">${esc(p.notes)}
               <textarea class="${TXT_INPUT}" name="notes" rows="4" placeholder="${esc(p.notesPlaceholder)}"></textarea>
             </label>
-            <div class="flex flex-wrap items-center gap-3 sm:col-span-2">
-              <button type="submit" class="${BTN_HERO}">${esc(p.submit)} ${icon('chat', 'h-4 w-4')}</button>
-              <a class="text-sm font-bold text-indigo-900 underline decoration-indigo-900/30 underline-offset-4 ${LINK_FOCUS}" href="mailto:${CONTACT.email}" dir="ltr">${esc(p.emailFallback)}</a>
+            <div class="grid gap-3 sm:col-span-2">
+              <div class="flex flex-wrap items-center gap-3">
+                <button type="submit" class="${BTN_HERO}">${esc(p.submit)} ${icon('chat', 'h-4 w-4')}</button>
+                <button type="button" class="${BTN_SECONDARY}" data-copy-form data-copied-label="${esc(p.copied)}"><span data-copy-label>${esc(p.copyDetails)}</span> ${icon('copy', 'h-4 w-4')}</button>
+              </div>
+              <div class="flex flex-wrap items-center gap-x-3 gap-y-2 rounded-2xl border border-slate-300 bg-slate-50 px-4 py-3 text-sm text-slate-700">
+                <span class="font-semibold">${esc(p.emailFallback)}</span>
+                <a class="font-bold text-indigo-900 underline decoration-indigo-900/30 underline-offset-4 ${LINK_FOCUS}" href="mailto:${CONTACT.email}" dir="ltr">${esc(CONTACT.email)}</a>
+                <button type="button" class="${BTN_SMALL}" data-copy-email="${esc(CONTACT.email)}" data-copied-label="${esc(p.emailCopied)}"><span data-copy-label>${esc(p.copyEmail)}</span> ${icon('copy', 'h-3.5 w-3.5')}</button>
+              </div>
+              <p class="sr-only" data-copy-status aria-live="polite"></p>
             </div>
-            <p class="text-xs text-slate-500 sm:col-span-2">${esc(p.privacy)}</p>
+            <p class="text-xs text-slate-600 sm:col-span-2">${esc(p.privacy)}</p>
           </form>`;
 
   const steps = dict.booking.steps
@@ -1875,8 +1885,10 @@ function renderContactPage(locale) {
             <label class="block text-sm font-bold text-ink sm:col-span-2">${esc(p.message)}
               <textarea class="${TXT_INPUT}" name="message" rows="5" required placeholder="${esc(p.messagePlaceholder)}"></textarea>
             </label>
-            <div class="sm:col-span-2">
+            <div class="flex flex-wrap items-center gap-3 sm:col-span-2">
               <button type="submit" class="${BTN_HERO}">${esc(p.submit)} ${icon('chat', 'h-4 w-4')}</button>
+              <button type="button" class="${BTN_SECONDARY}" data-copy-form data-copied-label="${esc(dict.pages.booking.copied)}"><span data-copy-label>${esc(dict.pages.booking.copyDetails)}</span> ${icon('copy', 'h-4 w-4')}</button>
+              <p class="sr-only" data-copy-status aria-live="polite"></p>
             </div>
           </form>`;
 

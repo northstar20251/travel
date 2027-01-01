@@ -41,6 +41,8 @@ Standalone static website for **North Star Travel** — Malaysia holiday package
 - The booking form confirms the selected package at the top of the form, then builds one WhatsApp message containing the package plus email, name (full or short), preferred travel date, total travellers (including the customer), number of travel-plan days, international airfare preference, phone, country, destination and notes.
 - Only the **email address** is required. Everything else is optional, but name, preferred date, total travellers and number of days are highlighted as the details our team needs most.
 - The form asks whether international airfare is already arranged by the customer or should be prepared by North Star. International airfare is **not included** in package prices; when requested it is quoted separately because fares vary by season (Eid, Christmas, New Year, etc.).
+- The booking form now shows `travel@northstars.my` beside an **Or email us** label and includes a **Copy email** button. A **Copy details** button copies the completed form summary so customers can paste it into a manual email.
+- The contact form also has a **Copy details** button for manual sending.
 - Staff therefore receive the basic enquiry details together with the package name in the first WhatsApp message.
 
 ## Pages (per locale)
