@@ -55,6 +55,10 @@
 - `scripts/add-quote.mjs` sent emails saying quotes were valid for 30 days, but quotes without `--expires` never expired on `/pay/`.
 - Quotes now receive a 30-day `expires_at` by default; explicit `--expires` still overrides it.
 
+### Branding
+
+- Removed the white square background from `assets/logo.png`, producing a transparent RGBA PNG while preserving the white wave details inside the blue globe. Header, hero and menu logo placements now blend into their backgrounds.
+
 ### Performance
 
 - `assets/site.css` is minified with Lightning CSS during the build (54.7 KB → 44.4 KB), reducing both file size and unused-byte warnings.

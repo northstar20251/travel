@@ -16,7 +16,7 @@ Standalone static website for **North Star Travel** — Malaysia holiday package
 
 - `index.html` – language chooser / landing
 - `en/`, `ar/`, `ms/` – localized static pages
-- `assets/` – compiled + minified Tailwind CSS, fonts, logo, social share image (`og-image.jpg`), switcher script and images (`search-*.json` indexes)
+- `assets/` – compiled + minified Tailwind CSS, fonts, transparent PNG logo (`logo.png`), social share image (`og-image.jpg`), switcher script and images (`search-*.json` indexes)
 - `src/` – source styles, generators and dictionaries for the static pages
   - `src/content.mjs` – packages, short trips, contact details, consultation Stripe link
   - `src/currency.mjs` – fixed exchange rates (1 MYR = 0.85 SAR); SAR is the default display, RM shown in brackets; the visitor can switch currency (SAR, AED, KWD, QAR, BHD, OMR, JOD, EGP, USD, EUR, GBP, RM) from the header — rates are written to `assets/currency.js` at build time
