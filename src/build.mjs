@@ -42,7 +42,7 @@ const CARD =
 const EYEBROW_CLASS =
   'mb-3 inline-flex items-center gap-2.5 text-xs font-extrabold uppercase tracking-[0.16em] text-indigo-900 rtl:normal-case rtl:tracking-normal';
 const TXT_INPUT =
-  'mt-1.5 w-full rounded-xl border border-slate-400 bg-white px-3.5 py-2.5 text-base text-ink shadow-sm outline-none transition placeholder:text-slate-500 hover:border-slate-500 focus:border-orange-500 focus:ring-2 focus:ring-orange-500/30 sm:text-sm';
+  'mt-1.5 w-full rounded-xl border border-[#64748b] bg-[#f8fafc] px-3.5 py-2.5 text-base text-ink shadow-sm outline-none transition placeholder:text-slate-500 hover:border-slate-600 focus:border-[#2563eb] focus:ring-2 focus:ring-[#2563eb]/30 sm:text-sm';
 
 function readJson(file) {
   return JSON.parse(readFileSync(file, 'utf8'));
