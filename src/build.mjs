@@ -227,11 +227,11 @@ function renderHeader(locale, dict, active) {
 
   return `<header class="sticky top-0 z-50 border-b border-slate-200/80 bg-white/95 backdrop-blur-md">
       <nav class="mx-auto flex h-16 max-w-7xl items-center gap-2 px-4 sm:gap-3 sm:px-6 lg:px-8" aria-label="Main">
-        <a class="inline-flex shrink-0 items-center gap-2.5 rounded-full font-display text-lg font-extrabold tracking-tight text-ink ${LINK_FOCUS}" href="${base}/">
+        <a class="inline-flex shrink-0 items-center gap-2.5 rounded-full font-display text-base font-extrabold tracking-tight text-ink min-[400px]:text-lg ${LINK_FOCUS}" href="${base}/" aria-label="${esc(t.brand)}">
           <span class="grid h-10 w-10 shrink-0 place-items-center overflow-hidden rounded-full border border-slate-200/80 bg-white shadow-sm" aria-hidden="true">
             <img class="h-full w-full object-contain p-1" src="${asset('logo.png')}" width="40" height="36" alt="" />
           </span>
-          ${esc(t.brand)}
+          <span class="hidden min-[320px]:inline">${esc(t.brand)}</span>
         </a>
         <div class="hidden min-w-0 flex-1 items-center justify-center gap-x-3.5 xl:flex 2xl:gap-x-5">
           <details class="group relative" data-dropdown>
