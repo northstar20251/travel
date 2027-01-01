@@ -28,7 +28,7 @@
 
 - Form fields used `text-sm` (14 px), which triggers automatic zoom in iOS Safari. All form controls now use 16 px text on mobile.
 - Form inputs were too faint against the white card. Fields now use `#64748B` borders (4.76:1 contrast on white, comfortably above the WCAG 1.4.11 3:1 non-text requirement), a subtle `#F8FAFC` field tint, `slate-500` placeholder text (4.76:1 on white), darker helper text and a `#2563EB` blue focus border/ring (5.17:1).
-- The booking and contact sections use a soft `mist` gradient background. Form panels now have a light blue `#E9F3FC` background, `slate-400` borders and stronger shadows, while inputs stay near-white and sidebar cards stay white — so the form panel is clearly distinct from the page background.
+- All form surfaces — booking, contact, consultation, search and quote/payment lookup — use a light blue `#E9F3FC` background with `slate-400` borders and elevated shadows (on a soft `mist` section gradient where applicable). Inputs stay near-white and sidebar cards stay white, so every form panel is clearly distinct from the page background.
 - Currency selectors are now 16 px on phones/tablets and have a larger hit area.
 - Consultation and custom-quote forms use `novalidate` so localised inline error messages are shown instead of browser-language bubbles.
 - Currency changes now sync both the desktop and mobile selectors.

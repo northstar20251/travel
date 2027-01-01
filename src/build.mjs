@@ -1967,7 +1967,7 @@ function renderSearchPage(locale) {
   })}
       <section>
         <div class="mx-auto max-w-3xl px-4 py-12 sm:px-6 lg:px-8">
-          <form class="flex flex-col gap-3 sm:flex-row" role="search" data-search-form data-locale="${locale}">
+          <form class="flex flex-col gap-3 rounded-3xl border border-slate-400 bg-[#e9f3fc] p-4 shadow-lg shadow-slate-900/10 sm:flex-row sm:items-center sm:p-5" role="search" data-search-form data-locale="${locale}">
             <label class="sr-only" for="site-search">${esc(dict.nav.search)}</label>
             <input id="site-search" name="q" type="search" class="${TXT_INPUT} mt-0 flex-1" placeholder="${esc(p.placeholder)}" autocomplete="off" />
             <button type="submit" class="${BTN_HERO}">${esc(dict.nav.search)} ${icon('search', 'h-4 w-4')}</button>
@@ -2231,7 +2231,7 @@ function renderConsultationPage(locale) {
             ${field(c.budget, 'consult-budget', `<input class="${TXT_INPUT} mt-1.5" id="consult-budget" type="text" name="budget" placeholder="${esc(c.budgetPlaceholder)}" />`)}
             <p class="hidden rounded-xl bg-red-50 px-4 py-3 text-sm font-semibold text-red-700" data-consult-error role="alert"></p>
             <button type="submit" class="${BTN_HERO} w-full">${esc(c.submit)} ${icon('arrow', 'h-4 w-4 rtl:-scale-x-100')}</button>
-            <p class="text-xs leading-relaxed text-slate-500">${esc(c.secureNote)}</p>
+            <p class="text-xs leading-relaxed text-slate-600">${esc(c.secureNote)}</p>
           </form>`;
 
   const priceCard = `<div class="rounded-3xl border border-slate-200/80 bg-indigo-950 p-6 text-white shadow-lg sm:p-8">
@@ -2258,7 +2258,7 @@ function renderConsultationPage(locale) {
       { label: c.eyebrow }
     ]
   })}
-      <section>
+      <section class="bg-linear-to-b from-mist via-mist/70 to-paper">
         <div class="mx-auto max-w-6xl px-4 py-12 sm:px-6 lg:px-8">
           <div class="grid gap-8 lg:grid-cols-[1.05fr_0.95fr]">
             <div class="grid content-start gap-8">
@@ -2277,7 +2277,7 @@ function renderConsultationPage(locale) {
               </div>
             </div>
             <div class="grid content-start gap-6">
-              <div class="rounded-3xl border border-slate-200/80 bg-white p-6 shadow-sm sm:p-8">
+              <div class="rounded-3xl border border-slate-400 bg-[#e9f3fc] p-6 shadow-xl shadow-slate-900/10 sm:p-8">
                 <h2 class="font-display text-xl font-extrabold tracking-tight text-ink rtl:tracking-normal">${esc(c.formTitle)}</h2>
                 <p class="mt-1 text-sm text-slate-600">${esc(c.formLead)}</p>
                 <div class="mt-5">${form}</div>
@@ -2393,9 +2393,9 @@ function renderPayPage(locale) {
       { label: p.eyebrow }
     ]
   })}
-      <section>
+      <section class="bg-linear-to-b from-mist via-mist/70 to-paper">
         <div class="mx-auto max-w-3xl px-4 py-12 sm:px-6 lg:px-8">
-          <div class="rounded-3xl border border-slate-200/80 bg-white p-6 shadow-sm sm:p-8">
+          <div class="rounded-3xl border border-slate-400 bg-[#e9f3fc] p-6 shadow-xl shadow-slate-900/10 sm:p-8">
             <form class="grid gap-4" data-pay-form data-locale="${locale}" data-msg-invalid="${esc(p.invalid)}" data-msg-nomatch="${esc(p.noMatch)}" data-msg-error="${esc(p.errorGeneric)}" data-msg-loading="${esc(p.loading)}" novalidate>
               <label class="block text-sm font-bold text-ink" for="pay-email">${esc(p.email)}
                 <input class="${TXT_INPUT}" id="pay-email" name="email" type="email" required autocomplete="email" dir="ltr" placeholder="${esc(p.emailPlaceholder)}" />
@@ -2422,7 +2422,7 @@ function renderPayPage(locale) {
                 </div>
               </dl>
               <a class="${BTN_HERO} mt-5 w-full" data-pay-link href="#" target="_blank" rel="noopener">${esc(p.payNow)} ${icon('arrow', 'h-4 w-4 rtl:-scale-x-100')}</a>
-              <p class="mt-3 text-xs leading-relaxed text-slate-500">${esc(p.secureNote)}</p>
+              <p class="mt-3 text-xs leading-relaxed text-slate-600">${esc(p.secureNote)}</p>
             </div>
             <p class="mt-6 text-center text-sm text-slate-600">
               <a class="font-bold text-indigo-900 underline decoration-indigo-900/30 underline-offset-4 ${LINK_FOCUS}" href="${helpLink}" target="_blank" rel="noopener">${esc(p.help)}</a>
