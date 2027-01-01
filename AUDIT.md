@@ -32,6 +32,8 @@
 - Currency changes now sync both the desktop and mobile selectors.
 - Floating WhatsApp button has an explicit accessible name when its text is hidden on mobile.
 - "Ask about this package" buttons now open the booking form with the package and destination pre-selected instead of jumping straight to an empty WhatsApp chat. The submitted form sends the package and all basic enquiry details together in one WhatsApp message.
+- On the booking form only the email address is required. Name (full or short), preferred travel date, total travellers (including the customer), number of travel-plan days, international airfare preference, phone, country, destination/package and notes are optional; the four most useful enquiry details are highlighted at the top of the form.
+- International airfare is not included in package prices. The form asks whether the customer has already arranged flights or wants North Star to arrange them, with a short note that airfare is quoted separately and varies by season (Eid, Christmas, New Year, etc.).
 
 ### Accessibility
 

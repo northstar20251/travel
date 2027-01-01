@@ -1747,19 +1747,28 @@ function renderBookingPage(locale) {
   ]
     .map((name) => `<option value="${esc(name)}">${esc(name)}</option>`)
     .join('');
-  const field = (label, input) => `<label class="block text-sm font-bold text-ink">${esc(label)}${input}</label>`;
+  const field = (label, input, badge = '') => `<label class="block text-sm font-bold text-ink">${esc(label)}${badge ? ` ${badge}` : ''}${input}</label>`;
+  const requiredBadge = `<span class="ms-1 rounded-full bg-orange-100 px-2 py-0.5 align-middle text-[0.65rem] font-extrabold uppercase tracking-wide text-orange-700">${esc(p.required)}</span>`;
 
   const form = `<form id="booking-form" class="grid scroll-mt-24 gap-4 sm:grid-cols-2" data-wa-form data-form-kind="booking">
-            ${field(p.name, `<input class="${TXT_INPUT}" type="text" name="name" required autocomplete="name" placeholder="${esc(p.name)}" />`)}
-            ${field(p.phone, `<input class="${TXT_INPUT}" type="tel" name="phone" required autocomplete="tel" dir="ltr" placeholder="+966…" />`)}
-            ${field(p.email, `<input class="${TXT_INPUT}" type="email" name="email" autocomplete="email" dir="ltr" placeholder="name@example.com" />`)}
-            ${field(p.country, `<input class="${TXT_INPUT}" type="text" name="country" autocomplete="country-name" placeholder="${esc(p.country)}" />`)}
-            ${field(p.destination, `<select class="${TXT_INPUT}" name="destination" required><option value="">${esc(choose)}</option>${countryOptions}<option value="${esc(p.notSure)}">${esc(p.notSure)}</option></select>`)}
-            ${field(p.package, `<select class="${TXT_INPUT}" name="package"><option value="">${esc(p.notSure)}</option>${packageOptions}</select>`)}
+            <p class="rounded-xl border border-orange-200 bg-orange-50 px-4 py-3 text-sm leading-relaxed text-slate-700 sm:col-span-2">${esc(p.optionalHint)}</p>
+            ${field(p.email, `<input class="${TXT_INPUT}" type="email" name="email" required autocomplete="email" dir="ltr" placeholder="name@example.com" />`, requiredBadge)}
+            ${field(p.name, `<input class="${TXT_INPUT}" type="text" name="name" autocomplete="name" placeholder="${esc(p.name)}" />`)}
             ${field(p.date, `<input class="${TXT_INPUT}" type="date" name="date" />`)}
-            ${field(p.adults, `<input class="${TXT_INPUT}" type="number" name="adults" min="1" value="2" inputmode="numeric" />`)}
-            ${field(p.children, `<input class="${TXT_INPUT}" type="number" name="children" min="0" value="0" inputmode="numeric" />`)}
-            ${field(p.nights, `<input class="${TXT_INPUT}" type="number" name="nights" min="1" inputmode="numeric" />`)}
+            ${field(p.travellers, `<input class="${TXT_INPUT}" type="number" name="travellers" min="1" step="1" value="2" inputmode="numeric" />`)}
+            ${field(p.days, `<input class="${TXT_INPUT}" type="number" name="days" min="1" step="1" inputmode="numeric" placeholder="${esc(p.days)}" />`)}
+            <label class="block text-sm font-bold text-ink">${esc(p.airfare)}
+              <select class="${TXT_INPUT}" name="airfare">
+                <option value="">${esc(p.airfareChoose)}</option>
+                <option value="${esc(p.airfareArranged)}">${esc(p.airfareArranged)}</option>
+                <option value="${esc(p.airfareArrange)}">${esc(p.airfareArrange)}</option>
+              </select>
+              <span class="mt-1.5 block text-xs font-medium leading-relaxed text-slate-500">${esc(p.airfareNote)}</span>
+            </label>
+            ${field(p.phone, `<input class="${TXT_INPUT}" type="tel" name="phone" autocomplete="tel" dir="ltr" placeholder="+966…" />`)}
+            ${field(p.country, `<input class="${TXT_INPUT}" type="text" name="country" autocomplete="country-name" placeholder="${esc(p.country)}" />`)}
+            ${field(p.destination, `<select class="${TXT_INPUT}" name="destination"><option value="">${esc(choose)}</option>${countryOptions}<option value="${esc(p.notSure)}">${esc(p.notSure)}</option></select>`)}
+            ${field(p.package, `<select class="${TXT_INPUT}" name="package"><option value="">${esc(p.notSure)}</option>${packageOptions}</select>`)}
             <label class="block text-sm font-bold text-ink sm:col-span-2">${esc(p.notes)}
               <textarea class="${TXT_INPUT}" name="notes" rows="4" placeholder="${esc(p.notesPlaceholder)}"></textarea>
             </label>
