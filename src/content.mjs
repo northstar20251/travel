@@ -7,7 +7,7 @@ export const CONTACT = {
   whatsappDisplay: '+60 11-5782 9925',
   phone: '60182518164',
   phoneDisplay: '+60 18-251 8164',
-  email: 'northstar20251@gmail.com'
+  email: 'travel@northstars.my'
 };
 
 // Travel consultation (RM 10) — live Stripe Payment Link in the NORTH STAR SERVICES account

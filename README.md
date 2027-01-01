@@ -11,6 +11,7 @@ Standalone static website for **North Star Travel** — Malaysia holiday package
 
 - Canonical domain: https://northstars.my
 - Alias: https://tour.northstars.my (same site)
+- Public email address shown across the site: `travel@northstars.my` (the Gmail address remains only as an internal Brevo BCC / sender fallback)
 
 ## Structure
 
