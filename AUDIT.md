@@ -87,15 +87,19 @@
 | Axe-core (WCAG 2.0/2.1/2.2 A/AA + best practices) across all pages at 390 and 1440 px | 690 checks — 0 violations |
 | Axe-core re-check of 22 page templates at 320, 390 and 1440 px | 0 violations |
 
-### Interaction tests — 23/23 passed
+### Interaction tests — 23/23 + 8/8 package-flow checks passed
 
+- Package CTAs open the booking form with package + destination pre-selected and scroll to the form.
+- The booking form requires only email; name, date, total travellers, travel-plan days and airfare preference are optional.
+- WhatsApp message includes the selected package, all entered fields and the airfare choice.
+- Arabic package CTAs pre-select the localised package and destination correctly.
 - Currency default (SAR + RM), switching, selector sync, persistence after reload.
 - Mobile menu open, outside-click close, Escape close.
 - Hero tab mouse and keyboard switching, panel visibility, URL hash update.
 - No horizontal page overflow after tab/currency changes.
 - Language switcher keeps route, query string and hash.
 - Site search initial query, empty state, query-string update.
-- Booking and contact forms: HTML validation blocks empty submit; valid submit opens `wa.me` with the correct details.
+- Booking and contact forms: empty submit is blocked where required; valid submit opens `wa.me` with the correct details.
 - Consultation form redirects to the live Stripe link; success page shows saved details and generates the WhatsApp follow-up link.
 - Quote lookup shows localised validation and no-match errors.
 - Root language gate redirects to the saved locale.
