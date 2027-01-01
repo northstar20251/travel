@@ -1814,8 +1814,8 @@ function renderBookingPage(locale) {
   })}
       <section class="bg-linear-to-b from-mist via-mist/70 to-paper">
         <div class="mx-auto grid max-w-6xl gap-8 px-4 py-12 sm:px-6 lg:grid-cols-[1.35fr_0.65fr] lg:px-8">
-          <div class="rounded-3xl border border-slate-300 bg-white p-6 shadow-xl shadow-slate-900/10 sm:p-8">
-            <p class="mb-5 hidden rounded-2xl border border-sky-200 bg-sky-50 px-4 py-3 text-sm font-semibold leading-relaxed text-indigo-900" data-booking-prefill data-template="${esc(p.prefillNotice)}" role="status"></p>
+          <div class="rounded-3xl border border-slate-400 bg-[#e9f3fc] p-6 shadow-xl shadow-slate-900/10 sm:p-8">
+            <p class="mb-5 hidden rounded-2xl border border-sky-200 bg-white px-4 py-3 text-sm font-semibold leading-relaxed text-indigo-900" data-booking-prefill data-template="${esc(p.prefillNotice)}" role="status"></p>
             ${form}
           </div>
           <aside class="grid content-start gap-5">
@@ -1909,7 +1909,7 @@ function renderContactPage(locale) {
             ${cards}
           </div>
           <div class="mt-10 grid gap-8 lg:grid-cols-[1.1fr_0.9fr]">
-            <div class="rounded-3xl border border-slate-300 bg-white p-6 shadow-xl shadow-slate-900/10 sm:p-8">
+            <div class="rounded-3xl border border-slate-400 bg-[#e9f3fc] p-6 shadow-xl shadow-slate-900/10 sm:p-8">
               <h2 class="font-display text-2xl font-extrabold tracking-tight text-ink rtl:tracking-normal">${esc(p.formTitle)}</h2>
               <div class="mt-5">${form}</div>
             </div>
