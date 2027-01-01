@@ -16,13 +16,23 @@ Standalone static website for **North Star Travel** — Malaysia holiday package
 
 - `index.html` – language chooser / landing
 - `en/`, `ar/`, `ms/` – localized static pages
-- `assets/` – compiled Tailwind CSS, fonts, logo, switcher script and images (`search-*.json` indexes)
+- `assets/` – compiled + minified Tailwind CSS, fonts, logo, social share image (`og-image.jpg`), switcher script and images (`search-*.json` indexes)
 - `src/` – source styles, generators and dictionaries for the static pages
   - `src/content.mjs` – packages, short trips, contact details, consultation Stripe link
   - `src/currency.mjs` – fixed exchange rates (1 MYR = 0.85 SAR); SAR is the default display, RM shown in brackets; the visitor can switch currency (SAR, AED, KWD, QAR, BHD, OMR, JOD, EGP, USD, EUR, GBP, RM) from the header — rates are written to `assets/currency.js` at build time
   - `src/travel-data.mjs` – destinations, cities, attractions, hotels, restaurants, malls, weather, offers, services, tips, reviews, FAQ
   - `src/build.mjs` – builds every page into `en/`, `ar/`, `ms/`, plus `sitemap.xml`, `robots.txt` and the search indexes
 - `404.html` – not-found page (GitHub Pages)
+- `AUDIT.md` – responsive, accessibility, SEO and interaction audit report
+
+## Responsive navigation and accessibility
+
+- The header stays on a single row at every viewport width from 280 px upwards.
+- Full desktop navigation links show from 1280 px (`xl`); below that, the compact menu panel contains all page links plus language, currency and booking controls.
+- Body copy and form controls use at least 16 px text on mobile to avoid automatic zoom in iOS Safari.
+- Pages include a skip-to-content link, keyboard-operable menus and tabs, visible focus rings, WCAG AA colour contrast and labelled landmark regions.
+- The floating WhatsApp button collapses to an icon-only button on phones and expands to a labelled pill from 640 px.
+- Inputs are localised and validated before opening WhatsApp, consultation checkout or the quote lookup.
 
 ## Pages (per locale)
 
@@ -47,9 +57,10 @@ Standalone static website for **North Star Travel** — Malaysia holiday package
    ```
 
    `--code` is optional (auto-generates `NS-` + 6 characters). The script prints the ready-to-send Brevo email subject/body.
+   Quotes expire after **30 days** by default; pass `--expires` to override. The `/pay/` lookup refuses expired quotes, so the customer email and the website stay in sync.
    Add `--send` to email it through Brevo (requires `BREVO_API_KEY` env var or a git-ignored `brevo.key` file — never commit the key).
 3. Brevo copies (BCC) go to: `northstar20251@gmail.com`, `yusof@northstars.my`, `maryam@northstars.my`, `travel@northstars.my` (see `scripts/brevo.mjs`).
 
-Build: `npm install` then `npm run build`.
+Build: `npm install` then `npm run build`. The build writes every localised page, sitemap, robots file and search index, then minifies `assets/site.css` with Lightning CSS and stamps static asset URLs with a content hash.
 
 This repository is independent of Alyafie Group and hosted separately from the Alyafie website repository. Local maintenance folder: `C:\Users\fucha\Desktop\Maryam\NorthStars_Website` (GitHub Pages + Namecheap DNS; not managed through Cloudflare).

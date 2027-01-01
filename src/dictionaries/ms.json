@@ -111,6 +111,7 @@
     "cta": "Sembang di WhatsApp"
   },
   "common": {
+    "skipToContent": "Langkau ke kandungan utama",
     "from": "Dari",
     "ask": "Tanya tentang pakej ini",
     "packageMessage": "Helo North Star, saya berminat dengan: {name} ({route}), dari RM {price}. Tarikh perjalanan saya ialah: ",

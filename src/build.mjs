@@ -33,7 +33,7 @@ const BTN_BASE =
 const BTN_HERO = `${BTN_BASE} px-6 py-3.5 text-sm shadow-md shadow-orange-500/30 hover:shadow-lg ${RING}`;
 const BTN_CARD = `${BTN_BASE} mt-auto w-full px-5 py-3 text-sm shadow-sm hover:shadow-md ${RING}`;
 const BTN_HEADER = `${BTN_BASE} px-4 py-2 text-[0.8125rem] shadow-sm hover:shadow-md ${RING}`;
-const BTN_FLOAT = `${BTN_BASE} fixed end-4 bottom-[max(1rem,env(safe-area-inset-bottom))] z-40 px-5 py-3 text-sm shadow-md shadow-orange-500/30 hover:shadow-lg ${RING}`;
+const BTN_FLOAT = `${BTN_BASE} text-sm shadow-md shadow-orange-500/30 hover:shadow-lg ${RING}`;
 const BTN_SMALL =
   'inline-flex items-center justify-center gap-1.5 rounded-full border border-slate-200/80 bg-white px-3.5 py-2 text-xs font-bold text-indigo-900 shadow-sm transition hover:-translate-y-0.5 hover:border-orange-500 hover:shadow-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500 focus-visible:ring-offset-2';
 const CARD =
@@ -41,7 +41,7 @@ const CARD =
 const EYEBROW_CLASS =
   'mb-3 inline-flex items-center gap-2.5 text-xs font-extrabold uppercase tracking-[0.16em] text-indigo-900 rtl:normal-case rtl:tracking-normal';
 const TXT_INPUT =
-  'mt-1.5 w-full rounded-xl border border-slate-200 bg-white px-3.5 py-2.5 text-sm text-ink shadow-sm outline-none transition placeholder:text-slate-400 focus:border-orange-500 focus:ring-2 focus:ring-orange-500/30';
+  'mt-1.5 w-full rounded-xl border border-slate-200 bg-white px-3.5 py-2.5 text-base text-ink shadow-sm outline-none transition placeholder:text-slate-400 focus:border-orange-500 focus:ring-2 focus:ring-orange-500/30 sm:text-sm';
 
 function readJson(file) {
   return JSON.parse(readFileSync(file, 'utf8'));
@@ -98,22 +98,23 @@ function parseMoney(value) {
  * Prices are stored in MYR. The server-rendered default is SAR with RM in brackets;
  * app.js re-renders every [data-price-myr] node when the visitor picks another currency.
  */
-function renderPrice(value) {
+function renderPrice(value, baseClass = 'text-slate-500') {
   const myr = parseMoney(value);
   const main = formatPrice(myr, DEFAULT_CURRENCY);
   const base = formatPrice(myr, BASE_CURRENCY);
-  return `<span class="js-price" data-price-myr="${myr}"><bdi dir="ltr">${esc(main)}</bdi> <span class="js-price-base text-xs font-semibold text-slate-500"><bdi dir="ltr">(${esc(base)})</bdi></span></span>`;
+  return `<span class="js-price" data-price-myr="${myr}" data-price-base-class="${esc(baseClass)}"><bdi dir="ltr">${esc(main)}</bdi> <span class="js-price-base text-xs font-semibold ${esc(baseClass)}"><bdi dir="ltr">(${esc(base)})</bdi></span></span>`;
 }
 
-function renderCurrencySwitcher(locale, dict) {
+function renderCurrencySwitcher(locale, dict, extraClass = '') {
   const options = CURRENCIES.map(
     (currency) =>
       `<option value="${currency.code}"${currency.code === DEFAULT_CURRENCY ? ' selected' : ''}>${esc(currency.name[locale] || currency.name.en)}</option>`
   ).join('');
-  return `<label class="inline-flex items-center gap-1.5 rounded-full border border-slate-200/80 bg-white px-2.5 py-1.5 text-xs font-bold text-slate-600 shadow-sm" title="${esc(dict.currency.label)}">
-          ${icon('globe', 'h-3.5 w-3.5 text-slate-500')}
+  return `<label class="inline-flex min-w-0 items-center gap-1.5 rounded-full border border-slate-200/80 bg-white px-3 py-1.5 text-xs font-bold text-slate-600 shadow-sm ${extraClass}" title="${esc(dict.currency.label)}">
+          ${icon('globe', 'h-3.5 w-3.5 shrink-0 text-slate-500')}
           <span class="sr-only">${esc(dict.currency.label)}</span>
-          <select data-currency-select class="cursor-pointer appearance-none bg-transparent text-xs font-bold text-slate-700 outline-none" aria-label="${esc(dict.currency.label)}">${options}</select>
+          <select data-currency-select class="min-w-0 flex-1 cursor-pointer appearance-none bg-transparent py-1 text-base font-bold text-slate-700 outline-none xl:text-xs" aria-label="${esc(dict.currency.label)}">${options}</select>
+          <svg class="h-3.5 w-3.5 shrink-0 text-slate-500" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
         </label>`;
 }
 
@@ -166,18 +167,18 @@ function renderEyebrow(text) {
             </p>`;
 }
 
-function renderLanguageSwitcher(locale, dict) {
+function renderLanguageSwitcher(locale, dict, extraClass = '') {
   const options = LOCALE_CODES.map((code) => {
     const config = LOCALES[code];
     const active = code === locale;
     const classes = active
-      ? `rounded-full bg-indigo-950 px-2.5 py-1 text-xs font-bold text-white ${RING}`
-      : `rounded-full px-2.5 py-1 text-xs font-bold text-slate-500 transition-colors hover:text-ink ${RING}`;
+      ? `inline-flex items-center justify-center rounded-full bg-indigo-950 px-2.5 py-1.5 text-xs font-bold text-white ${RING}`
+      : `inline-flex items-center justify-center rounded-full px-2.5 py-1.5 text-xs font-bold text-slate-600 transition-colors hover:text-ink ${RING}`;
     const current = active ? ' aria-current="page"' : '';
     return `<a class="${classes}" href="/${code}/" hreflang="${code}" lang="${code}" data-locale="${code}"${current} title="${esc(config.label)}">${esc(config.shortLabel)}</a>`;
   });
   const separator = '<span class="h-3.5 w-px bg-slate-200" aria-hidden="true"></span>';
-  return `<div class="flex items-center gap-0.5 rounded-full border border-slate-200/80 bg-white p-1 shadow-sm" role="group" aria-label="${esc(dict.language.label)}" dir="ltr">${options.join(separator)}</div>`;
+  return `<div class="inline-flex shrink-0 items-center gap-0.5 rounded-full border border-slate-200/80 bg-white p-1 shadow-sm ${extraClass}" role="group" aria-label="${esc(dict.language.label)}" dir="ltr">${options.join(separator)}</div>`;
 }
 
 /* ------------------------------------------------------------------ */
@@ -198,8 +199,8 @@ function renderHeader(locale, dict, active) {
   const t = dict.nav;
   const base = `/${locale}`;
   const navLink = (key, href, label) => {
-    const current = active === key ? ' aria-current="page" text-ink' : 'text-slate-600 hover:text-ink';
-    return `<a class="hidden text-sm font-semibold transition-colors lg:inline-flex ${current} ${LINK_FOCUS}" href="${href}">${esc(label)}</a>`;
+    const current = active === key ? ' aria-current="page" text-ink' : 'text-slate-700 hover:text-ink';
+    return `<a class="inline-flex whitespace-nowrap text-[0.8125rem] font-semibold transition-colors 2xl:text-sm ${current} ${LINK_FOCUS}" href="${href}">${esc(label)}</a>`;
   };
   const countryItems = COUNTRIES.map(
     (country) =>
@@ -207,7 +208,7 @@ function renderHeader(locale, dict, active) {
   ).join('\n              ');
 
   const mobileLink = (key, href, label) => {
-    const current = active === key ? ' aria-current="page" text-indigo-900' : 'text-slate-700';
+    const current = active === key ? ' aria-current="page" bg-mist text-indigo-900' : 'text-slate-700';
     return `<a class="block rounded-xl px-3 py-2.5 text-sm font-bold ${current} hover:bg-mist ${LINK_FOCUS}" href="${href}">${esc(label)}</a>`;
   };
   const mobileLinks = [
@@ -218,22 +219,23 @@ function renderHeader(locale, dict, active) {
     mobileLink('tips', `${base}/tips/`, t.tips),
     mobileLink('testimonials', `${base}/testimonials/`, t.testimonials || 'Testimonials'),
     mobileLink('about', `${base}/about/`, t.about),
+    mobileLink('consultation', `${base}/consultation/`, dict.pages.consultation.eyebrow),
     mobileLink('booking', `${base}/booking/`, t.booking),
     mobileLink('contact', `${base}/contact/`, t.contact),
     mobileLink('search', `${base}/search/`, t.search)
-  ].join('\n              ');
+  ].join('\n                ');
 
-  return `<header class="sticky top-0 z-40 border-b border-slate-200/80 bg-white/90 backdrop-blur-md">
-      <nav class="mx-auto flex min-h-[4.5rem] max-w-6xl flex-wrap items-center gap-x-4 gap-y-2 px-4 py-3 sm:px-6 lg:px-8" aria-label="Main">
-        <a class="me-auto inline-flex items-center gap-2.5 rounded-full font-display text-lg font-extrabold tracking-tight text-ink ${LINK_FOCUS}" href="${base}/">
+  return `<header class="sticky top-0 z-50 border-b border-slate-200/80 bg-white/95 backdrop-blur-md">
+      <nav class="mx-auto flex h-16 max-w-7xl items-center gap-2 px-4 sm:gap-3 sm:px-6 lg:px-8" aria-label="Main">
+        <a class="inline-flex shrink-0 items-center gap-2.5 rounded-full font-display text-lg font-extrabold tracking-tight text-ink ${LINK_FOCUS}" href="${base}/">
           <span class="grid h-10 w-10 shrink-0 place-items-center overflow-hidden rounded-full border border-slate-200/80 bg-white shadow-sm" aria-hidden="true">
             <img class="h-full w-full object-contain p-1" src="${asset('logo.png')}" width="40" height="36" alt="" />
           </span>
           ${esc(t.brand)}
         </a>
-        <div class="hidden items-center gap-x-4 lg:flex">
+        <div class="hidden min-w-0 flex-1 items-center justify-center gap-x-3.5 xl:flex 2xl:gap-x-5">
           <details class="group relative" data-dropdown>
-            <summary class="inline-flex cursor-pointer list-none items-center gap-1 text-sm font-semibold ${active === 'destinations' ? 'text-ink' : 'text-slate-600 hover:text-ink'} ${LINK_FOCUS} [&::-webkit-details-marker]:hidden">
+            <summary class="inline-flex cursor-pointer list-none items-center gap-1 whitespace-nowrap text-[0.8125rem] font-semibold 2xl:text-sm ${active === 'destinations' ? 'text-ink' : 'text-slate-700 hover:text-ink'} ${LINK_FOCUS} [&::-webkit-details-marker]:hidden">
               ${esc(t.destinations)}
               <svg class="h-3.5 w-3.5 transition-transform group-open:rotate-180" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
             </summary>
@@ -250,18 +252,30 @@ function renderHeader(locale, dict, active) {
           ${navLink('about', `${base}/about/`, t.about)}
           ${navLink('contact', `${base}/contact/`, t.contact)}
         </div>
-        <a class="inline-flex h-9 w-9 items-center justify-center rounded-full border border-slate-200/80 bg-white text-slate-600 shadow-sm transition-colors hover:text-ink ${RING}" href="${base}/search/" aria-label="${esc(t.search)}">${icon('search', 'h-4 w-4')}</a>
-        <details class="relative lg:hidden" data-dropdown>
-          <summary class="inline-flex h-9 cursor-pointer list-none items-center gap-1.5 rounded-full border border-slate-200/80 bg-white px-3 text-xs font-bold text-indigo-900 shadow-sm ${LINK_FOCUS} [&::-webkit-details-marker]:hidden">
-            ${icon('menu', 'h-4 w-4')}${esc(t.menu)}
-          </summary>
-          <div class="absolute end-0 top-[calc(100%+0.75rem)] z-50 w-64 rounded-2xl border border-slate-200/80 bg-white p-2 shadow-xl">
-            ${mobileLinks}
-          </div>
-        </details>
-        ${renderLanguageSwitcher(locale, dict)}
-        ${renderCurrencySwitcher(locale, dict)}
-        <a class="${BTN_HEADER} hidden sm:inline-flex" href="${base}/booking/">${esc(t.booking)}</a>
+        <div class="ms-auto flex shrink-0 items-center gap-1.5 sm:gap-2.5 xl:ms-0 xl:gap-2 2xl:gap-3">
+          <a class="inline-flex h-10 w-10 items-center justify-center rounded-full border border-slate-200/80 bg-white text-slate-600 shadow-sm transition-colors hover:text-ink ${RING}" href="${base}/search/" aria-label="${esc(t.search)}">${icon('search', 'h-4 w-4')}</a>
+          <div class="hidden lg:block">${renderLanguageSwitcher(locale, dict)}</div>
+          <div class="hidden lg:block">${renderCurrencySwitcher(locale, dict)}</div>
+          <div class="hidden shrink-0 sm:block"><a class="${BTN_HEADER} h-10 px-4" href="${base}/booking/">${esc(t.booking)}</a></div>
+          <details class="relative xl:hidden" data-dropdown>
+            <summary class="inline-flex h-10 cursor-pointer list-none items-center gap-1.5 rounded-full border border-slate-200/80 bg-white px-3 text-xs font-bold text-indigo-900 shadow-sm ${LINK_FOCUS} [&::-webkit-details-marker]:hidden" aria-label="${esc(t.menu)}">
+              ${icon('menu', 'h-4 w-4')}<span class="hidden min-[360px]:inline" aria-hidden="true">${esc(t.menu)}</span>
+            </summary>
+            <div class="absolute end-0 top-[calc(100%+0.75rem)] z-50 max-h-[calc(100dvh-5.5rem)] w-[min(21rem,calc(100vw-2rem))] overflow-y-auto overscroll-contain rounded-2xl border border-slate-200/80 bg-white p-2 shadow-xl">
+              <nav aria-label="${esc(t.menu)}">
+                ${mobileLinks}
+              </nav>
+              <div class="mt-2 grid gap-2 border-t border-slate-200/80 px-1 pb-1 pt-2">
+                <div class="flex items-center justify-between gap-2 px-1">
+                  <span class="text-xs font-bold text-slate-500">${esc(dict.language.label)}</span>
+                  ${renderLanguageSwitcher(locale, dict)}
+                </div>
+                ${renderCurrencySwitcher(locale, dict, 'w-full justify-between')}
+                <a class="${BTN_CARD} mt-1" href="${base}/booking/">${esc(t.booking)}</a>
+              </div>
+            </div>
+          </details>
+        </div>
       </nav>
     </header>`;
 }
@@ -328,7 +342,7 @@ function renderFooter(locale, dict) {
         </div>
       </div>
       <div class="relative z-10 border-t border-white/10">
-        <div class="mx-auto flex max-w-6xl flex-col items-center justify-between gap-3 px-4 py-5 text-xs text-indigo-300 sm:flex-row sm:px-6 lg:px-8">
+        <div class="mx-auto flex max-w-6xl flex-col items-center justify-between gap-3 px-4 pb-24 pt-5 text-xs text-indigo-300 sm:px-6 sm:pb-20 lg:px-8 lg:pb-5 lg:pe-52">
           <p>© ${new Date().getFullYear()} ${esc(t.brand)}. ${esc(t.rights)}</p>
           <p class="text-center text-[0.7rem] text-indigo-300 sm:text-end">${esc(dict.currency.note)}</p>
           <a class="inline-flex items-center gap-1.5 font-bold text-white ${LINK_FOCUS}" href="#top">${esc(dict.common.backToTop)} ${icon('up', 'h-3.5 w-3.5')}</a>
@@ -362,6 +376,14 @@ function renderShell({ locale, dict, active, title, description, canonicalPath, 
     <meta property="og:url" content="${canonical}" />
     <meta property="og:locale" content="${OG_LOCALES[locale]}" />
     <meta property="og:site_name" content="North Star Travel" />
+    <meta property="og:image" content="${SITE_ORIGIN}/assets/og-image.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="North Star Travel — Malaysia holiday packages, hotels and tours" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="${esc(title)}" />
+    <meta name="twitter:description" content="${esc(description)}" />
+    <meta name="twitter:image" content="${SITE_ORIGIN}/assets/og-image.jpg" />
     <link rel="icon" href="/favicon.ico?v=${VERSION_TOKEN}" sizes="any" />
     <link rel="icon" type="image/png" sizes="32x32" href="${asset('favicon-32.png')}" />
     <link rel="icon" type="image/png" sizes="192x192" href="${asset('favicon-192.png')}" />
@@ -372,13 +394,16 @@ function renderShell({ locale, dict, active, title, description, canonicalPath, 
     ${ldScripts}
   </head>
   <body class="bg-paper font-sans text-slate-600 antialiased">
+    <a class="sr-only focus:not-sr-only focus:fixed focus:start-4 focus:top-4 focus:z-[60] focus:rounded-full focus:bg-indigo-950 focus:px-5 focus:py-3 focus:text-sm focus:font-bold focus:text-white focus:shadow-lg ${RING}" href="#main">${esc(dict.common.skipToContent)}</a>
     <span id="top" aria-hidden="true"></span>
     ${renderHeader(locale, dict, active)}
-    <main class="relative isolate overflow-clip">
+    <main id="main" tabindex="-1" class="relative isolate overflow-clip focus:outline-none">
       ${body}
     </main>
     ${renderFooter(locale, dict)}
-    <a class="${BTN_FLOAT}" href="${helpLink}" target="_blank" rel="noopener">${esc(dict.float.cta)}</a>
+    <aside class="fixed end-4 bottom-[max(1rem,env(safe-area-inset-bottom))] z-40 max-w-[calc(100vw-2rem)]" aria-label="${esc(dict.float.cta)}">
+      <a class="${BTN_FLOAT} h-12 w-12 px-0 sm:h-auto sm:w-auto sm:px-5 sm:py-3" href="${helpLink}" target="_blank" rel="noopener" aria-label="${esc(dict.float.cta)}">${icon('chat', 'h-5 w-5')}<span class="hidden sm:inline" aria-hidden="true">${esc(dict.float.cta)}</span></a>
+    </aside>
   </body>
 </html>
 `;
@@ -487,7 +512,7 @@ function renderOfferCard(country, offer, locale, dict) {
   const top = `<span class="absolute inset-x-0 top-0 h-1.5 w-full rounded-t-2xl bg-orange-500" aria-hidden="true"></span>`;
   return `<article class="relative flex h-full flex-col rounded-2xl border border-slate-200/80 bg-white px-6 pb-6 pt-8 shadow-sm transition duration-200 hover:-translate-y-0.5 hover:border-orange-400 hover:shadow-md">
               ${top}
-              <p class="text-xs font-bold uppercase tracking-wide text-orange-600">${offer.days} ${esc(dict.common.day)} · ${offer.nights} ${esc(dict.common.night)}</p>
+              <p class="text-xs font-bold uppercase tracking-wide text-orange-700">${offer.days} ${esc(dict.common.day)} · ${offer.nights} ${esc(dict.common.night)}</p>
               <h3 class="mt-1.5 font-display text-lg font-bold leading-snug text-ink">${esc(title)}</h3>
               <p class="mt-3 flex flex-wrap items-baseline gap-x-2 rounded-xl bg-slate-50 px-3.5 py-2.5">
                 <small class="text-xs font-semibold text-slate-500">${esc(dict.common.from)}</small>
@@ -510,7 +535,7 @@ function renderTipCard(tip, locale, dict) {
                 <span aria-hidden="true">·</span>
                 <span>${tip.read} ${esc(dict.common.minRead)}</span>
               </p>
-              <a class="mt-4 inline-flex items-center gap-1.5 text-sm font-extrabold text-indigo-900 ${LINK_FOCUS}" href="${href}">${esc(dict.common.readMore)} ${icon('arrow', 'h-4 w-4 rtl:-scale-x-100')}</a>
+              <a class="mt-4 inline-flex items-start gap-1.5 text-sm font-extrabold leading-snug text-indigo-900 ${LINK_FOCUS}" href="${href}">${esc(dict.common.readMore)}: ${esc(loc(tip.title, locale))} ${icon('arrow', 'mt-0.5 h-4 w-4 shrink-0 rtl:-scale-x-100')}</a>
             </article>`;
 }
 
@@ -630,7 +655,7 @@ function renderHomePage(locale) {
       const stateClasses = selected
         ? 'border-orange-500 bg-orange-500 text-indigo-950 shadow-sm'
         : 'border-slate-200/80 bg-white text-slate-600 hover:text-ink';
-      return `<button type="button" role="tab" id="hero-tab-${key}" aria-selected="${selected}" aria-controls="hero-panel-${key}" tabindex="${selected ? '0' : '-1'}" data-hero-tab="${key}" class="inline-flex shrink-0 items-center whitespace-nowrap rounded-full border px-4 py-2 text-sm font-bold transition-colors ${stateClasses} ${RING}">${esc(tabLabels[key])}</button>`;
+      return `<button type="button" role="tab" id="hero-tab-${key}" aria-selected="${selected}" aria-controls="hero-panel-${key}" tabindex="${selected ? '0' : '-1'}" data-hero-tab="${key}" class="inline-flex shrink-0 snap-start items-center whitespace-nowrap rounded-full border px-4 py-2 text-sm font-bold transition-colors ${stateClasses} ${RING}">${esc(tabLabels[key])}</button>`;
     })
     .join('\n                ');
 
@@ -828,7 +853,7 @@ function renderHomePage(locale) {
         <div class="pointer-events-none absolute inset-0 -z-10 bg-[radial-gradient(540px_380px_at_86%_34%,rgba(80,173,229,0.2),transparent_70%),radial-gradient(440px_320px_at_4%_86%,rgba(244,134,19,0.13),transparent_72%)]" aria-hidden="true"></div>
         <div class="mx-auto max-w-6xl px-4 py-10 sm:px-6 sm:py-14 lg:px-8">
           <div data-hero-tabs>
-            <div role="tablist" aria-label="${esc(tablistLabel)}" class="flex items-center gap-2 overflow-x-auto pb-2">
+            <div role="tablist" aria-label="${esc(tablistLabel)}" class="no-scrollbar -mx-4 flex snap-x items-center gap-2 overflow-x-auto px-4 pb-2 sm:mx-0 sm:px-0">
               ${heroTabButtons}
             </div>
             <div data-hero-stage class="relative mt-6 min-h-[30rem] sm:min-h-[34rem]">
@@ -981,6 +1006,7 @@ function renderDestinationsIndex(locale) {
   })}
       <section>
         <div class="mx-auto max-w-6xl px-4 py-12 sm:px-6 sm:py-16 lg:px-8">
+          <h2 class="sr-only">${esc(p.title)}</h2>
           <div class="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
             ${COUNTRIES.map((country) => renderCountryCard(country, locale, dict)).join('\n            ')}
           </div>
@@ -1032,7 +1058,7 @@ function renderCountryPage(country, locale, view = 'overview') {
     offers: c.offersLead
   }[view];
   const pageTitle = view === 'overview' ? `${name} — ${dict.pages.destinations.title}` : `${name} — ${leafTitle}`;
-  const pageDesc = view === 'overview' ? summary : leafLead;
+  const pageDesc = view === 'overview' ? summary : `${name} — ${leafLead}`;
 
   const subnav = renderCountrySubnav(locale, dict, country, view);
 
@@ -1066,7 +1092,7 @@ function renderCountryPage(country, locale, view = 'overview') {
       .slice(0, 4)
       .map(
         (attraction) => `<article class="rounded-2xl border border-slate-200/80 bg-white p-5 shadow-sm">
-                <p class="text-xs font-bold text-orange-600">${esc(cityName(attraction.city))}</p>
+                <p class="text-xs font-bold text-orange-700">${esc(cityName(attraction.city))}</p>
                 <h3 class="mt-1 font-display text-base font-bold text-ink">${esc(loc(attraction.name, locale))}</h3>
                 <p class="mt-1.5 text-sm leading-relaxed text-slate-600">${esc(loc(attraction.desc, locale))}</p>
               </article>`
@@ -1151,7 +1177,7 @@ function renderCountryPage(country, locale, view = 'overview') {
           <div class="mx-auto max-w-6xl px-4 py-10 sm:px-6 lg:px-8">
             <h2 class="font-display text-2xl font-extrabold tracking-tight text-ink rtl:tracking-normal">${esc(c.weather)}</h2>
             <p class="mt-1 text-sm text-slate-600">${esc(c.weatherLead)}</p>
-            <div class="mt-5 overflow-x-auto rounded-2xl border border-slate-200/80 bg-white shadow-sm">
+            <div class="mt-5 overflow-x-auto rounded-2xl border border-slate-200/80 bg-white shadow-sm" role="region" aria-label="${esc(c.weather)}" tabindex="0">
               <table class="w-full min-w-[34rem] text-start text-sm">
                 <thead class="bg-slate-50 text-start text-xs font-extrabold uppercase tracking-wide text-slate-500">
                   <tr><th class="px-4 py-3 text-start">${esc(c.city)}</th><th class="px-4 py-3 text-start">°C</th><th class="px-4 py-3 text-start">${esc(c.weather)}</th></tr>
@@ -1194,7 +1220,7 @@ function renderCountryPage(country, locale, view = 'overview') {
         return `<div class="rounded-2xl border border-slate-200/80 bg-white p-5 shadow-sm">
                 <h3 class="font-display text-lg font-bold text-ink">${esc(loc(city.name, locale))}</h3>
                 <ul class="mt-3 grid list-none gap-2 p-0 text-sm text-slate-600">
-                  ${hotels.map((h) => `<li class="flex items-start justify-between gap-3"><span>${esc(loc(h.name, locale))}</span><span class="shrink-0 text-xs font-bold text-orange-600">${'★'.repeat(h.stars)}</span></li>`).join('')}
+                  ${hotels.map((h) => `<li class="flex items-start justify-between gap-3"><span>${esc(loc(h.name, locale))}</span><span class="shrink-0 text-xs font-bold text-orange-700">${'★'.repeat(h.stars)}</span></li>`).join('')}
                 </ul>
               </div>`;
       })
@@ -1202,6 +1228,7 @@ function renderCountryPage(country, locale, view = 'overview') {
     content = `<section>
           <div class="mx-auto max-w-6xl px-4 py-10 sm:px-6 lg:px-8">
             ${subnav}
+            <h2 class="sr-only">${esc(leafTitle)}</h2>
             <div class="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
               ${cards}
             </div>
@@ -1220,7 +1247,7 @@ function renderCountryPage(country, locale, view = 'overview') {
     const cards = country.attractions
       .map(
         (attraction) => `<article class="flex h-full flex-col rounded-2xl border border-slate-200/80 bg-white p-6 shadow-sm transition duration-200 hover:-translate-y-0.5 hover:shadow-md">
-              <p class="text-xs font-bold uppercase tracking-wide text-orange-600">${esc(cityName(attraction.city))}</p>
+              <p class="text-xs font-bold uppercase tracking-wide text-orange-700">${esc(cityName(attraction.city))}</p>
               <h3 class="mt-1 font-display text-lg font-bold leading-snug text-ink">${esc(loc(attraction.name, locale))}</h3>
               <p class="mt-2 flex-1 text-sm leading-relaxed text-slate-600">${esc(loc(attraction.desc, locale))}</p>
               <a class="${BTN_CARD}" href="${waLink(askMsg(loc(attraction.name, locale)))}" target="_blank" rel="noopener">${esc(c.askAttraction)}</a>
@@ -1230,6 +1257,7 @@ function renderCountryPage(country, locale, view = 'overview') {
     content = `<section>
           <div class="mx-auto max-w-6xl px-4 py-10 sm:px-6 lg:px-8">
             ${subnav}
+            <h2 class="sr-only">${esc(leafTitle)}</h2>
             <div class="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
               ${cards}
             </div>
@@ -1240,7 +1268,7 @@ function renderCountryPage(country, locale, view = 'overview') {
     const cards = country.hotels
       .map(
         (hotel) => `<article class="flex h-full flex-col rounded-2xl border border-slate-200/80 bg-white p-6 shadow-sm transition duration-200 hover:-translate-y-0.5 hover:shadow-md">
-              <p class="text-xs font-bold text-orange-600">${esc(cityName(hotel.city))}</p>
+              <p class="text-xs font-bold text-orange-700">${esc(cityName(hotel.city))}</p>
               <h3 class="mt-1 font-display text-lg font-bold leading-snug text-ink">${esc(loc(hotel.name, locale))}</h3>
               <p class="mt-1 text-sm text-orange-500" aria-label="${hotel.stars} ${esc(dict.common.stars)}">${'★'.repeat(hotel.stars)}</p>
               <p class="mt-2 flex-1 text-sm leading-relaxed text-slate-600">${esc(loc(hotel.area, locale))}</p>
@@ -1251,6 +1279,7 @@ function renderCountryPage(country, locale, view = 'overview') {
     content = `<section>
           <div class="mx-auto max-w-6xl px-4 py-10 sm:px-6 lg:px-8">
             ${subnav}
+            <h2 class="sr-only">${esc(leafTitle)}</h2>
             <div class="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
               ${cards}
             </div>
@@ -1261,7 +1290,7 @@ function renderCountryPage(country, locale, view = 'overview') {
     const cards = country.restaurants
       .map(
         (restaurant) => `<article class="flex h-full flex-col rounded-2xl border border-slate-200/80 bg-white p-6 shadow-sm transition duration-200 hover:-translate-y-0.5 hover:shadow-md">
-              <p class="text-xs font-bold text-orange-600">${esc(cityName(restaurant.city))} · ${esc(loc(restaurant.cuisine, locale))}</p>
+              <p class="text-xs font-bold text-orange-700">${esc(cityName(restaurant.city))} · ${esc(loc(restaurant.cuisine, locale))}</p>
               <h3 class="mt-1 font-display text-lg font-bold leading-snug text-ink">${esc(loc(restaurant.name, locale))}</h3>
               <a class="${BTN_CARD} mt-5" href="${waLink(askMsg(loc(restaurant.name, locale)))}" target="_blank" rel="noopener">${esc(c.askRestaurant)}</a>
             </article>`
@@ -1270,6 +1299,7 @@ function renderCountryPage(country, locale, view = 'overview') {
     content = `<section>
           <div class="mx-auto max-w-6xl px-4 py-10 sm:px-6 lg:px-8">
             ${subnav}
+            <h2 class="sr-only">${esc(leafTitle)}</h2>
             <div class="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
               ${cards}
             </div>
@@ -1281,7 +1311,7 @@ function renderCountryPage(country, locale, view = 'overview') {
       ? country.malls
           .map(
             (mall) => `<article class="flex h-full flex-col rounded-2xl border border-slate-200/80 bg-white p-6 shadow-sm transition duration-200 hover:-translate-y-0.5 hover:shadow-md">
-              <p class="text-xs font-bold text-orange-600">${esc(cityName(mall.city))}</p>
+              <p class="text-xs font-bold text-orange-700">${esc(cityName(mall.city))}</p>
               <h3 class="mt-1 font-display text-lg font-bold leading-snug text-ink">${esc(loc(mall.name, locale))}</h3>
             </article>`
           )
@@ -1290,6 +1320,7 @@ function renderCountryPage(country, locale, view = 'overview') {
     content = `<section>
           <div class="mx-auto max-w-6xl px-4 py-10 sm:px-6 lg:px-8">
             ${subnav}
+            <h2 class="sr-only">${esc(leafTitle)}</h2>
             <div class="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
               ${mallCards}
             </div>
@@ -1310,7 +1341,7 @@ function renderCountryPage(country, locale, view = 'overview') {
     content = `<section>
           <div class="mx-auto max-w-6xl px-4 py-10 sm:px-6 lg:px-8">
             ${subnav}
-            <div class="mt-8 overflow-x-auto rounded-2xl border border-slate-200/80 bg-white shadow-sm">
+            <div class="mt-8 overflow-x-auto rounded-2xl border border-slate-200/80 bg-white shadow-sm" role="region" aria-label="${esc(c.weather)}" tabindex="0">
               <table class="w-full min-w-[36rem] text-start text-sm">
                 <thead class="bg-slate-50 text-xs font-extrabold uppercase tracking-wide text-slate-500">
                   <tr>
@@ -1341,7 +1372,8 @@ function renderCountryPage(country, locale, view = 'overview') {
               ${SHORT_TRIPS.map((item) => renderPackageCard(item, locale, dict)).join('\n              ')}
             </div>`;
     } else if (country.offers.length) {
-      offersHtml = `<div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+      offersHtml = `<h2 class="sr-only">${esc(leafTitle)}</h2>
+            <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
               ${country.offers.map((offer) => renderOfferCard(country, offer, locale, dict)).join('\n              ')}
             </div>`;
     } else {
@@ -1466,6 +1498,7 @@ function renderServicesPage(locale) {
   })}
       <section>
         <div class="mx-auto max-w-6xl px-4 py-12 sm:px-6 lg:px-8">
+          <h2 class="sr-only">${esc(p.title)}</h2>
           <div class="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
             ${cards}
           </div>
@@ -1580,6 +1613,7 @@ function renderTipsIndex(locale) {
   })}
       <section>
         <div class="mx-auto max-w-6xl px-4 py-12 sm:px-6 lg:px-8">
+          <h2 class="sr-only">${esc(p.title)}</h2>
           <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
             ${TIPS.map((tip) => renderTipCard(tip, locale, dict)).join('\n            ')}
           </div>
@@ -1808,7 +1842,7 @@ function renderContactPage(locale) {
 
   const branches = BRANCHES.map(
     (branch) => `<article class="rounded-2xl border border-slate-200/80 bg-white p-6 shadow-sm">
-            <p class="text-xs font-bold uppercase tracking-wide text-orange-600">${esc(loc(branch.role, locale))}</p>
+            <p class="text-xs font-bold uppercase tracking-wide text-orange-700">${esc(loc(branch.role, locale))}</p>
             <h3 class="mt-1 font-display text-lg font-bold text-ink">${esc(loc(branch.city, locale))}</h3>
             <p class="mt-2 flex items-center gap-2 text-sm text-slate-600">${icon('pin', 'h-4 w-4 text-sea')}${esc(loc(branch.lines, locale))}</p>
             <p class="mt-1 flex items-center gap-2 text-sm text-slate-600">${icon('clock', 'h-4 w-4 text-sea')}${esc(loc(branch.hours, locale))}</p>
@@ -2020,12 +2054,22 @@ function renderRootPage() {
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <title>North Star Travel</title>
+    <meta name="description" content="North Star Travel — Malaysia holiday packages, private tours, hotels and airport transfers. Choose English, Arabic or Bahasa Melayu." />
     <meta name="robots" content="noindex" />
     <link rel="canonical" href="${SITE_ORIGIN}/en/" />
     <link rel="alternate" hreflang="en" href="${SITE_ORIGIN}/en/" />
     <link rel="alternate" hreflang="ar" href="${SITE_ORIGIN}/ar/" />
     <link rel="alternate" hreflang="ms" href="${SITE_ORIGIN}/ms/" />
     <link rel="alternate" hreflang="x-default" href="${SITE_ORIGIN}/en/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="North Star Travel" />
+    <meta property="og:description" content="Malaysia holiday packages, private tours, hotels and airport transfers." />
+    <meta property="og:url" content="${SITE_ORIGIN}/en/" />
+    <meta property="og:image" content="${SITE_ORIGIN}/assets/og-image.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content="${SITE_ORIGIN}/assets/og-image.jpg" />
     <link rel="icon" href="/favicon.ico?v=${VERSION_TOKEN}" sizes="any" />
     <link rel="icon" type="image/png" sizes="32x32" href="${asset('favicon-32.png')}" />
     <link rel="icon" type="image/png" sizes="192x192" href="${asset('favicon-192.png')}" />
@@ -2094,7 +2138,7 @@ function renderConsultationBand(locale, dict) {
   const c = dict.pages.consultation;
   const href = pageUrl(locale, 'consultation');
   const priceText = `${formatPrice(parseMoney(CONSULTATION.price), DEFAULT_CURRENCY)} (${formatPrice(parseMoney(CONSULTATION.price), BASE_CURRENCY)})`;
-  const badgeItems = [esc(c.duration), esc(c.platform), renderPrice(CONSULTATION.price)]
+  const badgeItems = [esc(c.duration), esc(c.platform), renderPrice(CONSULTATION.price, 'text-indigo-200')]
     .map(
       (item) =>
         `<span class="inline-flex items-center rounded-full bg-white/10 px-3.5 py-1.5 text-xs font-bold text-white ring-1 ring-white/20">${item}</span>`
@@ -2113,7 +2157,7 @@ function renderConsultationBand(locale, dict) {
                 <div class="mt-4 flex flex-wrap gap-2">${badgeItems}</div>
               </div>
               <div class="flex flex-col items-stretch gap-3">
-                <p class="text-center font-display text-4xl font-extrabold text-white">${renderPrice(CONSULTATION.price)}</p>
+                <p class="text-center font-display text-4xl font-extrabold text-white">${renderPrice(CONSULTATION.price, 'text-indigo-200')}</p>
                 <a class="${BTN_HERO}" href="${href}">${esc(c.formTitle)} ${icon('arrow', 'h-4 w-4 rtl:-scale-x-100')}</a>
               </div>
             </div>
@@ -2149,7 +2193,7 @@ function renderConsultationPage(locale) {
 
   const field = (label, id, input) => `<label class="block text-sm font-bold text-ink" for="${id}">${esc(label)}${input}</label>`;
 
-  const form = `<form class="grid gap-4" data-consult-form data-stripe-link="${CONSULTATION.stripeLink}" data-success-path="${hrefSuccess}" action="${CONSULTATION.stripeLink}" method="get">
+  const form = `<form class="grid gap-4" data-consult-form data-stripe-link="${CONSULTATION.stripeLink}" data-success-path="${hrefSuccess}" action="${CONSULTATION.stripeLink}" method="get" novalidate>
             ${field(c.name, 'consult-name', `<input class="${TXT_INPUT} mt-1.5" id="consult-name" type="text" name="name" required autocomplete="name" placeholder="${esc(c.name)}" />`)}
             <div class="grid gap-4 sm:grid-cols-2">
               ${field(c.people, 'consult-people', `<input class="${TXT_INPUT} mt-1.5" id="consult-people" type="number" name="people" min="1" step="1" value="2" required inputmode="numeric" />`)}
@@ -2164,7 +2208,7 @@ function renderConsultationPage(locale) {
   const priceCard = `<div class="rounded-3xl border border-slate-200/80 bg-indigo-950 p-6 text-white shadow-lg sm:p-8">
             <p class="text-xs font-extrabold uppercase tracking-[0.16em] text-indigo-200 rtl:normal-case rtl:tracking-normal">${esc(c.eyebrow)}</p>
             <p class="mt-3 flex items-baseline gap-2">
-              <strong class="font-display text-5xl font-extrabold">${renderPrice(CONSULTATION.price)}</strong>
+              <strong class="font-display text-5xl font-extrabold">${renderPrice(CONSULTATION.price, 'text-indigo-200')}</strong>
             </p>
             <ul class="mt-5 grid list-none gap-2.5 p-0 text-sm text-indigo-100">
               <li class="flex items-center gap-2.5">${icon('clock', 'h-4 w-4 text-orange-400')}${esc(c.duration)}</li>
@@ -2223,7 +2267,7 @@ function renderConsultationPage(locale) {
       '@context': 'https://schema.org',
       '@type': 'Product',
       name: 'Travel Consultation (30 min) — North Star Travel',
-      description: c.lead,
+      description: fillPrice(c.lead),
       offers: {
         '@type': 'Offer',
         price: CONSULTATION.price,
@@ -2238,7 +2282,7 @@ function renderConsultationPage(locale) {
     dict,
     active: 'consultation',
     title: `${c.title} · North Star Travel`,
-    description: c.lead,
+    description: fillPrice(c.lead),
     canonicalPath: pageUrl(locale, 'consultation'),
     jsonLd,
     body
@@ -2323,7 +2367,7 @@ function renderPayPage(locale) {
       <section>
         <div class="mx-auto max-w-3xl px-4 py-12 sm:px-6 lg:px-8">
           <div class="rounded-3xl border border-slate-200/80 bg-white p-6 shadow-sm sm:p-8">
-            <form class="grid gap-4" data-pay-form data-locale="${locale}" data-msg-invalid="${esc(p.invalid)}" data-msg-nomatch="${esc(p.noMatch)}" data-msg-error="${esc(p.errorGeneric)}" data-msg-loading="${esc(p.loading)}">
+            <form class="grid gap-4" data-pay-form data-locale="${locale}" data-msg-invalid="${esc(p.invalid)}" data-msg-nomatch="${esc(p.noMatch)}" data-msg-error="${esc(p.errorGeneric)}" data-msg-loading="${esc(p.loading)}" novalidate>
               <label class="block text-sm font-bold text-ink" for="pay-email">${esc(p.email)}
                 <input class="${TXT_INPUT}" id="pay-email" name="email" type="email" required autocomplete="email" dir="ltr" placeholder="${esc(p.emailPlaceholder)}" />
               </label>
@@ -2335,7 +2379,7 @@ function renderPayPage(locale) {
             <p class="mt-4 hidden rounded-xl bg-slate-50 px-4 py-3 text-sm font-semibold text-slate-600" data-pay-status role="status" aria-live="polite"></p>
             <p class="mt-4 hidden rounded-xl bg-red-50 px-4 py-3 text-sm font-semibold text-red-700" data-pay-error role="alert"></p>
             <div class="mt-6 hidden rounded-2xl border border-slate-200/80 bg-slate-50 p-5 sm:p-6" data-pay-result>
-              <p class="text-xs font-extrabold uppercase tracking-[0.16em] text-orange-600 rtl:normal-case rtl:tracking-normal">${esc(p.resultEyebrow)}</p>
+              <p class="text-xs font-extrabold uppercase tracking-[0.16em] text-orange-700 rtl:normal-case rtl:tracking-normal">${esc(p.resultEyebrow)}</p>
               <h2 class="mt-1 font-display text-xl font-extrabold tracking-tight text-ink rtl:tracking-normal" data-pay-title></h2>
               <p class="mt-2 text-sm leading-relaxed text-slate-600" data-pay-notes></p>
               <dl class="mt-4 grid gap-2 text-sm">
@@ -2524,7 +2568,13 @@ const tailwindInput = readFileSync(join(HERE, 'tailwind.css'), 'utf8');
 const compiled = await postcss([tailwindcss()]).process(tailwindInput, {
   from: join(HERE, 'tailwind.css')
 });
-const css = compiled.css;
+let css = compiled.css;
+try {
+  const { transform } = requireRoot('lightningcss');
+  css = transform({ filename: join(SITE_ROOT, 'assets', 'site.css'), code: Buffer.from(css), minify: true }).code.toString();
+} catch (error) {
+  console.warn('lightningcss minify skipped:', error.message);
+}
 writeFile(join(SITE_ROOT, 'assets', 'site.css'), css);
 
 /* 3. Stamp every asset URL with a content hash so caches never pair stale CSS with new HTML. */

@@ -54,7 +54,7 @@
     data.currencies.forEach(function (currency) {
       byCode[currency.code] = currency;
     });
-    var select = document.querySelector('[data-currency-select]');
+    var selects = Array.prototype.slice.call(document.querySelectorAll('[data-currency-select]'));
     var stored = null;
     try {
       stored = window.localStorage.getItem('northstars.currency');
@@ -80,17 +80,22 @@
           return;
         }
         var converted = round(myr * cur.rate);
+        var baseClass = node.getAttribute('data-price-base-class') || 'text-slate-500';
         node.innerHTML =
           '<bdi dir="ltr">' +
           escapeHtml(cur.label + ' ' + fmt.format(converted)) +
-          '</bdi> <span class="js-price-base text-xs font-semibold text-slate-500"><bdi dir="ltr">(' +
+          '</bdi> <span class="js-price-base text-xs font-semibold ' +
+          escapeHtml(baseClass) +
+          '"><bdi dir="ltr">(' +
           escapeHtml(base.label + ' ' + fmt.format(round(myr))) +
           ')</bdi></span>';
       });
-      if (select) select.value = cur.code;
+      selects.forEach(function (select) {
+        select.value = cur.code;
+      });
     }
 
-    if (select) {
+    selects.forEach(function (select) {
       select.addEventListener('change', function () {
         apply(select.value);
         try {
@@ -99,7 +104,7 @@
           /* storage unavailable — the change still applies for this page view */
         }
       });
-    }
+    });
     apply(current);
   }
 
@@ -174,6 +179,13 @@
         }
       });
 
+      if (typeof nextTab.scrollIntoView === 'function') {
+        try {
+          nextTab.scrollIntoView({ block: 'nearest', inline: 'nearest' });
+        } catch (error) {
+          /* ignore */
+        }
+      }
       if (options && options.updateHash) {
         try {
           history.replaceState(null, '', '#hero-' + key);
@@ -229,7 +241,13 @@
     document.addEventListener('keydown', function (event) {
       if (event.key !== 'Escape') return;
       dropdowns.forEach(function (details) {
+        if (!details.open) return;
+        var wasInside = details.contains(document.activeElement);
         details.open = false;
+        if (wasInside) {
+          var summary = details.querySelector('summary');
+          if (summary) summary.focus();
+        }
       });
     });
   }

@@ -1,0 +1,114 @@
+# North Star Travel — Full System Audit
+
+**Audit date:** 1 January 2027  
+**Scope:** `https://northstars.my` and the local static build in `en/`, `ar/` and `ms/`  
+**Stack:** static HTML/CSS/JS built with `src/build.mjs`, hosted on GitHub Pages (Namecheap DNS)
+
+---
+
+## 1. Issues found and fixed
+
+### Responsive layout
+
+- The header used `flex-wrap` on a single nav row. At 800–1440 px the "Book now" button dropped to a second row; on phones the header became 3–4 rows tall (151–191 px).
+- On 320–390 px the mobile menu opened off-screen to the left (`left: -160px`), cutting off menu items.
+- The `Book now` button was showing on mobile because `inline-flex` overrode the `hidden` utility, pushing the header wider than the viewport.
+- Mobile viewports at 320–390 px expanded to 354–443 px because the header controls were too wide. Fixed so `documentWidth === viewportWidth` at every tested width.
+- The WhatsApp floating button covered primary action buttons on phones. It is now an icon-only 48 px button below 640 px and a full labelled pill from 640 px.
+- Footer bottom bar now reserves space so the floating button never hides the "Back to top" link.
+
+### Header design
+
+- Header is now a fixed 64 px single row from 280 px to 1920 px.
+- Desktop navigation links show from 1280 px (`xl`) with a wider `max-w-7xl` container.
+- Below 1280 px the compact menu contains all page links, language switcher, currency switcher and booking button.
+- The destinations dropdown and mobile menu stay inside the viewport and scroll internally on short screens.
+
+### Forms and mobile input behaviour
+
+- Form fields used `text-sm` (14 px), which triggers automatic zoom in iOS Safari. All form controls now use 16 px text on mobile.
+- Currency selectors are now 16 px on phones/tablets and have a larger hit area.
+- Consultation and custom-quote forms use `novalidate` so localised inline error messages are shown instead of browser-language bubbles.
+- Currency changes now sync both the desktop and mobile selectors.
+- Floating WhatsApp button has an explicit accessible name when its text is hidden on mobile.
+
+### Accessibility
+
+- Added a localised skip-to-content link on all pages.
+- Fixed heading order on destination, services, tips and all country sub-pages.
+- Fixed contrast failures: orange badges switched to a darker accessible token; consultation price suffixes now use a light colour on dark backgrounds.
+- Added keyboard focus access (`tabindex="0"` + landmark names) to horizontally scrollable weather tables.
+- Mobile header controls increased to 40 px; language links have larger targets.
+- Escape closes dropdowns and returns focus to the menu trigger when focus was inside the panel.
+- "Read more" links now include the article title, giving every link a unique descriptive name.
+- Replaced repeated generic icons with labelled controls.
+
+### SEO and sharing
+
+- Added unique meta descriptions for all country sub-pages (previously 12 pages shared each generic description).
+- Added `og:image`, Twitter card tags and a new 1200×630 social image at `assets/og-image.jpg`.
+- Fixed unresolved `{price}` placeholder in the consultation page meta description and Product JSON-LD.
+- Added a meta description to the root language gate page.
+
+### Quote system
+
+- `scripts/add-quote.mjs` sent emails saying quotes were valid for 30 days, but quotes without `--expires` never expired on `/pay/`.
+- Quotes now receive a 30-day `expires_at` by default; explicit `--expires` still overrides it.
+
+### Performance
+
+- `assets/site.css` is minified with Lightning CSS during the build (54.7 KB → 44.4 KB), reducing both file size and unused-byte warnings.
+- Asset URLs remain content-hash versioned.
+
+---
+
+## 2. Verification results
+
+### Page and viewport coverage
+
+| Check | Pages / combinations | Result |
+|---|---|---|
+| Static HTML checks (titles, meta, canonicals, links, asset paths, duplicate IDs, image alt/dimensions, form labels) | 350 HTML files | Pass |
+| Full render scan at 390×844 and 1440×900 | 696 page/viewport combinations | 0 overflow, 0 JS errors, 0 broken links/assets |
+| Full render scan at 320×568, 768×1024, 1024×768, 1280×800 | 1,392 page/viewport combinations | 0 overflow, 0 JS errors, 0 broken links/assets |
+| Extra device checks (280, 568 landscape, 667, 844, 932, 1180, 1366, 1536) | 30 checks across EN/MS/AR | Pass |
+
+### Accessibility
+
+| Check | Result |
+|---|---|
+| Axe-core (WCAG 2.0/2.1/2.2 A/AA + best practices) across all pages at 390 and 1440 px | 690 checks — 0 violations |
+| Axe-core re-check of 22 page templates at 320, 390 and 1440 px | 0 violations |
+
+### Interaction tests — 23/23 passed
+
+- Currency default (SAR + RM), switching, selector sync, persistence after reload.
+- Mobile menu open, outside-click close, Escape close.
+- Hero tab mouse and keyboard switching, panel visibility, URL hash update.
+- No horizontal page overflow after tab/currency changes.
+- Language switcher keeps route, query string and hash.
+- Site search initial query, empty state, query-string update.
+- Booking and contact forms: HTML validation blocks empty submit; valid submit opens `wa.me` with the correct details.
+- Consultation form redirects to the live Stripe link; success page shows saved details and generates the WhatsApp follow-up link.
+- Quote lookup shows localised validation and no-match errors.
+- Root language gate redirects to the saved locale.
+- Desktop destinations dropdown opens and closes with Escape.
+
+### Lighthouse — local production build, `/en/`
+
+| Category | Mobile | Desktop |
+|---|---:|---:|
+| Performance | 90 | 100 |
+| Accessibility | 100 | 100 |
+| Best practices | 100 | 100 |
+| SEO | 100 | 100 |
+
+Mobile metrics: LCP 2.2 s, CLS 0, TBT 310 ms.
+
+---
+
+## 3. Notes / optional follow-ups
+
+- `assets/app.js` is still unminified (Lighthouse estimates ~7 KiB savings). It does not block anything.
+- `assets/gallery/*.webp` (six destination images, ~2 MB total) are present but not referenced by any page yet.
+- Changes were verified against the local build; deploy by pushing the built files to GitHub Pages.

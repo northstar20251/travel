@@ -101,11 +101,15 @@ if (!/^https:\/\/buy\.stripe\.com\/[A-Za-z0-9]+$/.test(url)) {
   fail('--url does not look like a Stripe Payment Link (https://buy.stripe.com/<id>)');
 }
 
-let expiresAt = null;
+// Quotes are valid for 30 days unless an explicit expiry is supplied — this keeps the
+// customer email ("valid for 30 days") in sync with the expiry enforced by /pay/.
+let expiresAt;
 if (args.expires) {
   const parsed = new Date(args.expires);
   if (Number.isNaN(parsed.getTime())) fail('--expires must be an ISO-8601 date/time, e.g. 2027-01-31T23:59:59Z');
   expiresAt = parsed.toISOString();
+} else {
+  expiresAt = new Date(Date.now() + 30 * 24 * 60 * 60 * 1000).toISOString();
 }
 
 const entry = {
@@ -114,7 +118,7 @@ const entry = {
   ...(args.notes ? { notes: args.notes.trim() } : {}),
   amount_display: args.amount.trim(),
   stripe_payment_link: url,
-  ...(expiresAt ? { expires_at: expiresAt } : {})
+  expires_at: expiresAt
 };
 
 const quotes = loadQuotes();

@@ -106,6 +106,7 @@
     "cta": "Chat on WhatsApp"
   },
   "common": {
+    "skipToContent": "Skip to main content",
     "from": "From",
     "ask": "Ask about this package",
     "packageMessage": "Hello North Star, I am interested in: {name} ({route}), from RM {price}. My travel dates are: ",

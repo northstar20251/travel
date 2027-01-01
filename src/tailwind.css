@@ -74,7 +74,7 @@
   --color-orange-400: #ffa53d;
   --color-orange-500: #f48613;
   --color-orange-600: #e26f05;
-  --color-orange-700: #c25a04;
+  --color-orange-700: #b45309;
 
   --animate-rise: rise 0.55s ease both;
 
@@ -107,5 +107,15 @@
     html {
       scroll-behavior: auto;
     }
+  }
+}
+
+@layer utilities {
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
   }
 }
