@@ -1812,20 +1812,20 @@ function renderBookingPage(locale) {
       { label: dict.nav.booking }
     ]
   })}
-      <section>
+      <section class="bg-linear-to-b from-mist via-mist/70 to-paper">
         <div class="mx-auto grid max-w-6xl gap-8 px-4 py-12 sm:px-6 lg:grid-cols-[1.35fr_0.65fr] lg:px-8">
-          <div class="rounded-3xl border border-slate-200/80 bg-white p-6 shadow-sm sm:p-8">
+          <div class="rounded-3xl border border-slate-300 bg-white p-6 shadow-xl shadow-slate-900/10 sm:p-8">
             <p class="mb-5 hidden rounded-2xl border border-sky-200 bg-sky-50 px-4 py-3 text-sm font-semibold leading-relaxed text-indigo-900" data-booking-prefill data-template="${esc(p.prefillNotice)}" role="status"></p>
             ${form}
           </div>
           <aside class="grid content-start gap-5">
-            <div class="rounded-2xl border border-slate-200/80 bg-white p-6 shadow-sm">
+            <div class="rounded-2xl border border-slate-300 bg-white p-6 shadow-md">
               <h2 class="font-display text-lg font-bold text-ink">${esc(dict.booking.title)}</h2>
               <ol class="mt-4 grid list-none gap-4 p-0">
                 ${steps}
               </ol>
             </div>
-            <div class="rounded-2xl border border-slate-200/80 bg-white p-6 shadow-sm">
+            <div class="rounded-2xl border border-slate-300 bg-white p-6 shadow-md">
               <h2 class="font-display text-lg font-bold text-ink">${esc(dict.footer.contact)}</h2>
               <p class="mt-2 text-sm"><a class="font-semibold text-indigo-900 underline decoration-indigo-900/30 underline-offset-4 ${LINK_FOCUS}" href="tel:+${CONTACT.phone}" dir="ltr">${esc(CONTACT.phoneDisplay)}</a></p>
               <p class="mt-1 text-sm"><a class="font-semibold text-indigo-900 underline decoration-indigo-900/30 underline-offset-4 ${LINK_FOCUS}" href="${waLink(dict.common.tripPlanningMessage)}" target="_blank" rel="noopener" dir="ltr">${esc(CONTACT.whatsappDisplay)}</a></p>
@@ -1903,22 +1903,22 @@ function renderContactPage(locale) {
       { label: dict.nav.contact }
     ]
   })}
-      <section>
+      <section class="bg-linear-to-b from-mist via-mist/70 to-paper">
         <div class="mx-auto max-w-6xl px-4 py-12 sm:px-6 lg:px-8">
           <div class="grid gap-4 sm:grid-cols-3">
             ${cards}
           </div>
           <div class="mt-10 grid gap-8 lg:grid-cols-[1.1fr_0.9fr]">
-            <div class="rounded-3xl border border-slate-200/80 bg-white p-6 shadow-sm sm:p-8">
+            <div class="rounded-3xl border border-slate-300 bg-white p-6 shadow-xl shadow-slate-900/10 sm:p-8">
               <h2 class="font-display text-2xl font-extrabold tracking-tight text-ink rtl:tracking-normal">${esc(p.formTitle)}</h2>
               <div class="mt-5">${form}</div>
             </div>
             <div class="grid content-start gap-5">
-              <div class="rounded-2xl border border-slate-200/80 bg-white p-6 shadow-sm">
+              <div class="rounded-2xl border border-slate-300 bg-white p-6 shadow-md">
                 <h2 class="font-display text-lg font-bold text-ink">${esc(p.hoursTitle)}</h2>
                 <p class="mt-2 flex items-center gap-2 text-sm text-slate-600">${icon('clock', 'h-4 w-4 text-sea')}${esc(p.hours)}</p>
               </div>
-              <div class="rounded-2xl border border-slate-200/80 bg-white p-6 shadow-sm">
+              <div class="rounded-2xl border border-slate-300 bg-white p-6 shadow-md">
                 <h2 class="font-display text-lg font-bold text-ink">${esc(p.branchesTitle)}</h2>
                 <div class="mt-4 grid gap-3">
                   ${branches}
