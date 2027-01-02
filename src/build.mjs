@@ -217,13 +217,27 @@ function renderHeader(locale, dict, active) {
   const t = dict.nav;
   const base = `/${locale}`;
   const navLink = (key, href, label) => {
-    const current = active === key ? ' aria-current="page" text-ink' : 'text-slate-700 hover:text-ink';
-    return `<a class="inline-flex items-center whitespace-nowrap px-1 py-1.5 text-[0.8125rem] font-semibold transition-colors 2xl:text-sm ${current} ${LINK_FOCUS}" href="${href}">${esc(label)}</a>`;
+    const current = active === key ? ' aria-current="page" bg-orange-50 text-orange-600' : 'text-slate-700 hover:bg-orange-50 hover:text-orange-500';
+    return `<a class="inline-flex items-center whitespace-nowrap rounded-full px-2.5 py-1.5 text-[0.8125rem] font-medium transition-colors duration-200 2xl:text-sm ${current} ${LINK_FOCUS}" href="${href}">${esc(label)}</a>`;
   };
-  const countryItems = COUNTRIES.map(
-    (country) =>
-      `<a class="flex items-center gap-2 rounded-xl px-3 py-2 text-sm font-semibold text-slate-700 transition-colors hover:bg-mist hover:text-ink ${LINK_FOCUS}" href="${pageUrl(locale, 'destinations', country.slug)}"><span aria-hidden="true">${country.flag}</span>${esc(loc(country.name, locale))}</a>`
-  ).join('\n              ');
+  const destinationThumbs = {
+    malaysia: 'gallery/kuala-lumpur.webp',
+    singapore: 'gallery/singapore.webp'
+  };
+  const thumbGradients = [
+    'from-sky-100 to-sky-200',
+    'from-orange-100 to-amber-200',
+    'from-indigo-100 to-violet-200',
+    'from-teal-100 to-emerald-200',
+    'from-rose-100 to-pink-200'
+  ];
+  const countryItems = COUNTRIES.map((country, index) => {
+    const thumbFile = destinationThumbs[country.slug];
+    const thumb = thumbFile
+      ? `<span class="block h-20 w-full overflow-hidden rounded-lg bg-sky-100"><img class="h-full w-full object-cover transition duration-300 group-hover/card:scale-105" src="${asset(thumbFile)}" width="180" height="80" loading="lazy" decoding="async" alt="" /></span>`
+      : `<span class="grid h-20 w-full place-items-center rounded-lg bg-linear-to-br ${thumbGradients[index % thumbGradients.length]} text-3xl" aria-hidden="true">${country.flag}</span>`;
+    return `<a class="group/card flex flex-col rounded-xl border border-transparent p-1.5 transition-colors duration-200 hover:border-orange-200 hover:bg-orange-50/70 ${LINK_FOCUS}" href="${pageUrl(locale, 'destinations', country.slug)}">${thumb}<span class="mt-1.5 px-0.5 text-sm font-bold text-slate-800 transition-colors duration-200 group-hover/card:text-orange-600">${esc(loc(country.name, locale))}</span></a>`;
+  }).join('\n                ');
 
   const mobileLink = (key, href, label) => {
     const current = active === key ? ' aria-current="page" bg-mist text-indigo-900' : 'text-slate-700';
@@ -243,8 +257,9 @@ function renderHeader(locale, dict, active) {
     mobileLink('search', `${base}/search/`, t.search)
   ].join('\n                ');
 
-  return `<header class="sticky top-0 z-50 border-b border-slate-200/80 bg-white/95 backdrop-blur-md">
-      <div class="mx-auto flex h-16 max-w-7xl items-center gap-2 px-4 sm:gap-3 sm:px-6 lg:px-8">
+  return `<header class="sticky top-0 z-50 bg-white/95 backdrop-blur-md">
+      <div class="border-b border-slate-200/60 bg-slate-50/80 text-xs">
+        <div class="mx-auto flex h-16 max-w-7xl items-center gap-2 px-4 sm:gap-3 sm:px-6 lg:px-8">
         <a class="inline-flex shrink-0 items-center gap-2.5 rounded-full font-display text-base font-extrabold tracking-tight text-ink min-[400px]:text-lg ${LINK_FOCUS}" href="${base}/" aria-label="${esc(t.brand)}">
           <span class="grid h-10 w-10 shrink-0 place-items-center overflow-hidden rounded-full border border-slate-200/80 bg-white shadow-sm" aria-hidden="true">
             <img class="h-full w-full object-contain p-1" src="${asset('logo.png')}" width="40" height="36" alt="" />
@@ -275,20 +290,21 @@ function renderHeader(locale, dict, active) {
             </div>
           </details>
         </div>
+        </div>
       </div>
-      <nav class="hidden border-t border-slate-200/70 bg-white/90 lg:block" aria-label="Main">
-        <div class="mx-auto flex h-11 max-w-7xl items-center gap-x-3 px-4 sm:px-6 lg:px-8 xl:gap-x-5">
+      <nav class="hidden border-b border-slate-200/70 bg-white lg:block" aria-label="Main">
+        <div class="mx-auto flex h-11 max-w-7xl items-center gap-x-1 px-4 sm:px-6 lg:px-8 2xl:gap-x-2">
           ${navLink('home', `${base}/`, t.home)}
           <details class="group relative" data-dropdown>
-            <summary class="inline-flex cursor-pointer list-none items-center gap-1 whitespace-nowrap px-1 py-1.5 text-[0.8125rem] font-semibold 2xl:text-sm ${active === 'destinations' ? 'text-ink' : 'text-slate-700 hover:text-ink'} ${LINK_FOCUS} [&::-webkit-details-marker]:hidden">
+            <summary class="inline-flex cursor-pointer list-none items-center gap-1 whitespace-nowrap rounded-full px-2.5 py-1.5 text-[0.8125rem] font-medium transition-colors duration-200 2xl:text-sm ${active === 'destinations' ? 'bg-orange-50 text-orange-600' : 'text-slate-700 hover:bg-orange-50 hover:text-orange-500'} ${LINK_FOCUS} [&::-webkit-details-marker]:hidden">
               ${esc(t.destinations)}
-              <svg class="h-3.5 w-3.5 transition-transform group-open:rotate-180" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+              <svg class="h-3.5 w-3.5 transition-transform duration-200 group-open:rotate-180" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
             </summary>
-            <div class="absolute start-0 top-[calc(100%+0.65rem)] z-50 w-[30rem] rounded-2xl border border-slate-200/80 bg-white p-3 shadow-xl">
-              <div class="grid grid-cols-2 gap-0.5">
-              ${countryItems}
+            <div class="absolute start-0 top-[calc(100%+0.55rem)] z-50 max-h-[calc(100vh-8rem)] w-[44rem] max-w-[calc(100vw-2rem)] overflow-y-auto rounded-2xl border border-slate-200/80 bg-white p-3 shadow-2xl shadow-slate-900/10">
+              <div class="grid grid-cols-3 gap-1.5">
+                ${countryItems}
               </div>
-              <a class="mt-2 flex items-center justify-between rounded-xl bg-indigo-950 px-4 py-2.5 text-sm font-bold text-white transition-colors hover:bg-indigo-900 ${LINK_FOCUS}" href="${base}/destinations/">${esc(t.allDestinations)} ${icon('arrow', 'h-4 w-4 rtl:-scale-x-100')}</a>
+              <a class="mt-2.5 flex items-center justify-between rounded-xl bg-indigo-950 px-4 py-2.5 text-sm font-bold text-white transition-colors duration-200 hover:bg-indigo-900 ${LINK_FOCUS}" href="${base}/destinations/">${esc(t.allDestinations)} ${icon('arrow', 'h-4 w-4 rtl:-scale-x-100')}</a>
             </div>
           </details>
           ${navLink('packages', `${base}/packages/`, t.packages)}
@@ -675,7 +691,7 @@ function renderHomePage(locale) {
       const selected = index === 0;
       const stateClasses = selected
         ? 'border-orange-500 bg-orange-500 text-indigo-950 shadow-sm'
-        : 'border-slate-200/80 bg-white text-slate-600 hover:text-ink';
+        : 'border-transparent bg-transparent text-slate-600 hover:bg-white hover:text-ink';
       return `<button type="button" role="tab" id="hero-tab-${key}" aria-selected="${selected}" aria-controls="hero-panel-${key}" tabindex="${selected ? '0' : '-1'}" data-hero-tab="${key}" class="inline-flex shrink-0 snap-start items-center whitespace-nowrap rounded-full border px-4 py-2 text-sm font-bold transition-colors ${stateClasses} ${RING}">${esc(tabLabels[key])}</button>`;
     })
     .join('\n                ');
@@ -871,10 +887,11 @@ function renderHomePage(locale) {
       </section>`;
 
   const body = `<section class="relative overflow-hidden" id="hero">
-        <div class="pointer-events-none absolute inset-0 -z-10 bg-[radial-gradient(540px_380px_at_86%_34%,rgba(80,173,229,0.2),transparent_70%),radial-gradient(440px_320px_at_4%_86%,rgba(244,134,19,0.13),transparent_72%)]" aria-hidden="true"></div>
+        <div class="pointer-events-none absolute inset-0 -z-10 bg-[radial-gradient(620px_420px_at_88%_22%,rgba(56,189,248,0.24),transparent_65%),radial-gradient(520px_360px_at_2%_84%,rgba(244,134,19,0.16),transparent_70%),radial-gradient(420px_300px_at_46%_-4%,rgba(99,102,241,0.12),transparent_72%)]" aria-hidden="true"></div>
+        <div class="pointer-events-none absolute inset-0 -z-10 bg-[linear-gradient(to_right,rgba(148,163,184,0.08)_1px,transparent_1px),linear-gradient(to_bottom,rgba(148,163,184,0.08)_1px,transparent_1px)] [background-size:44px_44px] [mask-image:radial-gradient(ellipse_at_center,black,transparent_72%)]" aria-hidden="true"></div>
         <div class="mx-auto max-w-6xl px-4 py-10 sm:px-6 sm:py-14 lg:px-8">
           <div data-hero-tabs>
-            <div role="tablist" aria-label="${esc(tablistLabel)}" class="no-scrollbar -mx-4 flex snap-x items-center gap-2 overflow-x-auto px-4 pb-2 sm:mx-0 sm:px-0">
+            <div role="tablist" aria-label="${esc(tablistLabel)}" class="no-scrollbar flex w-fit max-w-full snap-x items-center gap-1 overflow-x-auto rounded-2xl border border-slate-200/80 bg-white/70 p-1.5 shadow-sm backdrop-blur-md">
               ${heroTabButtons}
             </div>
             <div data-hero-stage class="relative mt-6 min-h-[30rem] sm:min-h-[34rem]">
@@ -2629,6 +2646,8 @@ const version = createHash('sha256')
   .update(readFileSync(join(SITE_ROOT, 'assets', 'currency.js')))
   .update(readFileSync(join(SITE_ROOT, 'assets', 'logo.png')))
   .update(readFileSync(join(SITE_ROOT, 'assets', 'malaysia-wonders.webp')))
+  .update(readFileSync(join(SITE_ROOT, 'assets', 'gallery', 'kuala-lumpur.webp')))
+  .update(readFileSync(join(SITE_ROOT, 'assets', 'gallery', 'singapore.webp')))
   .update(readFileSync(join(SITE_ROOT, 'assets', 'favicon-32.png')))
   .update(readFileSync(join(SITE_ROOT, 'assets', 'favicon-192.png')))
   .update(readFileSync(join(SITE_ROOT, 'assets', 'apple-touch-icon.png')))

@@ -19,7 +19,9 @@
 
 ### Header design
 
-- From 1024 px upward the header uses two layers: a 64 px top bar (brand, search, language, currency, Book now) and a 44 px navigation strip below it (Home, Destinations, Packages, Services, Travel tips, Testimonials, About, Travel consultation, Contact).
+- From 1024 px upward the header uses two layers: a softly tinted `slate-50/80` 64 px top utility bar (brand, search, language, currency, Book now) and a white 44 px navigation strip beneath it (Home, Destinations, Packages, Services, Travel tips, Testimonials, About, Travel consultation, Contact) with orange pill hover states.
+- Destinations opens a rich three-column mega-menu with destination thumbnails and an All destinations action.
+- The homepage hero uses a multi-colour gradient mesh with a faint grid overlay, and its section switcher sits in a frosted glass pill bar (`bg-white/70 backdrop-blur-md`).
 - Below 1024 px the header stays a single 64 px row, with the compact menu containing all page links, language switcher, currency switcher and booking button.
 - The language switcher uses clear labels (`English`, `العربية`, `Malay`) instead of ambiguous `EN`/`BM` abbreviations. English is displayed as a deep-blue capsule with bold light-red lettering, and navigation links have padded hit areas to keep targets accessible at all widths.
 - Arabic is the default language: `northstars.my` always redirects to `/ar/`, regardless of any saved language preference; canonical and `x-default` annotations also point to the Arabic site.
