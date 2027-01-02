@@ -33,7 +33,7 @@ Standalone static website for **North Star Travel** — Malaysia holiday package
 - Destinations opens a rich three-column mega-menu with destination thumbnails (photos for Malaysia and Singapore, gradient flag tiles for other destinations) and an "All destinations" action.
 - Below 1024 px the header collapses to one compact row; the menu panel contains all page links plus language, currency and booking controls.
 - The homepage section switcher (Overview, Gallery, Packages, etc.) sits in a soft sky-blue frosted glass pill bar (`bg-sky-100/80` with a crisp `border-2 border-sky-300` edge and `backdrop-blur-md`), visually distinct from the dark main navigation strip, and the hero uses a soft multi-colour gradient mesh with a faint grid. Inactive tabs hover to `bg-sky-200/60` so the active orange pill stays in contrast.
-- The language switcher uses clear labels everywhere: **English**, **العربية**, **Malay**. English is highlighted as a deep-blue capsule with bold light-red lettering so it stands out.
+- The language switcher uses clear labels everywhere: **English**, **العربية**, **Malay**. English is a crisp white pill with `#B22234` red text and a 1.5px `#B22234` border plus an inline SVG US flag (6.62:1 contrast on white; renders sharp everywhere without OS emoji fonts).
 - Body copy and form controls use at least 16 px text on mobile to avoid automatic zoom in iOS Safari.
 - Pages include a skip-to-content link, keyboard-operable menus and tabs, visible focus rings, WCAG AA colour contrast and labelled landmark regions.
 - The floating WhatsApp button collapses to an icon-only button on phones and expands to a labelled pill from 640 px.

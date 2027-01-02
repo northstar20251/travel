@@ -23,7 +23,7 @@
 - Destinations opens a rich three-column mega-menu with destination thumbnails and an All destinations action.
 - The homepage hero uses a multi-colour gradient mesh with a faint grid overlay, and its section switcher sits in a soft sky-blue frosted glass pill bar (`bg-sky-100/80` with a `border-2 border-sky-300` edge and `backdrop-blur-md`), visually distinct from the main navigation strip. Inactive tabs hover to `bg-sky-200/60 hover:text-sky-900` so the active orange pill keeps contrast.
 - Below 1024 px the header stays a single 64 px row, with the compact menu containing all page links, language switcher, currency switcher and booking button.
-- The language switcher uses clear labels (`English`, `العربية`, `Malay`) instead of ambiguous `EN`/`BM` abbreviations. English is displayed as a deep-blue capsule with bold light-red lettering, and navigation links have padded hit areas to keep targets accessible at all widths.
+- The language switcher uses clear labels (`English`, `العربية`, `Malay`) instead of ambiguous `EN`/`BM` abbreviations. English is displayed as a crisp white pill with `#B22234` red text, a 1.5px `#B22234` border and an inline SVG US flag (6.62:1 contrast on white; sharp on every screen without OS emoji fonts), and navigation links have padded hit areas to keep targets accessible at all widths.
 - Arabic is the default language: `northstars.my` always redirects to `/ar/`, regardless of any saved language preference; canonical and `x-default` annotations also point to the Arabic site.
 - The destinations dropdown and mobile menu stay inside the viewport and scroll internally on short screens.
 

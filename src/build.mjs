@@ -178,6 +178,8 @@ function renderEyebrow(text) {
             </p>`;
 }
 
+const US_FLAG_ICON = `<span class="inline-flex h-[18px] w-[18px] shrink-0 items-center justify-center overflow-hidden rounded-full ring-1 ring-black/5" aria-hidden="true"><svg class="h-full w-full" viewBox="0 0 24 24" aria-hidden="true"><rect width="24" height="24" fill="#FFFFFF"/><path d="M0 0h24v2H0zm0 4h24v2H0zm0 4h24v2H0zm0 4h24v2H0zm0 4h24v2H0zm0 4h24v2H0z" fill="#B22234"/><rect width="12" height="12" fill="#3C3B6E"/></svg></span>`;
+
 function renderLanguageSwitcher(locale, dict, extraClass = '') {
   const options = LOCALE_CODES.map((code) => {
     const config = LOCALES[code];
@@ -185,15 +187,16 @@ function renderLanguageSwitcher(locale, dict, extraClass = '') {
     const base = `inline-flex items-center justify-center rounded-full min-h-[2.75rem] min-w-[2.75rem] px-3 py-2 text-xs font-bold transition-colors ${RING}`;
     let classes;
     if (code === 'en') {
-      // English keeps a distinctive deep-blue capsule with bold light-red lettering so it is easy to spot.
-      classes = `${base} bg-blue-800 font-extrabold text-red-200 ring-1 ring-blue-300/60 shadow-sm hover:bg-blue-900 hover:text-red-100 ${active ? 'ring-2 ring-sky-400' : ''}`;
+      // English: crisp white pill, #B22234 red text/border (6.62:1 on white) and an inline US flag icon.
+      classes = `${base} gap-1.5 border-[1.5px] border-[#B22234] bg-white font-extrabold text-[#B22234] shadow-sm hover:bg-red-50 ${active ? 'ring-2 ring-[#B22234]/40 ring-offset-1' : ''}`;
     } else if (active) {
       classes = `${base} bg-indigo-950 text-white`;
     } else {
       classes = `${base} text-slate-600 hover:text-ink`;
     }
     const current = active ? ' aria-current="page"' : '';
-    return `<a class="${classes}" href="/${code}/" hreflang="${code}" lang="${code}" data-locale="${code}"${current} title="${esc(config.label)}">${esc(config.shortLabel)}</a>`;
+    const label = code === 'en' ? `${US_FLAG_ICON}<span>${esc(config.shortLabel)}</span>` : esc(config.shortLabel);
+    return `<a class="${classes}" href="/${code}/" hreflang="${code}" lang="${code}" data-locale="${code}"${current} title="${esc(config.label)}">${label}</a>`;
   });
   const separator = '<span class="h-3.5 w-px bg-slate-200" aria-hidden="true"></span>';
   return `<div class="inline-flex shrink-0 items-center gap-0.5 rounded-full border border-slate-200/80 bg-white p-1 shadow-sm ${extraClass}" role="group" aria-label="${esc(dict.language.label)}" dir="ltr">${options.join(separator)}</div>`;
@@ -2158,7 +2161,7 @@ function renderRootPage() {
       <h1 class="font-display text-3xl font-extrabold tracking-tight text-ink">نورث ستار ترافل</h1>
       <p class="mt-3 max-w-prose text-lg leading-relaxed text-slate-600">اختر لغتك:</p>
       <ul class="mt-5 flex list-none flex-wrap gap-3 p-0">
-        <li><a class="inline-flex items-center rounded-full border border-blue-700 bg-blue-800 px-5 py-2.5 text-sm font-extrabold text-red-200 shadow-sm transition hover:bg-blue-900 hover:text-red-100 hover:shadow-md ${RING}" href="/en/" lang="en" hreflang="en">English</a></li>
+        <li><a class="inline-flex items-center gap-1.5 rounded-full border-[1.5px] border-[#B22234] bg-white px-5 py-2.5 text-sm font-extrabold text-[#B22234] shadow-sm transition hover:bg-red-50 hover:shadow-md ${RING}" href="/en/" lang="en" hreflang="en">${US_FLAG_ICON}English</a></li>
         <li><a class="inline-flex items-center rounded-full border border-slate-200/80 bg-white px-5 py-2.5 text-sm font-bold text-ink shadow-sm transition hover:border-orange-500 hover:shadow-md ${RING}" href="/ar/" lang="ar" hreflang="ar">العربية</a></li>
         <li><a class="inline-flex items-center rounded-full border border-slate-200/80 bg-white px-5 py-2.5 text-sm font-bold text-ink shadow-sm transition hover:border-orange-500 hover:shadow-md ${RING}" href="/ms/" lang="ms" hreflang="ms">Malay</a></li>
       </ul>
