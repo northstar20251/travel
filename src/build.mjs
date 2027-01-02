@@ -1753,7 +1753,13 @@ function renderBookingPage(locale) {
   const requiredBadge = `<span class="ms-1 rounded-full bg-orange-100 px-2 py-0.5 align-middle text-[0.65rem] font-extrabold uppercase tracking-wide text-orange-800">${esc(p.required)}</span>`;
 
   const form = `<form id="booking-form" class="grid scroll-mt-24 gap-4 sm:grid-cols-2" data-wa-form data-form-kind="booking">
-            <p class="rounded-xl border border-sky-200 border-s-4 border-s-sky-600 bg-white px-4 py-3 text-sm leading-relaxed text-slate-800 sm:col-span-2">${esc(p.optionalHint)}</p>
+            <div class="flex items-start gap-3 rounded-xl border border-sky-200 border-s-4 border-s-orange-500 bg-white px-4 py-3.5 sm:col-span-2">
+              <span class="grid h-8 w-8 shrink-0 place-items-center rounded-full bg-sky-100 text-sky-700" aria-hidden="true">${icon('mail', 'h-4 w-4')}</span>
+              <div>
+                <p class="font-display text-base font-extrabold leading-snug text-ink">${esc(p.optionalHint)}</p>
+                <p class="mt-0.5 text-sm leading-relaxed text-slate-700">${esc(p.optionalHintBody)}</p>
+              </div>
+            </div>
             ${field(p.email, `<input class="${TXT_INPUT}" type="email" name="email" required autocomplete="email" dir="ltr" placeholder="name@example.com" />`, requiredBadge)}
             ${field(p.name, `<input class="${TXT_INPUT}" type="text" name="name" autocomplete="name" placeholder="${esc(p.name)}" />`)}
             ${field(p.date, `<input class="${TXT_INPUT}" type="date" name="date" />`)}
@@ -1815,7 +1821,13 @@ function renderBookingPage(locale) {
       <section class="bg-slate-100">
         <div class="mx-auto grid max-w-6xl gap-8 px-4 py-12 sm:px-6 lg:grid-cols-[1.35fr_0.65fr] lg:px-8">
           <div class="rounded-lg border border-sky-300 bg-[#bfdbfe] p-5 shadow-[0_10px_25px_-5px_rgba(15,23,42,0.08)]">
-            <p class="mb-5 hidden rounded-xl border border-sky-200 bg-white px-4 py-3 text-sm font-semibold leading-relaxed text-slate-800" data-booking-prefill data-template="${esc(p.prefillNotice)}" role="status"></p>
+            <div class="mb-5 hidden rounded-xl bg-indigo-950 p-4 text-white shadow-md sm:p-5" data-booking-prefill data-template="${esc(p.prefillNotice)}" role="status">
+              <p class="flex items-center gap-2 text-[0.68rem] font-extrabold uppercase tracking-[0.16em] text-sky-200 rtl:normal-case rtl:tracking-normal">
+                <span class="inline-block h-0.5 w-4 rounded-full bg-orange-400" aria-hidden="true"></span>${esc(p.prefillLabel)}
+              </p>
+              <p class="mt-1.5 font-display text-xl font-extrabold leading-snug" data-booking-prefill-package></p>
+              <p class="mt-1 text-sm leading-relaxed text-sky-100">${esc(p.prefillNotice)}</p>
+            </div>
             ${form}
           </div>
           <aside class="grid content-start gap-5">

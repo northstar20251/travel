@@ -24,13 +24,13 @@
     <meta name="twitter:title" content="Booking request · North Star Travel" />
     <meta name="twitter:description" content="Only your email is required. Add as much as you can below and we will send your enquiry to our team on WhatsApp. No payment is taken online." />
     <meta name="twitter:image" content="https://northstars.my/assets/og-image.jpg" />
-    <link rel="icon" href="/favicon.ico?v=169e4ff625" sizes="any" />
-    <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png?v=169e4ff625" />
-    <link rel="icon" type="image/png" sizes="192x192" href="/assets/favicon-192.png?v=169e4ff625" />
-    <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png?v=169e4ff625" />
-    <link rel="stylesheet" href="/assets/site.css?v=169e4ff625" />
-    <script defer src="/assets/currency.js?v=169e4ff625"></script>
-    <script defer src="/assets/app.js?v=169e4ff625"></script>
+    <link rel="icon" href="/favicon.ico?v=10152ccbaf" sizes="any" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png?v=10152ccbaf" />
+    <link rel="icon" type="image/png" sizes="192x192" href="/assets/favicon-192.png?v=10152ccbaf" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png?v=10152ccbaf" />
+    <link rel="stylesheet" href="/assets/site.css?v=10152ccbaf" />
+    <script defer src="/assets/currency.js?v=10152ccbaf"></script>
+    <script defer src="/assets/app.js?v=10152ccbaf"></script>
     
   </head>
   <body class="bg-paper font-sans text-slate-600 antialiased">
@@ -40,7 +40,7 @@
       <nav class="mx-auto flex h-16 max-w-7xl items-center gap-2 px-4 sm:gap-3 sm:px-6 lg:px-8" aria-label="Main">
         <a class="inline-flex shrink-0 items-center gap-2.5 rounded-full font-display text-base font-extrabold tracking-tight text-ink min-[400px]:text-lg rounded-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500 focus-visible:ring-offset-2" href="/en/" aria-label="North Star Travel">
           <span class="grid h-10 w-10 shrink-0 place-items-center overflow-hidden rounded-full border border-slate-200/80 bg-white shadow-sm" aria-hidden="true">
-            <img class="h-full w-full object-contain p-1" src="/assets/logo.png?v=169e4ff625" width="40" height="36" alt="" />
+            <img class="h-full w-full object-contain p-1" src="/assets/logo.png?v=10152ccbaf" width="40" height="36" alt="" />
           </span>
           <span class="hidden min-[320px]:inline">North Star Travel</span>
         </a>
@@ -136,9 +136,21 @@
       <section class="bg-slate-100">
         <div class="mx-auto grid max-w-6xl gap-8 px-4 py-12 sm:px-6 lg:grid-cols-[1.35fr_0.65fr] lg:px-8">
           <div class="rounded-lg border border-sky-300 bg-[#bfdbfe] p-5 shadow-[0_10px_25px_-5px_rgba(15,23,42,0.08)]">
-            <p class="mb-5 hidden rounded-xl border border-sky-200 bg-white px-4 py-3 text-sm font-semibold leading-relaxed text-slate-800" data-booking-prefill data-template="Selected package: {package}. Add your details and send everything to our team on WhatsApp." role="status"></p>
+            <div class="mb-5 hidden rounded-xl bg-indigo-950 p-4 text-white shadow-md sm:p-5" data-booking-prefill data-template="Add your details and send everything to our team on WhatsApp." role="status">
+              <p class="flex items-center gap-2 text-[0.68rem] font-extrabold uppercase tracking-[0.16em] text-sky-200 rtl:normal-case rtl:tracking-normal">
+                <span class="inline-block h-0.5 w-4 rounded-full bg-orange-400" aria-hidden="true"></span>Selected package
+              </p>
+              <p class="mt-1.5 font-display text-xl font-extrabold leading-snug" data-booking-prefill-package></p>
+              <p class="mt-1 text-sm leading-relaxed text-sky-100">Add your details and send everything to our team on WhatsApp.</p>
+            </div>
             <form id="booking-form" class="grid scroll-mt-24 gap-4 sm:grid-cols-2" data-wa-form data-form-kind="booking">
-            <p class="rounded-xl border border-sky-200 border-s-4 border-s-sky-600 bg-white px-4 py-3 text-sm leading-relaxed text-slate-800 sm:col-span-2">Only your email is required. Name, travel date, total travellers and number of days help our team reply faster.</p>
+            <div class="flex items-start gap-3 rounded-xl border border-sky-200 border-s-4 border-s-orange-500 bg-white px-4 py-3.5 sm:col-span-2">
+              <span class="grid h-8 w-8 shrink-0 place-items-center rounded-full bg-sky-100 text-sky-700" aria-hidden="true"><svg class="h-4 w-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg></span>
+              <div>
+                <p class="font-display text-base font-extrabold leading-snug text-ink">Only your email is required</p>
+                <p class="mt-0.5 text-sm leading-relaxed text-slate-700">Name, travel date, total travellers and number of days help our team reply faster.</p>
+              </div>
+            </div>
             <label class="block text-sm font-bold text-ink">Email <span class="ms-1 rounded-full bg-orange-100 px-2 py-0.5 align-middle text-[0.65rem] font-extrabold uppercase tracking-wide text-orange-800">Required</span><input class="mt-1.5 w-full rounded-lg border border-slate-400 bg-white px-3.5 py-2.5 text-base text-slate-900 shadow-sm outline-none transition placeholder:text-slate-500 hover:border-slate-500 focus:border-blue-600 focus:ring-2 focus:ring-blue-600/20 sm:text-sm" type="email" name="email" required autocomplete="email" dir="ltr" placeholder="name@example.com" /></label>
             <label class="block text-sm font-bold text-ink">Name (full or short)<input class="mt-1.5 w-full rounded-lg border border-slate-400 bg-white px-3.5 py-2.5 text-base text-slate-900 shadow-sm outline-none transition placeholder:text-slate-500 hover:border-slate-500 focus:border-blue-600 focus:ring-2 focus:ring-blue-600/20 sm:text-sm" type="text" name="name" autocomplete="name" placeholder="Name (full or short)" /></label>
             <label class="block text-sm font-bold text-ink">Preferred travel date<input class="mt-1.5 w-full rounded-lg border border-slate-400 bg-white px-3.5 py-2.5 text-base text-slate-900 shadow-sm outline-none transition placeholder:text-slate-500 hover:border-slate-500 focus:border-blue-600 focus:ring-2 focus:ring-blue-600/20 sm:text-sm" type="date" name="date" /></label>

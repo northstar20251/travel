@@ -282,7 +282,12 @@
     var selectedText = matchedPackage
       ? packageSelect.options[packageSelect.selectedIndex].text
       : destinationSelect.options[destinationSelect.selectedIndex].text;
-    notice.textContent = (notice.getAttribute('data-template') || '').replace('{package}', selectedText);
+    var packageLabel = notice.querySelector('[data-booking-prefill-package]');
+    if (packageLabel) {
+      packageLabel.textContent = selectedText;
+    } else {
+      notice.textContent = (notice.getAttribute('data-template') || '').replace('{package}', selectedText);
+    }
     notice.classList.remove('hidden');
   }
 
