@@ -217,8 +217,9 @@ function renderHeader(locale, dict, active) {
   const t = dict.nav;
   const base = `/${locale}`;
   const navLink = (key, href, label) => {
-    const current = active === key ? ' aria-current="page" bg-orange-50 text-orange-600' : 'text-slate-700 hover:bg-orange-50 hover:text-orange-500';
-    return `<a class="inline-flex items-center whitespace-nowrap rounded-full px-2.5 py-1.5 text-[0.8125rem] font-medium transition-colors duration-200 2xl:text-sm ${current} ${LINK_FOCUS}" href="${href}">${esc(label)}</a>`;
+    const isActive = active === key;
+    const current = isActive ? 'bg-orange-500 text-indigo-950 shadow-sm' : 'text-indigo-100 hover:bg-white/10 hover:text-white';
+    return `<a class="inline-flex items-center whitespace-nowrap rounded-full px-2.5 py-1.5 text-[0.8125rem] font-medium transition-colors duration-200 2xl:text-sm ${current} ${LINK_FOCUS}" href="${href}"${isActive ? ' aria-current="page"' : ''}>${esc(label)}</a>`;
   };
   const destinationThumbs = {
     malaysia: 'gallery/kuala-lumpur.webp',
@@ -240,8 +241,9 @@ function renderHeader(locale, dict, active) {
   }).join('\n                ');
 
   const mobileLink = (key, href, label) => {
-    const current = active === key ? ' aria-current="page" bg-mist text-indigo-900' : 'text-slate-700';
-    return `<a class="block rounded-xl px-3 py-2.5 text-sm font-bold ${current} hover:bg-mist ${LINK_FOCUS}" href="${href}">${esc(label)}</a>`;
+    const isActive = active === key;
+    const current = isActive ? 'bg-mist text-indigo-900' : 'text-slate-700';
+    return `<a class="block rounded-xl px-3 py-2.5 text-sm font-bold ${current} hover:bg-mist ${LINK_FOCUS}" href="${href}"${isActive ? ' aria-current="page"' : ''}>${esc(label)}</a>`;
   };
   const mobileLinks = [
     mobileLink('home', `${base}/`, t.home),
@@ -292,11 +294,11 @@ function renderHeader(locale, dict, active) {
         </div>
         </div>
       </div>
-      <nav class="hidden border-b border-slate-200/70 bg-white lg:block" aria-label="Main">
+      <nav class="hidden border-b border-indigo-900 bg-indigo-950 lg:block" aria-label="Main">
         <div class="mx-auto flex h-11 max-w-7xl items-center gap-x-1 px-4 sm:px-6 lg:px-8 2xl:gap-x-2">
           ${navLink('home', `${base}/`, t.home)}
           <details class="group relative" data-dropdown>
-            <summary class="inline-flex cursor-pointer list-none items-center gap-1 whitespace-nowrap rounded-full px-2.5 py-1.5 text-[0.8125rem] font-medium transition-colors duration-200 2xl:text-sm ${active === 'destinations' ? 'bg-orange-50 text-orange-600' : 'text-slate-700 hover:bg-orange-50 hover:text-orange-500'} ${LINK_FOCUS} [&::-webkit-details-marker]:hidden">
+            <summary class="inline-flex cursor-pointer list-none items-center gap-1 whitespace-nowrap rounded-full px-2.5 py-1.5 text-[0.8125rem] font-medium transition-colors duration-200 2xl:text-sm ${active === 'destinations' ? 'bg-orange-500 text-indigo-950 shadow-sm' : 'text-indigo-100 hover:bg-white/10 hover:text-white'} ${LINK_FOCUS} [&::-webkit-details-marker]:hidden">
               ${esc(t.destinations)}
               <svg class="h-3.5 w-3.5 transition-transform duration-200 group-open:rotate-180" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
             </summary>
@@ -891,7 +893,7 @@ function renderHomePage(locale) {
         <div class="pointer-events-none absolute inset-0 -z-10 bg-[linear-gradient(to_right,rgba(148,163,184,0.08)_1px,transparent_1px),linear-gradient(to_bottom,rgba(148,163,184,0.08)_1px,transparent_1px)] [background-size:44px_44px] [mask-image:radial-gradient(ellipse_at_center,black,transparent_72%)]" aria-hidden="true"></div>
         <div class="mx-auto max-w-6xl px-4 py-10 sm:px-6 sm:py-14 lg:px-8">
           <div data-hero-tabs>
-            <div role="tablist" aria-label="${esc(tablistLabel)}" class="no-scrollbar flex w-fit max-w-full snap-x items-center gap-1 overflow-x-auto rounded-2xl border border-slate-200/80 bg-white/70 p-1.5 shadow-sm backdrop-blur-md">
+            <div role="tablist" aria-label="${esc(tablistLabel)}" class="no-scrollbar flex w-fit max-w-full snap-x items-center gap-1 overflow-x-auto rounded-2xl border border-sky-200/90 bg-sky-50/80 p-1.5 shadow-sm backdrop-blur-md">
               ${heroTabButtons}
             </div>
             <div data-hero-stage class="relative mt-6 min-h-[30rem] sm:min-h-[34rem]">
