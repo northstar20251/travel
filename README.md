@@ -29,8 +29,8 @@ Standalone static website for **North Star Travel** — Malaysia holiday package
 
 ## Responsive navigation and accessibility
 
-- The header stays on a single row at every viewport width from 280 px upwards.
-- Full desktop navigation links show from 1536 px (`2xl`); below that, the compact menu panel contains all page links plus language, currency and booking controls.
+- From 1024 px (`lg`) upwards the header uses two clean layers: a 64 px top bar with the brand, search, language, currency and **Book now**, plus a 44 px navigation strip beneath it with Home, Destinations, Packages, Services, Travel tips, Testimonials, About, Travel consultation and Contact.
+- Below 1024 px the header collapses to one compact row; the menu panel contains all page links plus language, currency and booking controls.
 - The language switcher uses clear labels everywhere: **English**, **العربية**, **Malay**. English is highlighted as a deep-blue capsule with bold light-red lettering so it stands out.
 - Body copy and form controls use at least 16 px text on mobile to avoid automatic zoom in iOS Safari.
 - Pages include a skip-to-content link, keyboard-operable menus and tabs, visible focus rings, WCAG AA colour contrast and labelled landmark regions.

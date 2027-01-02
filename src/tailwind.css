@@ -97,6 +97,11 @@
     scroll-padding-top: 6rem;
     -webkit-text-size-adjust: 100%;
   }
+  @media (min-width: 1024px) {
+    html {
+      scroll-padding-top: 7.25rem;
+    }
+  }
   body {
     text-rendering: optimizeLegibility;
   }

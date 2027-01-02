@@ -19,9 +19,8 @@
 
 ### Header design
 
-- Header is now a fixed 64 px single row from 280 px to 1920 px.
-- Desktop navigation links show from 1536 px (`2xl`) with a wider `max-w-7xl` container.
-- Below 1536 px the compact menu contains all page links, language switcher, currency switcher and booking button.
+- From 1024 px upward the header uses two layers: a 64 px top bar (brand, search, language, currency, Book now) and a 44 px navigation strip below it (Home, Destinations, Packages, Services, Travel tips, Testimonials, About, Travel consultation, Contact).
+- Below 1024 px the header stays a single 64 px row, with the compact menu containing all page links, language switcher, currency switcher and booking button.
 - The language switcher uses clear labels (`English`, `العربية`, `Malay`) instead of ambiguous `EN`/`BM` abbreviations. English is displayed as a deep-blue capsule with bold light-red lettering, and navigation links have padded hit areas to keep targets accessible at all widths.
 - Arabic is the default language: `northstars.my` always redirects to `/ar/`, regardless of any saved language preference; canonical and `x-default` annotations also point to the Arabic site.
 - The destinations dropdown and mobile menu stay inside the viewport and scroll internally on short screens.
