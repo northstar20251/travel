@@ -211,7 +211,7 @@ function renderHeader(locale, dict, active) {
   const base = `/${locale}`;
   const navLink = (key, href, label) => {
     const current = active === key ? ' aria-current="page" text-ink' : 'text-slate-700 hover:text-ink';
-    return `<a class="inline-flex whitespace-nowrap text-[0.8125rem] font-semibold transition-colors 2xl:text-sm ${current} ${LINK_FOCUS}" href="${href}">${esc(label)}</a>`;
+    return `<a class="inline-flex items-center whitespace-nowrap px-1 py-1.5 text-[0.8125rem] font-semibold transition-colors 2xl:text-sm ${current} ${LINK_FOCUS}" href="${href}">${esc(label)}</a>`;
   };
   const countryItems = COUNTRIES.map(
     (country) =>
@@ -244,9 +244,9 @@ function renderHeader(locale, dict, active) {
           </span>
           <span class="hidden min-[320px]:inline">${esc(t.brand)}</span>
         </a>
-        <div class="hidden min-w-0 flex-1 items-center justify-center gap-x-3.5 xl:flex 2xl:gap-x-5">
+        <div class="hidden min-w-0 flex-1 items-center justify-center gap-x-3.5 2xl:flex 2xl:gap-x-5">
           <details class="group relative" data-dropdown>
-            <summary class="inline-flex cursor-pointer list-none items-center gap-1 whitespace-nowrap text-[0.8125rem] font-semibold 2xl:text-sm ${active === 'destinations' ? 'text-ink' : 'text-slate-700 hover:text-ink'} ${LINK_FOCUS} [&::-webkit-details-marker]:hidden">
+            <summary class="inline-flex cursor-pointer list-none items-center gap-1 whitespace-nowrap px-1 py-1.5 text-[0.8125rem] font-semibold 2xl:text-sm ${active === 'destinations' ? 'text-ink' : 'text-slate-700 hover:text-ink'} ${LINK_FOCUS} [&::-webkit-details-marker]:hidden">
               ${esc(t.destinations)}
               <svg class="h-3.5 w-3.5 transition-transform group-open:rotate-180" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
             </summary>
@@ -263,12 +263,12 @@ function renderHeader(locale, dict, active) {
           ${navLink('about', `${base}/about/`, t.about)}
           ${navLink('contact', `${base}/contact/`, t.contact)}
         </div>
-        <div class="ms-auto flex shrink-0 items-center gap-1.5 sm:gap-2.5 xl:ms-0 xl:gap-2 2xl:gap-3">
+        <div class="ms-auto flex shrink-0 items-center gap-1.5 sm:gap-2.5 xl:gap-2 2xl:ms-0 2xl:gap-3">
           <a class="inline-flex h-10 w-10 items-center justify-center rounded-full border border-slate-200/80 bg-white text-slate-600 shadow-sm transition-colors hover:text-ink ${RING}" href="${base}/search/" aria-label="${esc(t.search)}">${icon('search', 'h-4 w-4')}</a>
           <div class="hidden lg:block">${renderLanguageSwitcher(locale, dict)}</div>
           <div class="hidden lg:block">${renderCurrencySwitcher(locale, dict)}</div>
           <div class="hidden shrink-0 sm:block"><a class="${BTN_HEADER} h-10 px-4" href="${base}/booking/">${esc(t.booking)}</a></div>
-          <details class="relative xl:hidden" data-dropdown>
+          <details class="relative 2xl:hidden" data-dropdown>
             <summary class="inline-flex h-10 cursor-pointer list-none items-center gap-1.5 rounded-full border border-slate-200/80 bg-white px-3 text-xs font-bold text-indigo-900 shadow-sm ${LINK_FOCUS} [&::-webkit-details-marker]:hidden" aria-label="${esc(t.menu)}">
               ${icon('menu', 'h-4 w-4')}<span class="hidden min-[360px]:inline" aria-hidden="true">${esc(t.menu)}</span>
             </summary>

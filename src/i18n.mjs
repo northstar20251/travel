@@ -5,9 +5,9 @@ export const DEFAULT_LOCALE = 'en';
 export const SITE_ORIGIN = 'https://northstars.my';
 
 export const LOCALES = {
-  en: { label: 'English', shortLabel: 'EN', dir: 'ltr' },
+  en: { label: 'English', shortLabel: 'English', dir: 'ltr' },
   ar: { label: 'العربية', shortLabel: 'العربية', dir: 'rtl' },
-  ms: { label: 'Bahasa Melayu', shortLabel: 'BM', dir: 'ltr' }
+  ms: { label: 'Bahasa Melayu', shortLabel: 'Malay', dir: 'ltr' }
 };
 
 export const LOCALE_CODES = Object.keys(LOCALES);

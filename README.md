@@ -29,7 +29,8 @@ Standalone static website for **North Star Travel** — Malaysia holiday package
 ## Responsive navigation and accessibility
 
 - The header stays on a single row at every viewport width from 280 px upwards.
-- Full desktop navigation links show from 1280 px (`xl`); below that, the compact menu panel contains all page links plus language, currency and booking controls.
+- Full desktop navigation links show from 1536 px (`2xl`); below that, the compact menu panel contains all page links plus language, currency and booking controls.
+- The language switcher uses clear labels everywhere: **English**, **العربية**, **Malay**.
 - Body copy and form controls use at least 16 px text on mobile to avoid automatic zoom in iOS Safari.
 - Pages include a skip-to-content link, keyboard-operable menus and tabs, visible focus rings, WCAG AA colour contrast and labelled landmark regions.
 - The floating WhatsApp button collapses to an icon-only button on phones and expands to a labelled pill from 640 px.
