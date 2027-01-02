@@ -11,7 +11,7 @@ Standalone static website for **North Star Travel** — Malaysia holiday package
 
 - Canonical domain: https://northstars.my
 - Alias: https://tour.northstars.my (same site)
-- Default language: **Arabic** — visiting `northstars.my` redirects to `/ar/` unless the visitor has previously chosen another language (saved in local storage).
+- Default language: **Arabic** — visiting `northstars.my` always redirects to `/ar/` (any previously saved language preference is ignored at the root; visitors can still switch language inside the site).
 - Public email address shown across the site: `travel@northstars.my` (the Gmail address remains only as an internal Brevo BCC / sender fallback)
 
 ## Structure

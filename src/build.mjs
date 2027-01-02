@@ -2124,18 +2124,8 @@ function renderRootPage() {
     <link rel="apple-touch-icon" sizes="180x180" href="${asset('apple-touch-icon.png')}" />
     <link rel="stylesheet" href="${asset('site.css')}" />
     <script>
-      (function () {
-        var target = '/ar/';
-        try {
-          var saved = window.localStorage.getItem('tour.northstars.locale');
-          if (saved === 'en' || saved === 'ar' || saved === 'ms') {
-            target = '/' + saved + '/';
-          }
-        } catch (error) {
-          /* storage unavailable – Arabic remains the default */
-        }
-        window.location.replace(target);
-      })();
+      /* Arabic is always the default entry point, regardless of any saved language preference. */
+      window.location.replace('/ar/');
     </script>
     <meta http-equiv="refresh" content="0; url=/ar/" />
   </head>
