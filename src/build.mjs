@@ -42,7 +42,7 @@ const CARD =
 const EYEBROW_CLASS =
   'mb-3 inline-flex items-center gap-2.5 text-xs font-extrabold uppercase tracking-[0.16em] text-indigo-900 rtl:normal-case rtl:tracking-normal';
 const TXT_INPUT =
-  'mt-1.5 w-full rounded-xl border border-[#64748b] bg-[#f8fafc] px-3.5 py-2.5 text-base text-ink shadow-sm outline-none transition placeholder:text-slate-500 hover:border-slate-600 focus:border-[#2563eb] focus:ring-2 focus:ring-[#2563eb]/30 sm:text-sm';
+  'mt-1.5 w-full rounded-xl border border-slate-400 bg-slate-50 px-3.5 py-2.5 text-base text-slate-900 shadow-sm outline-none transition placeholder:text-slate-500 hover:border-slate-500 focus:border-blue-600 focus:bg-white focus:ring-2 focus:ring-blue-600/20 sm:text-sm';
 
 function readJson(file) {
   return JSON.parse(readFileSync(file, 'utf8'));
@@ -1753,7 +1753,7 @@ function renderBookingPage(locale) {
   const requiredBadge = `<span class="ms-1 rounded-full bg-orange-100 px-2 py-0.5 align-middle text-[0.65rem] font-extrabold uppercase tracking-wide text-orange-800">${esc(p.required)}</span>`;
 
   const form = `<form id="booking-form" class="grid scroll-mt-24 gap-4 sm:grid-cols-2" data-wa-form data-form-kind="booking">
-            <p class="rounded-xl border border-orange-200 bg-orange-50 px-4 py-3 text-sm leading-relaxed text-slate-700 sm:col-span-2">${esc(p.optionalHint)}</p>
+            <p class="rounded-2xl border border-amber-300 bg-amber-50 px-4 py-3 text-sm leading-relaxed text-slate-700 sm:col-span-2">${esc(p.optionalHint)}</p>
             ${field(p.email, `<input class="${TXT_INPUT}" type="email" name="email" required autocomplete="email" dir="ltr" placeholder="name@example.com" />`, requiredBadge)}
             ${field(p.name, `<input class="${TXT_INPUT}" type="text" name="name" autocomplete="name" placeholder="${esc(p.name)}" />`)}
             ${field(p.date, `<input class="${TXT_INPUT}" type="date" name="date" />`)}
@@ -1812,10 +1812,10 @@ function renderBookingPage(locale) {
       { label: dict.nav.booking }
     ]
   })}
-      <section class="bg-linear-to-b from-mist via-mist/70 to-paper">
+      <section class="bg-slate-100">
         <div class="mx-auto grid max-w-6xl gap-8 px-4 py-12 sm:px-6 lg:grid-cols-[1.35fr_0.65fr] lg:px-8">
-          <div class="rounded-3xl border border-slate-400 bg-[#e9f3fc] p-6 shadow-xl shadow-slate-900/10 sm:p-8">
-            <p class="mb-5 hidden rounded-2xl border border-sky-200 bg-white px-4 py-3 text-sm font-semibold leading-relaxed text-indigo-900" data-booking-prefill data-template="${esc(p.prefillNotice)}" role="status"></p>
+          <div class="rounded-3xl border border-t-4 border-slate-300 border-t-blue-600 bg-white p-6 shadow-[0_10px_25px_-5px_rgba(15,23,42,0.08)] sm:p-8">
+            <p class="mb-5 hidden rounded-2xl border border-slate-300 bg-slate-50 px-4 py-3 text-sm font-semibold leading-relaxed text-slate-700" data-booking-prefill data-template="${esc(p.prefillNotice)}" role="status"></p>
             ${form}
           </div>
           <aside class="grid content-start gap-5">
@@ -1903,13 +1903,13 @@ function renderContactPage(locale) {
       { label: dict.nav.contact }
     ]
   })}
-      <section class="bg-linear-to-b from-mist via-mist/70 to-paper">
+      <section class="bg-slate-100">
         <div class="mx-auto max-w-6xl px-4 py-12 sm:px-6 lg:px-8">
           <div class="grid gap-4 sm:grid-cols-3">
             ${cards}
           </div>
           <div class="mt-10 grid gap-8 lg:grid-cols-[1.1fr_0.9fr]">
-            <div class="rounded-3xl border border-slate-400 bg-[#e9f3fc] p-6 shadow-xl shadow-slate-900/10 sm:p-8">
+            <div class="rounded-3xl border border-t-4 border-slate-300 border-t-blue-600 bg-white p-6 shadow-[0_10px_25px_-5px_rgba(15,23,42,0.08)] sm:p-8">
               <h2 class="font-display text-2xl font-extrabold tracking-tight text-ink rtl:tracking-normal">${esc(p.formTitle)}</h2>
               <div class="mt-5">${form}</div>
             </div>
