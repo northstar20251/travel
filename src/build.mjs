@@ -42,7 +42,7 @@ const CARD =
 const EYEBROW_CLASS =
   'mb-3 inline-flex items-center gap-2.5 text-xs font-extrabold uppercase tracking-[0.16em] text-indigo-900 rtl:normal-case rtl:tracking-normal';
 const TXT_INPUT =
-  'mt-1.5 w-full rounded-lg border border-[#475569] bg-white px-3.5 py-2.5 text-base text-slate-900 shadow-sm outline-none transition placeholder:text-slate-500 hover:border-slate-900 focus:border-orange-500 focus:ring-2 focus:ring-orange-500/20 sm:text-sm';
+  'mt-1.5 w-full rounded-lg border border-slate-400 bg-white px-3.5 py-2.5 text-base text-slate-900 shadow-sm outline-none transition placeholder:text-slate-500 hover:border-slate-500 focus:border-blue-600 focus:ring-2 focus:ring-blue-600/20 sm:text-sm';
 
 function readJson(file) {
   return JSON.parse(readFileSync(file, 'utf8'));
@@ -1753,7 +1753,7 @@ function renderBookingPage(locale) {
   const requiredBadge = `<span class="ms-1 rounded-full bg-orange-100 px-2 py-0.5 align-middle text-[0.65rem] font-extrabold uppercase tracking-wide text-orange-800">${esc(p.required)}</span>`;
 
   const form = `<form id="booking-form" class="grid scroll-mt-24 gap-4 sm:grid-cols-2" data-wa-form data-form-kind="booking">
-            <p class="rounded-xl border border-amber-300 bg-amber-50 px-4 py-3 text-sm leading-relaxed text-slate-700 sm:col-span-2">${esc(p.optionalHint)}</p>
+            <p class="rounded-xl border border-sky-200 border-s-4 border-s-sky-600 bg-white px-4 py-3 text-sm leading-relaxed text-slate-800 sm:col-span-2">${esc(p.optionalHint)}</p>
             ${field(p.email, `<input class="${TXT_INPUT}" type="email" name="email" required autocomplete="email" dir="ltr" placeholder="name@example.com" />`, requiredBadge)}
             ${field(p.name, `<input class="${TXT_INPUT}" type="text" name="name" autocomplete="name" placeholder="${esc(p.name)}" />`)}
             ${field(p.date, `<input class="${TXT_INPUT}" type="date" name="date" />`)}
@@ -1765,7 +1765,7 @@ function renderBookingPage(locale) {
                 <option value="${esc(p.airfareArranged)}">${esc(p.airfareArranged)}</option>
                 <option value="${esc(p.airfareArrange)}">${esc(p.airfareArrange)}</option>
               </select>
-              <span class="mt-1.5 block text-xs font-medium leading-relaxed text-slate-600">${esc(p.airfareNote)}</span>
+              <span class="mt-1.5 block text-xs font-medium leading-relaxed text-slate-800">${esc(p.airfareNote)}</span>
             </label>
             ${field(p.phone, `<input class="${TXT_INPUT}" type="tel" name="phone" autocomplete="tel" dir="ltr" placeholder="+966…" />`)}
             ${field(p.country, `<input class="${TXT_INPUT}" type="text" name="country" autocomplete="country-name" placeholder="${esc(p.country)}" />`)}
@@ -1786,7 +1786,7 @@ function renderBookingPage(locale) {
               </div>
               <p class="sr-only" data-copy-status aria-live="polite"></p>
             </div>
-            <p class="text-xs text-slate-600 sm:col-span-2">${esc(p.privacy)}</p>
+            <p class="text-xs text-slate-800 sm:col-span-2">${esc(p.privacy)}</p>
           </form>`;
 
   const steps = dict.booking.steps
@@ -1814,8 +1814,8 @@ function renderBookingPage(locale) {
   })}
       <section class="bg-slate-100">
         <div class="mx-auto grid max-w-6xl gap-8 px-4 py-12 sm:px-6 lg:grid-cols-[1.35fr_0.65fr] lg:px-8">
-          <div class="rounded-lg border border-[#475569] bg-[#bfdbfe] p-5 shadow-[0_10px_25px_-5px_rgba(15,23,42,0.08)]">
-            <p class="mb-5 hidden rounded-xl border border-slate-400 bg-white px-4 py-3 text-sm font-semibold leading-relaxed text-slate-800" data-booking-prefill data-template="${esc(p.prefillNotice)}" role="status"></p>
+          <div class="rounded-lg border border-sky-300 bg-[#bfdbfe] p-5 shadow-[0_10px_25px_-5px_rgba(15,23,42,0.08)]">
+            <p class="mb-5 hidden rounded-xl border border-sky-200 bg-white px-4 py-3 text-sm font-semibold leading-relaxed text-slate-800" data-booking-prefill data-template="${esc(p.prefillNotice)}" role="status"></p>
             ${form}
           </div>
           <aside class="grid content-start gap-5">
@@ -1909,7 +1909,7 @@ function renderContactPage(locale) {
             ${cards}
           </div>
           <div class="mt-10 grid gap-8 lg:grid-cols-[1.1fr_0.9fr]">
-            <div class="rounded-lg border border-[#475569] bg-[#bfdbfe] p-5 shadow-[0_10px_25px_-5px_rgba(15,23,42,0.08)]">
+            <div class="rounded-lg border border-sky-300 bg-[#bfdbfe] p-5 shadow-[0_10px_25px_-5px_rgba(15,23,42,0.08)]">
               <h2 class="font-display text-2xl font-extrabold tracking-tight text-ink rtl:tracking-normal">${esc(p.formTitle)}</h2>
               <div class="mt-5">${form}</div>
             </div>
@@ -1967,7 +1967,7 @@ function renderSearchPage(locale) {
   })}
       <section>
         <div class="mx-auto max-w-3xl px-4 py-12 sm:px-6 lg:px-8">
-          <form class="flex flex-col gap-3 rounded-lg border border-[#475569] bg-[#bfdbfe] p-5 shadow-lg shadow-slate-900/10 sm:flex-row sm:items-center" role="search" data-search-form data-locale="${locale}">
+          <form class="flex flex-col gap-3 rounded-lg border border-sky-300 bg-[#bfdbfe] p-5 shadow-lg shadow-slate-900/10 sm:flex-row sm:items-center" role="search" data-search-form data-locale="${locale}">
             <label class="sr-only" for="site-search">${esc(dict.nav.search)}</label>
             <input id="site-search" name="q" type="search" class="${TXT_INPUT} mt-0 flex-1" placeholder="${esc(p.placeholder)}" autocomplete="off" />
             <button type="submit" class="${BTN_HERO}">${esc(dict.nav.search)} ${icon('search', 'h-4 w-4')}</button>
@@ -2231,7 +2231,7 @@ function renderConsultationPage(locale) {
             ${field(c.budget, 'consult-budget', `<input class="${TXT_INPUT} mt-1.5" id="consult-budget" type="text" name="budget" placeholder="${esc(c.budgetPlaceholder)}" />`)}
             <p class="hidden rounded-xl bg-red-50 px-4 py-3 text-sm font-semibold text-red-700" data-consult-error role="alert"></p>
             <button type="submit" class="${BTN_HERO} w-full">${esc(c.submit)} ${icon('arrow', 'h-4 w-4 rtl:-scale-x-100')}</button>
-            <p class="text-xs leading-relaxed text-slate-600">${esc(c.secureNote)}</p>
+            <p class="text-xs leading-relaxed text-slate-800">${esc(c.secureNote)}</p>
           </form>`;
 
   const priceCard = `<div class="rounded-3xl border border-slate-200/80 bg-indigo-950 p-6 text-white shadow-lg sm:p-8">
@@ -2277,9 +2277,9 @@ function renderConsultationPage(locale) {
               </div>
             </div>
             <div class="grid content-start gap-6">
-              <div class="rounded-lg border border-[#475569] bg-[#bfdbfe] p-5 shadow-[0_10px_25px_-5px_rgba(15,23,42,0.08)]">
+              <div class="rounded-lg border border-sky-300 bg-[#bfdbfe] p-5 shadow-[0_10px_25px_-5px_rgba(15,23,42,0.08)]">
                 <h2 class="font-display text-xl font-extrabold tracking-tight text-ink rtl:tracking-normal">${esc(c.formTitle)}</h2>
-                <p class="mt-1 text-sm text-slate-600">${esc(c.formLead)}</p>
+                <p class="mt-1 text-sm text-slate-800">${esc(c.formLead)}</p>
                 <div class="mt-5">${form}</div>
               </div>
               ${priceCard}
@@ -2395,7 +2395,7 @@ function renderPayPage(locale) {
   })}
       <section class="bg-linear-to-b from-mist via-mist/70 to-paper">
         <div class="mx-auto max-w-3xl px-4 py-12 sm:px-6 lg:px-8">
-          <div class="rounded-lg border border-[#475569] bg-[#bfdbfe] p-5 shadow-[0_10px_25px_-5px_rgba(15,23,42,0.08)]">
+          <div class="rounded-lg border border-sky-300 bg-[#bfdbfe] p-5 shadow-[0_10px_25px_-5px_rgba(15,23,42,0.08)]">
             <form class="grid gap-4" data-pay-form data-locale="${locale}" data-msg-invalid="${esc(p.invalid)}" data-msg-nomatch="${esc(p.noMatch)}" data-msg-error="${esc(p.errorGeneric)}" data-msg-loading="${esc(p.loading)}" novalidate>
               <label class="block text-sm font-bold text-ink" for="pay-email">${esc(p.email)}
                 <input class="${TXT_INPUT}" id="pay-email" name="email" type="email" required autocomplete="email" dir="ltr" placeholder="${esc(p.emailPlaceholder)}" />
