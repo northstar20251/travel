@@ -32,11 +32,12 @@ Standalone static website for **North Star Travel** — Malaysia holiday package
 - From 1024 px (`lg`) upwards the header uses two clean layers: a softly tinted 64 px top utility bar (`bg-slate-50/80`) with the brand, search, language, currency and **Book now**, plus a 44 px deep-indigo (`bg-indigo-950`) navigation strip beneath it with Home, Destinations, Packages, Services, Travel tips, Testimonials, About, Travel consultation and Contact. Links use light text with soft white hover pills and an orange active pill.
 - Destinations opens a rich three-column mega-menu with destination thumbnails (photos for Malaysia and Singapore, gradient flag tiles for other destinations) and an "All destinations" action.
 - Below 1024 px the header collapses to one compact row; the menu panel contains all page links plus language, currency and booking controls.
-- The homepage section switcher (Overview, Gallery, Packages, etc.) sits in a soft sky-blue frosted glass pill bar (`bg-sky-50/80 backdrop-blur-md`), visually distinct from the dark main navigation strip, and the hero uses a soft multi-colour gradient mesh with a faint grid.
+- The homepage section switcher (Overview, Gallery, Packages, etc.) sits in a soft sky-blue frosted glass pill bar (`bg-sky-100/80` with a crisp `border-2 border-sky-300` edge and `backdrop-blur-md`), visually distinct from the dark main navigation strip, and the hero uses a soft multi-colour gradient mesh with a faint grid. Inactive tabs hover to `bg-sky-200/60` so the active orange pill stays in contrast.
 - The language switcher uses clear labels everywhere: **English**, **العربية**, **Malay**. English is highlighted as a deep-blue capsule with bold light-red lettering so it stands out.
 - Body copy and form controls use at least 16 px text on mobile to avoid automatic zoom in iOS Safari.
 - Pages include a skip-to-content link, keyboard-operable menus and tabs, visible focus rings, WCAG AA colour contrast and labelled landmark regions.
 - The floating WhatsApp button collapses to an icon-only button on phones and expands to a labelled pill from 640 px.
+- Device compatibility: the search button, mobile menu trigger and language switcher buttons are at least 44 × 44 px touch targets; interactive controls use `touch-action: manipulation` (no 300 ms tap delay on older mobile browsers); the default mobile tap highlight is removed; horizontal scrollers (hero tabs, weather tables) use `overflow-x-auto` with a `.scroll-hint` gradient mask; `viewport-fit=cover` and safe-area insets keep the floating button clear of iPhone home indicators.
 - Inputs are localised and validated before opening WhatsApp, consultation checkout or the quote lookup.
 
 ## Package enquiry flow

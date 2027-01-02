@@ -109,6 +109,14 @@
     background: var(--color-orange-500);
     color: #fff;
   }
+  /* Remove default tap highlight on mobile browsers */
+  * {
+    -webkit-tap-highlight-color: transparent;
+  }
+  /* Instant tap response — removes 300ms delay on older mobile browsers */
+  a, button, [role="button"], input[type="button"], input[type="submit"], label, summary {
+    touch-action: manipulation;
+  }
   @media (prefers-reduced-motion: reduce) {
     html {
       scroll-behavior: auto;
@@ -123,5 +131,14 @@
   }
   .no-scrollbar::-webkit-scrollbar {
     display: none;
+  }
+  /* Subtle right-edge gradient hint that content scrolls horizontally */
+  .scroll-hint {
+    mask-image: linear-gradient(to right, black 85%, transparent);
+    -webkit-mask-image: linear-gradient(to right, black 85%, transparent);
+  }
+  [dir="rtl"] .scroll-hint {
+    mask-image: linear-gradient(to left, black 85%, transparent);
+    -webkit-mask-image: linear-gradient(to left, black 85%, transparent);
   }
 }

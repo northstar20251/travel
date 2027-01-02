@@ -182,7 +182,7 @@ function renderLanguageSwitcher(locale, dict, extraClass = '') {
   const options = LOCALE_CODES.map((code) => {
     const config = LOCALES[code];
     const active = code === locale;
-    const base = `inline-flex items-center justify-center rounded-full px-2.5 py-1.5 text-xs font-bold transition-colors ${RING}`;
+    const base = `inline-flex items-center justify-center rounded-full min-h-[2.75rem] min-w-[2.75rem] px-3 py-2 text-xs font-bold transition-colors ${RING}`;
     let classes;
     if (code === 'en') {
       // English keeps a distinctive deep-blue capsule with bold light-red lettering so it is easy to spot.
@@ -269,12 +269,12 @@ function renderHeader(locale, dict, active) {
           <span class="hidden min-[320px]:inline">${esc(t.brand)}</span>
         </a>
         <div class="ms-auto flex shrink-0 items-center gap-1.5 sm:gap-2.5 lg:gap-2">
-          <a class="inline-flex h-10 w-10 items-center justify-center rounded-full border border-slate-200/80 bg-white text-slate-600 shadow-sm transition-colors hover:text-ink ${RING}" href="${base}/search/" aria-label="${esc(t.search)}">${icon('search', 'h-4 w-4')}</a>
+          <a class="inline-flex h-11 w-11 items-center justify-center rounded-full border border-slate-200/80 bg-white text-slate-600 shadow-sm transition-colors hover:text-ink ${RING}" href="${base}/search/" aria-label="${esc(t.search)}">${icon('search', 'h-5 w-5')}</a>
           <div class="hidden lg:block">${renderLanguageSwitcher(locale, dict)}</div>
           <div class="hidden lg:block">${renderCurrencySwitcher(locale, dict)}</div>
           <div class="hidden shrink-0 sm:block"><a class="${BTN_HEADER} h-10 px-4" href="${base}/booking/">${esc(t.booking)}</a></div>
           <details class="relative lg:hidden" data-dropdown>
-            <summary class="inline-flex h-10 cursor-pointer list-none items-center gap-1.5 rounded-full border border-slate-200/80 bg-white px-3 text-xs font-bold text-indigo-900 shadow-sm ${LINK_FOCUS} [&::-webkit-details-marker]:hidden" aria-label="${esc(t.menu)}">
+            <summary class="inline-flex h-11 cursor-pointer list-none items-center gap-1.5 rounded-full border border-slate-200/80 bg-white px-3 text-xs font-bold text-indigo-900 shadow-sm ${LINK_FOCUS} [&::-webkit-details-marker]:hidden" aria-label="${esc(t.menu)}">
               ${icon('menu', 'h-4 w-4')}<span class="hidden min-[360px]:inline" aria-hidden="true">${esc(t.menu)}</span>
             </summary>
             <div class="absolute end-0 top-[calc(100%+0.75rem)] z-50 max-h-[calc(100dvh-5.5rem)] w-[min(21rem,calc(100vw-2rem))] overflow-y-auto overscroll-contain rounded-2xl border border-slate-200/80 bg-white p-2 shadow-xl">
@@ -693,7 +693,7 @@ function renderHomePage(locale) {
       const selected = index === 0;
       const stateClasses = selected
         ? 'border-orange-500 bg-orange-500 text-indigo-950 shadow-sm'
-        : 'border-transparent bg-transparent text-slate-600 hover:bg-white hover:text-ink';
+        : 'border-transparent bg-transparent text-slate-600 hover:bg-sky-200/60 hover:text-sky-900';
       return `<button type="button" role="tab" id="hero-tab-${key}" aria-selected="${selected}" aria-controls="hero-panel-${key}" tabindex="${selected ? '0' : '-1'}" data-hero-tab="${key}" class="inline-flex shrink-0 snap-start items-center whitespace-nowrap rounded-full border px-4 py-2 text-sm font-bold transition-colors ${stateClasses} ${RING}">${esc(tabLabels[key])}</button>`;
     })
     .join('\n                ');
@@ -893,7 +893,7 @@ function renderHomePage(locale) {
         <div class="pointer-events-none absolute inset-0 -z-10 bg-[linear-gradient(to_right,rgba(148,163,184,0.08)_1px,transparent_1px),linear-gradient(to_bottom,rgba(148,163,184,0.08)_1px,transparent_1px)] [background-size:44px_44px] [mask-image:radial-gradient(ellipse_at_center,black,transparent_72%)]" aria-hidden="true"></div>
         <div class="mx-auto max-w-6xl px-4 py-10 sm:px-6 sm:py-14 lg:px-8">
           <div data-hero-tabs>
-            <div role="tablist" aria-label="${esc(tablistLabel)}" class="no-scrollbar flex w-fit max-w-full snap-x items-center gap-1 overflow-x-auto rounded-2xl border border-sky-200/90 bg-sky-50/80 p-1.5 shadow-sm backdrop-blur-md">
+            <div role="tablist" aria-label="${esc(tablistLabel)}" class="no-scrollbar flex w-fit max-w-full snap-x items-center gap-1 overflow-x-auto rounded-2xl border-2 border-sky-300 bg-sky-100/80 p-1.5 shadow-sm backdrop-blur-md">
               ${heroTabButtons}
             </div>
             <div data-hero-stage class="relative mt-6 min-h-[30rem] sm:min-h-[34rem]">

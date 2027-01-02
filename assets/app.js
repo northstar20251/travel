@@ -118,7 +118,7 @@
     if (!tabs.length || !panels.length) return;
 
     var activeClasses = ['border-orange-500', 'bg-orange-500', 'text-indigo-950', 'shadow-sm'];
-    var inactiveClasses = ['border-transparent', 'bg-transparent', 'text-slate-600', 'hover:bg-white', 'hover:text-ink'];
+    var inactiveClasses = ['border-transparent', 'bg-transparent', 'text-slate-600', 'hover:bg-sky-200/60', 'hover:text-sky-900'];
     var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     var desktop = window.matchMedia('(min-width: 1024px)').matches;
     var isRtl = document.documentElement.dir === 'rtl';

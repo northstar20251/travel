@@ -1,6 +1,6 @@
 # North Star Travel — Full System Audit
 
-**Audit date:** 1 January 2027  
+**Audit date:** 1 January 2027 · **Device pass:** 2 January 2027  
 **Scope:** `https://northstars.my` and the local static build in `en/`, `ar/` and `ms/`  
 **Stack:** static HTML/CSS/JS built with `src/build.mjs`, hosted on GitHub Pages (Namecheap DNS)
 
@@ -21,7 +21,7 @@
 
 - From 1024 px upward the header uses two layers: a softly tinted `slate-50/80` 64 px top utility bar (brand, search, language, currency, Book now) and a deep-indigo `bg-indigo-950` 44 px navigation strip beneath it (Home, Destinations, Packages, Services, Travel tips, Testimonials, About, Travel consultation, Contact) with light links, soft white hover pills and an orange active pill.
 - Destinations opens a rich three-column mega-menu with destination thumbnails and an All destinations action.
-- The homepage hero uses a multi-colour gradient mesh with a faint grid overlay, and its section switcher sits in a soft sky-blue frosted glass pill bar (`bg-sky-50/80 backdrop-blur-md`), visually distinct from the main navigation strip.
+- The homepage hero uses a multi-colour gradient mesh with a faint grid overlay, and its section switcher sits in a soft sky-blue frosted glass pill bar (`bg-sky-100/80` with a `border-2 border-sky-300` edge and `backdrop-blur-md`), visually distinct from the main navigation strip. Inactive tabs hover to `bg-sky-200/60 hover:text-sky-900` so the active orange pill keeps contrast.
 - Below 1024 px the header stays a single 64 px row, with the compact menu containing all page links, language switcher, currency switcher and booking button.
 - The language switcher uses clear labels (`English`, `العربية`, `Malay`) instead of ambiguous `EN`/`BM` abbreviations. English is displayed as a deep-blue capsule with bold light-red lettering, and navigation links have padded hit areas to keep targets accessible at all widths.
 - Arabic is the default language: `northstars.my` always redirects to `/ar/`, regardless of any saved language preference; canonical and `x-default` annotations also point to the Arabic site.
@@ -47,10 +47,19 @@
 - Fixed heading order on destination, services, tips and all country sub-pages.
 - Fixed contrast failures: orange badges switched to a darker accessible token; consultation price suffixes now use a light colour on dark backgrounds.
 - Added keyboard focus access (`tabindex="0"` + landmark names) to horizontally scrollable weather tables.
-- Mobile header controls increased to 40 px; language links have larger targets.
+- Mobile header controls increased to 44 px (`h-11`); the language switcher buttons now enforce `min-h-[2.75rem] min-w-[2.75rem]` (44 × 44 px) touch targets.
 - Escape closes dropdowns and returns focus to the menu trigger when focus was inside the panel.
 - "Read more" links now include the article title, giving every link a unique descriptive name.
 - Replaced repeated generic icons with labelled controls.
+
+### Device compatibility (PC, laptop, phone, tablet)
+
+- Verified `/en/`, `/ar/` and `/ms/` at 320–1536 px with `viewport-fit=cover`, `-webkit-text-size-adjust: 100%` and 16 px form text (no iOS focus zoom).
+- The search button and mobile menu trigger are now 44 × 44 px (`h-11 w-11` / `h-11`), meeting WCAG 2.5.5 / Apple HIG touch-target guidance.
+- Added `touch-action: manipulation` to links, buttons, inputs, labels and summary elements to remove the 300 ms tap delay on older mobile browsers.
+- Added a global `-webkit-tap-highlight-color: transparent` reset so taps no longer flash the default highlight.
+- Added a `.scroll-hint` utility (RTL-aware) for horizontal scrollers such as the hero tab bar.
+- Floating WhatsApp button keeps `env(safe-area-inset-bottom)` clearance for iPhone home-indicator devices.
 
 ### SEO and sharing
 
