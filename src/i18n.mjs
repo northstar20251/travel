@@ -1,7 +1,7 @@
 // Central locale configuration for northstars.my (plain static build).
 // Used by src/build.mjs at build time; no runtime API is involved.
 
-export const DEFAULT_LOCALE = 'en';
+export const DEFAULT_LOCALE = 'ar';
 export const SITE_ORIGIN = 'https://northstars.my';
 
 export const LOCALES = {

@@ -69,7 +69,7 @@ function deepMerge(base, override) {
 
 function loadDictionary(locale) {
   const english = readJson(join(HERE, 'dictionaries', 'en.json'));
-  if (locale === DEFAULT_LOCALE) return english;
+  if (locale === 'en') return english;
   return deepMerge(english, readJson(join(HERE, 'dictionaries', `${locale}.json`)));
 }
 
@@ -182,9 +182,16 @@ function renderLanguageSwitcher(locale, dict, extraClass = '') {
   const options = LOCALE_CODES.map((code) => {
     const config = LOCALES[code];
     const active = code === locale;
-    const classes = active
-      ? `inline-flex items-center justify-center rounded-full bg-indigo-950 px-2.5 py-1.5 text-xs font-bold text-white ${RING}`
-      : `inline-flex items-center justify-center rounded-full px-2.5 py-1.5 text-xs font-bold text-slate-600 transition-colors hover:text-ink ${RING}`;
+    const base = `inline-flex items-center justify-center rounded-full px-2.5 py-1.5 text-xs font-bold transition-colors ${RING}`;
+    let classes;
+    if (code === 'en') {
+      // English keeps a distinctive blue capsule with red lettering so it is easy to spot.
+      classes = `${base} bg-sky-200 text-red-700 ring-1 ring-sky-300 hover:bg-sky-300 hover:text-red-800 ${active ? 'ring-2 ring-sky-500' : ''}`;
+    } else if (active) {
+      classes = `${base} bg-indigo-950 text-white`;
+    } else {
+      classes = `${base} text-slate-600 hover:text-ink`;
+    }
     const current = active ? ' aria-current="page"' : '';
     return `<a class="${classes}" href="/${code}/" hreflang="${code}" lang="${code}" data-locale="${code}"${current} title="${esc(config.label)}">${esc(config.shortLabel)}</a>`;
   });
@@ -2090,22 +2097,22 @@ function renderLegalPage(kind, locale) {
 
 function renderRootPage() {
   return `<!doctype html>
-<html lang="en" dir="ltr">
+<html lang="ar" dir="rtl">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-    <title>North Star Travel</title>
-    <meta name="description" content="North Star Travel — Malaysia holiday packages, private tours, hotels and airport transfers. Choose English, Arabic or Bahasa Melayu." />
+    <title>نورث ستار ترافل</title>
+    <meta name="description" content="نورث ستار ترافل — عروض العطلات في ماليزيا والجولات الخاصة والفنادق والاستقبال من المطار." />
     <meta name="robots" content="noindex" />
-    <link rel="canonical" href="${SITE_ORIGIN}/en/" />
+    <link rel="canonical" href="${SITE_ORIGIN}/ar/" />
     <link rel="alternate" hreflang="en" href="${SITE_ORIGIN}/en/" />
     <link rel="alternate" hreflang="ar" href="${SITE_ORIGIN}/ar/" />
     <link rel="alternate" hreflang="ms" href="${SITE_ORIGIN}/ms/" />
-    <link rel="alternate" hreflang="x-default" href="${SITE_ORIGIN}/en/" />
+    <link rel="alternate" hreflang="x-default" href="${SITE_ORIGIN}/ar/" />
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="North Star Travel" />
-    <meta property="og:description" content="Malaysia holiday packages, private tours, hotels and airport transfers." />
-    <meta property="og:url" content="${SITE_ORIGIN}/en/" />
+    <meta property="og:title" content="نورث ستار ترافل" />
+    <meta property="og:description" content="عروض العطلات في ماليزيا والجولات الخاصة والفنادق والاستقبال من المطار." />
+    <meta property="og:url" content="${SITE_ORIGIN}/ar/" />
     <meta property="og:image" content="${SITE_ORIGIN}/assets/og-image.jpg" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
@@ -2118,26 +2125,28 @@ function renderRootPage() {
     <link rel="stylesheet" href="${asset('site.css')}" />
     <script>
       (function () {
+        var target = '/ar/';
         try {
           var saved = window.localStorage.getItem('tour.northstars.locale');
           if (saved === 'en' || saved === 'ar' || saved === 'ms') {
-            window.location.replace('/' + saved + '/');
+            target = '/' + saved + '/';
           }
         } catch (error) {
-          /* storage unavailable – the meta refresh below still sends visitors to /en/ */
+          /* storage unavailable – Arabic remains the default */
         }
+        window.location.replace(target);
       })();
     </script>
-    <meta http-equiv="refresh" content="0; url=/en/" />
+    <meta http-equiv="refresh" content="0; url=/ar/" />
   </head>
   <body class="bg-paper font-sans text-slate-600 antialiased">
     <main class="mx-auto max-w-6xl px-4 py-16 sm:px-6 lg:px-8">
-      <h1 class="font-display text-3xl font-extrabold tracking-tight text-ink">North Star Travel</h1>
-      <p class="mt-3 max-w-prose text-lg leading-relaxed text-slate-600">Choose your language:</p>
+      <h1 class="font-display text-3xl font-extrabold tracking-tight text-ink">نورث ستار ترافل</h1>
+      <p class="mt-3 max-w-prose text-lg leading-relaxed text-slate-600">اختر لغتك:</p>
       <ul class="mt-5 flex list-none flex-wrap gap-3 p-0">
-        <li><a class="inline-flex items-center rounded-full border border-slate-200/80 bg-white px-5 py-2.5 text-sm font-bold text-ink shadow-sm transition hover:border-orange-500 hover:shadow-md ${RING}" href="/en/" lang="en" hreflang="en">English</a></li>
+        <li><a class="inline-flex items-center rounded-full border border-sky-300 bg-sky-200 px-5 py-2.5 text-sm font-bold text-red-700 shadow-sm transition hover:bg-sky-300 hover:shadow-md ${RING}" href="/en/" lang="en" hreflang="en">English</a></li>
         <li><a class="inline-flex items-center rounded-full border border-slate-200/80 bg-white px-5 py-2.5 text-sm font-bold text-ink shadow-sm transition hover:border-orange-500 hover:shadow-md ${RING}" href="/ar/" lang="ar" hreflang="ar">العربية</a></li>
-        <li><a class="inline-flex items-center rounded-full border border-slate-200/80 bg-white px-5 py-2.5 text-sm font-bold text-ink shadow-sm transition hover:border-orange-500 hover:shadow-md ${RING}" href="/ms/" lang="ms" hreflang="ms">Bahasa Melayu</a></li>
+        <li><a class="inline-flex items-center rounded-full border border-slate-200/80 bg-white px-5 py-2.5 text-sm font-bold text-ink shadow-sm transition hover:border-orange-500 hover:shadow-md ${RING}" href="/ms/" lang="ms" hreflang="ms">Malay</a></li>
       </ul>
     </main>
   </body>
@@ -2157,7 +2166,7 @@ function renderNotFoundPage() {
   })}
       <section>
         <div class="mx-auto max-w-3xl px-4 py-12 text-center sm:px-6 lg:px-8">
-          <a class="${BTN_HERO}" href="/en/">${esc(p.cta)}</a>
+          <a class="${BTN_HERO}" href="/${DEFAULT_LOCALE}/">${esc(p.cta)}</a>
         </div>
       </section>`;
   return renderShell({

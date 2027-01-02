@@ -11,6 +11,7 @@ Standalone static website for **North Star Travel** — Malaysia holiday package
 
 - Canonical domain: https://northstars.my
 - Alias: https://tour.northstars.my (same site)
+- Default language: **Arabic** — visiting `northstars.my` redirects to `/ar/` unless the visitor has previously chosen another language (saved in local storage).
 - Public email address shown across the site: `travel@northstars.my` (the Gmail address remains only as an internal Brevo BCC / sender fallback)
 
 ## Structure
@@ -30,7 +31,7 @@ Standalone static website for **North Star Travel** — Malaysia holiday package
 
 - The header stays on a single row at every viewport width from 280 px upwards.
 - Full desktop navigation links show from 1536 px (`2xl`); below that, the compact menu panel contains all page links plus language, currency and booking controls.
-- The language switcher uses clear labels everywhere: **English**, **العربية**, **Malay**.
+- The language switcher uses clear labels everywhere: **English**, **العربية**, **Malay**. English is highlighted as a blue capsule with red lettering so it stands out.
 - Body copy and form controls use at least 16 px text on mobile to avoid automatic zoom in iOS Safari.
 - Pages include a skip-to-content link, keyboard-operable menus and tabs, visible focus rings, WCAG AA colour contrast and labelled landmark regions.
 - The floating WhatsApp button collapses to an icon-only button on phones and expands to a labelled pill from 640 px.
