@@ -657,9 +657,6 @@ function renderHomePage(locale) {
 
   const packageCards = PACKAGES.map((item) => renderPackageCard(item, locale, dict)).join('\n            ');
   const shortTripCards = SHORT_TRIPS.map((item) => renderPackageCard(item, locale, dict)).join('\n            ');
-  const countryCardsHero = COUNTRIES.slice(0, 6)
-    .map((country) => renderCountryCard(country, locale, dict))
-    .join('\n            ');
   const steps = booking.steps
     .map(
       (step, index) => `<li class="rounded-2xl border border-slate-200/80 bg-white p-6 shadow-sm transition duration-200 hover:-translate-y-0.5 hover:shadow-md">
@@ -684,11 +681,10 @@ function renderHomePage(locale) {
     gallery: tabs.gallery || 'Gallery',
     packages: tabs.packages || 'Packages',
     shortTrips: tabs.shortTrips || 'Quick escapes',
-    destinations: tabs.destinations || 'Destinations',
     booking: tabs.booking || 'How to book',
     contact: tabs.contact || 'Contact'
   };
-  const tabKeys = ['overview', 'gallery', 'packages', 'shortTrips', 'destinations', 'booking', 'contact'];
+  const tabKeys = ['overview', 'gallery', 'packages', 'shortTrips', 'booking', 'contact'];
   const jumpLabel = tabs.jump || 'Jump to full section ↓';
   const tablistLabel = tabs.label || 'Page sections';
   const heroTabButtons = tabKeys
@@ -733,15 +729,6 @@ function renderHomePage(locale) {
           </figure>
         </div>`;
 
-  const heroCountryCards = COUNTRIES.slice(0, 12)
-    .map(
-      (country) => `<a class="flex items-center gap-3 rounded-2xl border border-slate-200/80 bg-white px-4 py-3 shadow-sm transition hover:-translate-y-0.5 hover:border-orange-500 hover:shadow-md ${LINK_FOCUS}" href="${pageUrl(locale, 'destinations', country.slug)}">
-                <span class="text-xl" aria-hidden="true">${country.flag}</span>
-                <span class="text-sm font-bold text-ink">${esc(loc(country.name, locale))}</span>
-              </a>`
-    )
-    .join('\n            ');
-
   const packagesContent = `<div class="py-2">
           <div class="mx-auto max-w-2xl text-center lg:mx-0 lg:text-start">
             ${renderEyebrow(packages.eyebrow)}
@@ -763,18 +750,6 @@ function renderHomePage(locale) {
             ${SHORT_TRIPS.map((item) => renderHeroMiniCard(item, locale, dict)).join('\n                ')}
           </div>
           ${renderHeroJump('#quick-escapes', jumpLabel)}
-        </div>`;
-
-  const destinationsContent = `<div class="py-2">
-          <div class="mx-auto max-w-2xl text-center lg:mx-0 lg:text-start">
-            ${renderEyebrow(destinations.eyebrow)}
-            <h2 class="font-display text-3xl font-extrabold tracking-tight text-ink rtl:tracking-normal sm:text-4xl">${esc(destinations.title)}</h2>
-            <p class="mt-3 max-w-prose text-base leading-relaxed text-slate-600 sm:text-lg">${esc(destinations.lead)}</p>
-          </div>
-          <div class="mt-6 grid gap-3 sm:grid-cols-3 lg:grid-cols-4">
-            ${heroCountryCards}
-          </div>
-          ${renderHeroJump('#destinations', jumpLabel)}
         </div>`;
 
   const bookingContent = `<div class="py-2">
@@ -818,7 +793,6 @@ function renderHomePage(locale) {
     ['gallery', galleryContent],
     ['packages', packagesContent],
     ['shortTrips', shortTripsContent],
-    ['destinations', destinationsContent],
     ['booking', bookingContent],
     ['contact', contactContent]
   ]
@@ -941,16 +915,15 @@ function renderHomePage(locale) {
         </div>
       </section>
       <section id="destinations" class="bg-mist">
-        <div class="mx-auto max-w-6xl px-4 py-14 sm:px-6 sm:py-20 lg:px-8">
-          <div class="max-w-2xl">
-            ${renderEyebrow(destinations.eyebrow)}
-            <h2 class="font-display text-3xl font-extrabold tracking-tight text-ink rtl:tracking-normal sm:text-4xl">${esc(destinations.title)}</h2>
-            <p class="mt-3 max-w-prose text-base leading-relaxed text-slate-600 sm:text-lg">${esc(destinations.lead)}</p>
+        <div class="mx-auto max-w-6xl px-4 py-12 sm:px-6 sm:py-16 lg:px-8">
+          <div class="flex flex-col items-center justify-between gap-5 rounded-3xl border border-slate-200/80 bg-white p-6 text-center shadow-sm sm:flex-row sm:p-8 sm:text-start">
+            <div class="max-w-2xl">
+              ${renderEyebrow(destinations.eyebrow)}
+              <h2 class="font-display text-2xl font-extrabold tracking-tight text-ink rtl:tracking-normal sm:text-3xl">${esc(destinations.title)}</h2>
+              <p class="mt-2 text-base leading-relaxed text-slate-600">${esc(destinations.lead)}</p>
+            </div>
+            <a class="${BTN_HERO} shrink-0" href="${base}/destinations/">${esc(nav.allDestinations)} ${icon('arrow', 'h-4 w-4 rtl:-scale-x-100')}</a>
           </div>
-          <div class="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-            ${COUNTRIES.map((country) => renderCountryCard(country, locale, dict)).join('\n            ')}
-          </div>
-          <p class="mt-6"><a class="${BTN_SMALL}" href="${base}/destinations/">${esc(nav.allDestinations)} ${icon('arrow', 'h-3.5 w-3.5 rtl:-scale-x-100')}</a></p>
         </div>
       </section>
       ${renderConsultationBand(locale, dict)}

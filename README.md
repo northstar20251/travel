@@ -52,7 +52,7 @@ Standalone static website for **North Star Travel** — Malaysia holiday package
 
 ## Pages (per locale)
 
-- `/{locale}/` – home (hero tabs, packages, destinations, services, tips, reviews, how to book)
+- `/{locale}/` – home (Malaysia-focused hero tabs, packages, quick escapes, services, tips, reviews, how to book; a compact "All destinations" link opens the full destinations page)
 - `/{locale}/destinations/` – all destinations
 - `/{locale}/destinations/{country}/` – overview, plus `cities/`, `attractions/`, `hotels/`, `restaurants/`, `malls/`, `weather/`, `offers/`
 - `/{locale}/packages/`, `services/`, `about/`
