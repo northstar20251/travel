@@ -559,7 +559,7 @@ function renderOfferCard(country, offer, locale, dict) {
               <p class="mt-3 flex flex-wrap items-baseline gap-x-2 rounded-xl bg-slate-50 px-3.5 py-2.5">
                 <small class="text-xs font-semibold text-slate-500">${esc(dict.common.from)}</small>
                 <strong class="font-display text-xl font-extrabold text-ink">${renderPrice(offer.price)}</strong>
-                <small class="text-xs font-semibold text-slate-500">${esc(dict.common.forTwo)}</small>
+                <small class="text-xs font-semibold text-slate-500">${esc(dict.common.forOne)}</small>
               </p>
               <p class="mt-3 flex-1 text-sm leading-relaxed text-slate-600">${esc(includes)}</p>
               <a class="${BTN_CARD}" href="${esc(bookingUrl)}">${esc(c.askOffer)}</a>

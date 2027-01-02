@@ -53,9 +53,9 @@ export const PACKAGES = [
     route_ar: 'سيلانجور، بينانغ، كوالالمبور',
     route_ms: 'Selangor, Pulau Pinang, Kuala Lumpur',
     price: '4,900',
-    unit: 'for two travellers',
-    unit_ar: 'لمسافرين اثنين',
-    unit_ms: 'untuk dua pengembara',
+    unit: 'for one traveller',
+    unit_ar: 'لمسافر واحد',
+    unit_ms: 'untuk seorang pengembara',
     ...PACKAGE_FEATURES
   },
   {
@@ -67,9 +67,9 @@ export const PACKAGES = [
     route_ar: 'سيلانجور، لنكاوي، كوالالمبور',
     route_ms: 'Selangor, Langkawi, Kuala Lumpur',
     price: '5,900',
-    unit: 'for two travellers',
-    unit_ar: 'لمسافرين اثنين',
-    unit_ms: 'untuk dua pengembara',
+    unit: 'for one traveller',
+    unit_ar: 'لمسافر واحد',
+    unit_ms: 'untuk seorang pengembara',
     ...PACKAGE_FEATURES
   },
   {
@@ -84,9 +84,9 @@ export const PACKAGES = [
     route_ar: 'سيلانجور، لنكاوي، بينانغ، كوالالمبور',
     route_ms: 'Selangor, Langkawi, Pulau Pinang, Kuala Lumpur',
     price: '7,900',
-    unit: 'for two travellers',
-    unit_ar: 'لمسافرين اثنين',
-    unit_ms: 'untuk dua pengembara',
+    unit: 'for one traveller',
+    unit_ar: 'لمسافر واحد',
+    unit_ms: 'untuk seorang pengembara',
     ...PACKAGE_FEATURES
   }
 ];
@@ -132,9 +132,9 @@ export const SHORT_TRIPS = [
     route_ar: 'لنكاوي، شاطئ بينانغ، الجسر المعلق',
     route_ms: 'Langkawi, pantai Pulau Pinang, Jambatan Langit',
     price: '1,200',
-    unit: 'for two travellers',
-    unit_ar: 'لمسافرين اثنين',
-    unit_ms: 'untuk dua pengembara',
+    unit: 'for one traveller',
+    unit_ar: 'لمسافر واحد',
+    unit_ms: 'untuk seorang pengembara',
     features: ['2 nights in a 3-star hotel', 'Private transfers and tours', 'Airport pickup'],
     features_ar: ['ليلتان في فندق 3 نجوم', 'توصيلات وجولات خاصة', 'استقبال من المطار'],
     features_ms: [

@@ -757,7 +757,7 @@ export const FAQ = [
   },
   {
     q: L('Are the prices per person or per trip?', 'هل الأسعار للشخص أم للرحلة؟', 'Adakah harga untuk seorang atau perjalanan?'),
-    a: L('Package prices on this site are for two travellers unless marked otherwise. Short trips and transfers are marked per person or per car.', 'أسعار الباقات في هذا الموقع لمسافرين اثنين ما لم يُذكر خلاف ذلك. الرحلات القصيرة والتوصيلات محددة للشخص أو للسيارة.', 'Harga pakej di laman ini untuk dua pengembara melainkan dinyatakan. Perjalanan singkat ditanda seorang atau kereta.')
+    a: L('Package prices on this site are for one traveller unless marked otherwise. Short trips and transfers are marked per person or per car.', 'أسعار الباقات في هذا الموقع لمسافر واحد ما لم يُذكر خلاف ذلك. الرحلات القصيرة والتوصيلات محددة للشخص أو للسيارة.', 'Harga pakej di laman ini untuk seorang pengembara melainkan dinyatakan. Perjalanan singkat ditanda seorang atau kereta.')
   },
   {
     q: L('Do you provide halal food and prayer stops?', 'هل توفرون طعامًا حلالًا ومواقف للصلاة؟', 'Adakah anda menyediakan makanan halal dan tempat solat?'),
