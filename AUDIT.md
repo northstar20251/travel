@@ -27,8 +27,8 @@
 ### Forms and mobile input behaviour
 
 - Form fields used `text-sm` (14 px), which triggers automatic zoom in iOS Safari. All form controls now use 16 px text on mobile.
-- Form inputs were too faint against the white card. Inputs, selects and date pickers now use a recessed `slate-50` fill, `slate-400` borders, dark `slate-900` entered text and `slate-500` placeholders; on focus the field turns white with a `blue-600` border and a soft `blue-600/20` ring.
-- Booking and contact pages use a `slate-100` section background with white form cards, `slate-300` borders, a 4 px `blue-600` top accent and a soft elevation shadow. The two booking notices use distinct `slate-50` and `amber-50` fills with visible borders. Consultation, search and quote/payment forms keep the light blue `#E9F3FC` panels, so every form remains clearly separated from its page background.
+- Form controls are pure white with `#475569` 1px borders, dark `slate-900` entered text and `slate-500` placeholders; on focus they switch to an `orange-500` border with a soft `orange-500/20` ring.
+- Every form panel uses a solid `#BFDBFE` blue fill with a 1px `#475569` border, 8px radius and 20px padding, so the form area stands out clearly from the page. On booking, the "Selected package" notice is white, the helper notice is `amber-50`, and the "Or email us" box is white with a slate border.
 - Currency selectors are now 16 px on phones/tablets and have a larger hit area.
 - Consultation and custom-quote forms use `novalidate` so localised inline error messages are shown instead of browser-language bubbles.
 - Currency changes now sync both the desktop and mobile selectors.
