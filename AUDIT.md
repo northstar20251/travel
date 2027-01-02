@@ -22,7 +22,7 @@
 - Header is now a fixed 64 px single row from 280 px to 1920 px.
 - Desktop navigation links show from 1536 px (`2xl`) with a wider `max-w-7xl` container.
 - Below 1536 px the compact menu contains all page links, language switcher, currency switcher and booking button.
-- The language switcher uses clear labels (`English`, `العربية`, `Malay`) instead of ambiguous `EN`/`BM` abbreviations. English is displayed as a blue capsule with red lettering, and navigation links have padded hit areas to keep targets accessible at all widths.
+- The language switcher uses clear labels (`English`, `العربية`, `Malay`) instead of ambiguous `EN`/`BM` abbreviations. English is displayed as a deep-blue capsule with bold light-red lettering, and navigation links have padded hit areas to keep targets accessible at all widths.
 - Arabic is the default language: `northstars.my` always redirects to `/ar/`, regardless of any saved language preference; canonical and `x-default` annotations also point to the Arabic site.
 - The destinations dropdown and mobile menu stay inside the viewport and scroll internally on short screens.
 

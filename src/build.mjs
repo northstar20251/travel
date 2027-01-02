@@ -185,8 +185,8 @@ function renderLanguageSwitcher(locale, dict, extraClass = '') {
     const base = `inline-flex items-center justify-center rounded-full px-2.5 py-1.5 text-xs font-bold transition-colors ${RING}`;
     let classes;
     if (code === 'en') {
-      // English keeps a distinctive blue capsule with red lettering so it is easy to spot.
-      classes = `${base} bg-sky-200 text-red-700 ring-1 ring-sky-300 hover:bg-sky-300 hover:text-red-800 ${active ? 'ring-2 ring-sky-500' : ''}`;
+      // English keeps a distinctive deep-blue capsule with bold light-red lettering so it is easy to spot.
+      classes = `${base} bg-blue-800 font-extrabold text-red-200 ring-1 ring-blue-300/60 shadow-sm hover:bg-blue-900 hover:text-red-100 ${active ? 'ring-2 ring-sky-400' : ''}`;
     } else if (active) {
       classes = `${base} bg-indigo-950 text-white`;
     } else {
@@ -2134,7 +2134,7 @@ function renderRootPage() {
       <h1 class="font-display text-3xl font-extrabold tracking-tight text-ink">نورث ستار ترافل</h1>
       <p class="mt-3 max-w-prose text-lg leading-relaxed text-slate-600">اختر لغتك:</p>
       <ul class="mt-5 flex list-none flex-wrap gap-3 p-0">
-        <li><a class="inline-flex items-center rounded-full border border-sky-300 bg-sky-200 px-5 py-2.5 text-sm font-bold text-red-700 shadow-sm transition hover:bg-sky-300 hover:shadow-md ${RING}" href="/en/" lang="en" hreflang="en">English</a></li>
+        <li><a class="inline-flex items-center rounded-full border border-blue-700 bg-blue-800 px-5 py-2.5 text-sm font-extrabold text-red-200 shadow-sm transition hover:bg-blue-900 hover:text-red-100 hover:shadow-md ${RING}" href="/en/" lang="en" hreflang="en">English</a></li>
         <li><a class="inline-flex items-center rounded-full border border-slate-200/80 bg-white px-5 py-2.5 text-sm font-bold text-ink shadow-sm transition hover:border-orange-500 hover:shadow-md ${RING}" href="/ar/" lang="ar" hreflang="ar">العربية</a></li>
         <li><a class="inline-flex items-center rounded-full border border-slate-200/80 bg-white px-5 py-2.5 text-sm font-bold text-ink shadow-sm transition hover:border-orange-500 hover:shadow-md ${RING}" href="/ms/" lang="ms" hreflang="ms">Malay</a></li>
       </ul>
